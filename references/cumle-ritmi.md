@@ -4,6 +4,16 @@ Bu dosya, tekdüze bir paragrafın nasıl fark edileceğini ve cümle yapısın�
 
 Etiketler `baglaclar-ve-gecisler.md` ile aynıdır. [değerlendirme] kaynağa değil bu dosyanın yorumuna dayanır. ANL kodları `references/anlam-kaymasi.md` dosyasına gönderir.
 
+## Dizin
+
+1. Temel kavramlar
+2. Teşhis: tekdüzeliğin işaretleri
+3. Araçlar
+4. Dönüşümler (D1 iki eylemi bağlamak · D2 -dıkça · D3 uzun cümleyi bölmek · D4 sıfat-fiil zinciri · D5 devrik cümle · D6 -mektedir zinciri · D7 ortak öğe · D8 sıfat-fiille birleştirmek · D9 uyum)
+5. Odak ve vurgu
+6. Uyarılar
+7. Kaynaklar
+
 ## Temel kavramlar
 
 TDK sözlüğündeki dil bilgisi terimlerinin kısa özeti [TDK-GTS]:
@@ -46,11 +56,11 @@ Tekdüze ritmin üç işareti vardır. Biri tek başına yetmez; ikisi bir arada
 | 3 | 8 | Prosedür | -mektedir |
 | 4 | 6 | Prosedür | -mektedir |
 
-Üç işaret birden var: uzunluklar 6-8 sözcük aralığında, dört cümle aynı sözle başlıyor, dördü de -mektedir ile bitiyor. Prosedür, mevzuat gibi hüküm koyan bir metindir; böyle metinlerde geniş zaman olağandır (ANL-07). Aynı paragraf şöyle yazılabilir:
+Üç işaret birden var: uzunluklar 6-8 sözcük aralığında, dört cümle aynı sözle başlıyor, dördü de -mektedir ile bitiyor. Prosedür, mevzuat gibi hüküm koyan bir metindir; "-mektedir"i geniş zamana çevirmek yerine yinelenen özneyi topla (ANL-07). Aynı paragraf şöyle yazılabilir:
 
 - **Önce:** yukarıdaki paragraf.
-- **Sonra:** *Bu prosedür depo alanındaki forklift trafiğini düzenler. Buna göre yaya yollarının işaretlenmesi zorunludur, hız sınırı saatte 10 kilometredir ve ihlallerin vardiya amirine bildirilmesi gerekir.*
-- "Buna göre" hükümlerin prosedüre ait olduğunu korur. "zorunlu" ve "gerek" sözleri kalır (ANL-07). Paragraf bir denetim raporunda prosedürü anlatıyorsa "Buna göre" silinmez: Silinirse hükümler yazarın kendi iddiasına döner (ANL-15).
+- **Sonra:** *Bu prosedür depo alanındaki forklift trafiğini düzenlemektedir. Yaya yollarının işaretlenmesini zorunlu kılmakta, hız sınırının saatte 10 kilometre olmasını öngörmekte ve ihlallerin vardiya amirine bildirilmesini gerektirmektedir.*
+- Özne bir kez söylenir. "Zorunlu kılmak", "öngörmek" ve "gerektirmek" yerinde kalır (ANL-07). Hükümler prosedüre bağlı kaldığı için yazarın kendi iddiasına dönmez (ANL-15).
 
 Uzunluk ve tekrar eşikleri bir süzgeçtir, kural değildir [değerlendirme].
 
@@ -76,7 +86,7 @@ Notlar:
 - **Sıfat-fiil:** İngilizce denemelerde ChatGPT metinlerinde adlaştırma insan metinlerinden fazla çıktı [Herbold 2023]. Üst üste binen sıfat-fiil öbekleri bu yoğunluğu Türkçede de üretir [değerlendirme].
 - **Devrik cümle:** Türkçede yüklemden sonraki öğeler tümce vurgusu almaz, önvarsayılan bilginin parçasıdır [İşsever]. Devrik kullanım en çok konuşma dilinde görülür [Köse 2021, s. 52].
 - **Soru cümlesi:** Kaynakta olmayan bir soru ekleme. Soru bir iddia değildir (ANL-18). Yazarın retorik sorusu da bildirime çevrilmez (ANL-21).
-- **Ara söz:** Tanımı gereği çıkarılınca anlam bozulmaz [TDK-GTS]. Araya alınan söz temkin, kaynak ya da koşul taşıyorsa ara söz değildir; çıkarılamaz. İki virgül ya da iki kısa çizgi arasına alınır [TDK-YK].
+- **Ara söz:** Çıkarılınca cümlenin anlamı bozulmaz [değerlendirme]. Araya alınan söz temkin, kaynak ya da koşul taşıyorsa ara söz değildir; çıkarılamaz. İki virgül ya da iki kısa çizgi arasına alınır [TDK-YK].
 
 ## Dönüşümler
 
@@ -97,12 +107,12 @@ Her dönüşüm bir yapıyı ötekine çevirir. Her birinde neyin kayabileceğin
 - **Önce:** *Basınç her düştüğünde pompa yeniden devreye girer.*
 - **Sonra:** *Basınç düştükçe pompa yeniden devreye girer.*
 - **Anlam uyarısı: işlev ekten değil bağlamdan çıkar.** -dıkça bir olayın yinelendiğini de, ana eylemin o eylem sürdükçe sürdüğünü de bildirebilir [Akay Ahmed ve Ekşi 2023, s. 30, Özsoy'dan ve Korkmaz'dan aktararak]. Ana yüklem derecelenen bir değişimse (*hızlanır, artar*) okur orantı anlar: *Basınç düştükçe pompa hızlanır* "ne kadar düşerse o kadar hızlanır" diye okunur [değerlendirme]. Kaynak her düşüşte bir kez hızlanmayı söylüyorsa bu bir kaymadır. Ters yönde de dikkat: *ihtiyaç oldukça* "ihtiyaç olduğu her seferde" demektir, "ihtiyaç arttıkça" değil (ANL-06).
-- -ıp için de aynısı geçerlidir: sıra ya da eşzamanlılık bildirebilir (D1).
+- -ıp için de aynısı geçerlidir: sıra ya da eş zamanlılık bildirebilir (D1).
 
 ### D3. Uzun cümleyi bölmek: sebep ve dipnot
 
-- **Önce:** *Ölçümler yalnızca gündüz vardiyasında yapıldığı için bulgular gece vardiyasına genellenemez[^4] ve gece için ayrı bir ölçüm planlanmalıdır[^5].*
-- **Sonra:** *Ölçümler yalnızca gündüz vardiyasında yapıldı. Bu nedenle bulgular gece vardiyasına genellenemez[^4] ve gece için ayrı bir ölçüm planlanmalıdır[^5].*
+- **Önce:** *Ölçümler yalnızca gündüz vardiyasında yapıldığı[^3] için bulgular gece vardiyasına genellenemez[^4] ve gece için ayrı bir ölçüm planlanmalıdır[^5].*
+- **Sonra:** *Ölçümler yalnızca gündüz vardiyasında yapıldı[^3]. Bu nedenle bulgular gece vardiyasına genellenemez[^4] ve gece için ayrı bir ölçüm planlanmalıdır[^5].*
 - **Anlam uyarısı: kapsam.** Kaynakta "-dığı için" iki yüklemi birden kapsıyor. "Bu nedenle" de ikisini kapsamalı. Bölme kaynaktaki sebebi aynı yönde korur. Kaynakta olmayan bir sebep ya da koşul kurmaz.
 - **Anlam uyarısı: dipnot.** Her dipnot işareti kendi iddiasının yanında kalır.
   ✗ *… genellenemez ve gece için ayrı bir ölçüm planlanmalıdır.[^4][^5]* (İki dipnot tek bir iddiaya yığıldı.)
@@ -130,7 +140,7 @@ Her dönüşüm bir yapıyı ötekine çevirir. Her birinde neyin kayabileceğin
 - **Önce:** *Çalışanların yemekhane kartları yenilenmektedir. Eski kartlar 30 Kasım'a kadar kullanılabilmektedir.*
 - **Sonra:** *Çalışanların yemekhane kartları yenileniyor. Eski kartlar 30 Kasım'a kadar kullanılabilir.*
 - **Anlam uyarısı: "biz" ve kişi.** ✗ *Yemekhane kartlarınızı yeniliyoruz.* (Kaynakta konuşan belli değil, "biz" eklendi; "çalışanların" da "sizin"e döndü. ANL-11)
-- "30 Kasım'a kadar" sınırı tarihin yanında kalır (ANL-08). Olay raporunda -dı ve -mış ayrımına ritim için dokunma (ANL-09).
+- "30 Kasım'a kadar" sınırı tarihin yanında kalır (ANL-08). Olay raporunda tamamlanmış işi bildiren "-mıştır" "-dı" olabilir; aktarılan bilgiyi gösteren "-mış" kalır (ANL-09).
 
 ### D7. Aynı başlangıçları ortak öğede toplamak
 
@@ -139,13 +149,13 @@ Her dönüşüm bir yapıyı ötekine çevirir. Her birinde neyin kayabileceğin
 - **Anlam uyarısı: ortak öğenin kapsamı.** "Bu raporda" üç yüklemi de kapsamalı. Kaynakta maddelerden biri başka bir belgeye aitse birleştirme. Ekleme işlevli "de" bir listenin içinde düşebilir.
 - **Anlam uyarısı: eklenen ilişki.** Birleştirme kaynakta olmayan bir koşul ya da sebep kurmamalı.
   ✗ *Sensör değiştirildi. Alarm bir daha çalmadı.* → *Sensör değiştirilince alarm bir daha çalmadı.* (-ınca sonralığın yanında nedensellik de bildirebilir [Akay Ahmed ve Ekşi 2023, s. 31]. Kaynakta sebep yok. ANL-06)
-  Güvenli: iki cümleyi koru ya da "ve" ile bağla.
+  Güvenli: iki cümleyi koru.
 
 ### D8. İki cümleyi sıfat-fiille birleştirmek
 
 - **Ne zaman:** İki kısa cümle aynı varlıktan söz ediyor ve ilki o varlığı yalnızca tanıtıyor.
-- **Önce:** *Kurul yeni prosedürü onayladı. Prosedür ocakta yürürlüğe girecek.*
-- **Sonra:** *Kurulun onayladığı yeni prosedür ocakta yürürlüğe girecek.*
+- **Önce:** *Depoda bir jeneratör var. Jeneratör her ay deneniyor.*
+- **Sonra:** *Depodaki jeneratör her ay deneniyor.*
 - **Anlam uyarısı: iddia arka plana geçer.** Sıfat-fiil öbeğine giren bilgi artık ileri sürülmez, bilinen bir şey gibi anılır [değerlendirme]. Gömülen cümle yeni bir bilgi, bir yükümlülük ya da bir uyarı taşıyorsa gömme (ANL-07, "gömme" kayması).
   ✗ *Ziyaretçilerin baret takması zorunlu. Baretler girişte dağıtılır.* → *Ziyaretçilerin takması zorunlu olan baretler girişte dağıtılır.* (Yükümlülük artık bildirilmiyor, yalnızca anılıyor. Betik bu kaymaya uyarı vermedi.)
 - **Anlam uyarısı: zaman ve rol.** Sıfat-fiil zaman taşır [TDK-GTS]: *onayladığı* ile *onaylayacağı* farklıdır (ANL-08). *-dığı* ile *-an* rolü değiştirir: *kurulun onayladığı prosedür* ile *kurulu onaylayan prosedür* aynı değildir (ANL-19).
@@ -158,7 +168,7 @@ Her dönüşüm bir yapıyı ötekine çevirir. Her birinde neyin kayabileceğin
 - **Ortak öğe hâl ekine uymuyor:**
   - **Önce:** *Bakım ekibi yeni yazılıma alıştı. Ekip yazılımı artık bütün hatlarda kullanıyor.*
   - ✗ *Bakım ekibi yeni yazılıma alıştı ve artık bütün hatlarda kullanıyor.* ("alışmak" -e ister, "kullanmak" -i ister. İkinci yüklemin nesnesi düştü. Betik uyarı vermedi.)
-  - **Sonra:** *Bakım ekibi yeni yazılıma alıştı ve onu artık bütün hatlarda kullanıyor.*
+  - **Sonra:** *Bakım ekibi yeni yazılıma alıştı ve yazılımı artık bütün hatlarda kullanıyor.*
 - **Çatı uyuşmuyor:**
   - **Önce:** *Arıza kayıtları incelendi. Ardından bakım planı güncellendi.*
   - ✗ *Arıza kayıtlarını inceleyip bakım planı güncellendi.* (Etken zarf-fiil, edilgen yüklemle bağlandı. İnceleyen belirsizleşti.)

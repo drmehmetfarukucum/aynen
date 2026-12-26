@@ -6,7 +6,7 @@
 
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-3d434d)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3d434d)](#kurulum)
-[![Testler: 202/202](https://img.shields.io/badge/testler-202%2F202-0e7a62)](tests/regresyon.py)
+[![Testler: 245/245](https://img.shields.io/badge/testler-245%2F245-0e7a62)](tests/regresyon.py)
 [![Claude Skill](https://img.shields.io/badge/Claude_Skill-3d434d)](SKILL.md)
 
 **Aynen**, Türkçe metinlerdeki yapay zekâ izlerini temizleyen bir Claude skill'i, yani Claude'a bu işi nasıl yapacağını öğreten bir talimat ve araç paketi. Asıl işi, düzeltirken anlamın kaymasını önlemek. Çünkü yapay zekâyla "doğallaştırılan" bir metin akıcılaşırken sessizce başka bir şey söylemeye başlayabilir: "ilişkili olabilir" "artırır" olur, "önerilir" "zorunludur" olur, "anlamlı fark bulunmadı" "etkisi yok" olur, bir dipnot başka bir cümleye kayar. Aynen metni düzeltir, ardından sonucu kaynağıyla karşılaştıran bir denetimden geçirir. Adı da buradan geliyor: Yeni hâlini okuyunca "aynen, tam bunu demek istemiştim" diyebilesin diye.
@@ -119,7 +119,7 @@ Sohbet ekranından kopyalanan metinde kalan görünmez karakterler (sıfır geni
 ## İçinde neler var
 
 - **`SKILL.md`:** Neyin değişmeyeceğini sayan kurallar (anlam sözleşmesi), öncelik sırası, düzeltme seviyeleri (hafif, orta, derin), çalışma adımları ve denetim adımları.
-- **`references/kaliplar.md`:** Yapay zekâyla yazılmış Türkçe metinlerde sık görülen 51 kalıbın açıklamalı listesi. Her kalıpta belirti, neden yapay göründüğü, ne yapılacağı, hangi metin türünde olağan sayıldığı, anlam riski ve bir örnek var. Kümeler: açılış ve kapanış, klişe ve dolgu, dil bilgisi, yapı ve ritim, çeviri etkisi, noktalama, biçim, ton.
+- **`references/kaliplar.md`:** Yapay zekâyla yazılmış Türkçe metinlerde sık görülen 52 kalıbın açıklamalı listesi. Her kalıpta belirti, neden yapay göründüğü, ne yapılacağı, hangi metin türünde olağan sayıldığı, anlam riski ve bir örnek var. Kümeler: açılış ve kapanış, klişe ve dolgu, dil bilgisi, yapı ve ritim, çeviri etkisi, noktalama, biçim, ton.
 - **`references/anlam-kaymasi.md`:** Türkçede anlamın kayabileceği 23 durum. Her biri bir kayma örneği, güvenli biçim ve kontrol sorusuyla verilmiş. Ele alınan konulardan bazıları:
   - ihtiyatlı sözler
   - olumsuzluk ("ne … ne")
@@ -139,7 +139,7 @@ Sohbet ekranından kopyalanan metinde kalan görünmez karakterler (sıfır geni
 - **`scripts/bolumle.py`:** Uzun belgeler için bölüm planı çıkarır.
 - **`scripts/tarama.py`:** Düzeltmeye başlamadan önce kalıp listesindeki izleri paragraf paragraf arar.
 - **`examples/`:** Altı metin türü için tam örnek: iş sağlığı duyurusu, iş e-postası, tez özeti, ürün metni, kişisel paylaşım, tıbbi özet. Her örnekte düzeltilen kalıplar, bilinçli olarak korunanlar ve anlamı kaydıracak kötü yeniden yazımlar gösterilir.
-- **`tests/` ve `evals/`:** Denetim aracını sınayan 195 hazır metin çifti (her biri için aracın vermesi gereken uyarı önceden belirlenmiş; 38'i ayrı bir projenin, text-forensics'in test kümesinden), ön taramayı sınayan 7 test ve skill'in bütün olarak sınandığı 9 senaryo.
+- **`tests/` ve `evals/`:** Denetim aracını sınayan 234 hazır metin çifti (her biri için aracın vermesi gereken uyarı önceden belirlenmiş; 38'i ayrı bir projenin, text-forensics'in test kümesinden), ön taramayı sınayan 11 test ve skill'in bütün olarak sınandığı 9 senaryo.
 
 Kalıp, yazım, bağlaç ve ritim dosyaları şu kaynaklar okunarak yazıldı: TDK'nin yazım kuralları ve sözlüğü, Türkçe dil bilgisi kaynakları, DergiPark'taki çalışmalar ve yapay zekâ metinleri üzerine akademik araştırmalar. Anlam kayması dosyasındaki kuralların çoğu Aynen'in kendi anlam koruma ilkesidir; dil bilgisi dayanakları öteki dosyalarda. Bu beş dosyanın sonunda kaynakçası var.
 
@@ -175,7 +175,7 @@ Bu sınama geliştirme sırasında bir sorunu da ortaya çıkardı: Skill o zama
 **Sınırlar:**
 - Örneklem küçüktür (16 metin), hakemler de dil modelidir. Codex ve Gemini kendi yazdıkları metinleri de değerlendirdi.
 - Kısa bir metni düzeltmek bile, skill'in kural ve açıklama dosyalarının okunması ve denetim adımları yüzünden yaklaşık 70 bin token tutar.
-- Denetim aracı bir süzgeçtir, anlamı okumaz. Bazı kaymaları ancak hedefli sorular ve denetçi yakalar: olayların sırasının yalnızca sözcük sırasından anlaşıldığı cümleler, "işçi", "müdür" gibi genel adlarda kimin kime ne yaptığının değişmesi.
+- Denetim aracı bir süzgeçtir, anlamı okumaz. Anlamı aynı kalan cümlelerde de sık sık KONTROL uyarısı verir; her uyarıya bakıp kararı sen verirsin. Bazı kaymaları ancak hedefli sorular ve denetçi yakalar: olayların sırasının yalnızca sözcük sırasından anlaşıldığı cümleler, "işçi", "müdür" gibi genel adlarda kimin kime ne yaptığının değişmesi.
 - Zaten iyi yazılmış bir metinde Aynen çok az şey değiştirir. Böyle bir metni Aynen'den geçirmek yerine, üzerinde yapılan değişiklikleri denetim aracıyla kontrol etmek daha mantıklıdır.
 
 ## Katkı
@@ -191,7 +191,7 @@ MIT. Ayrıntılar [`LICENSE`](LICENSE) dosyasında.
 ## English summary
 
 **Aynen** (Turkish for "exactly") is a Claude skill that removes AI-writing patterns from Turkish text **without changing what it says**. It includes:
-- a catalogue of 51 AI-writing patterns in Turkish, based on TDK (Turkish Language Association) and academic sources
+- a catalogue of 52 AI-writing patterns in Turkish, based on TDK (Turkish Language Association) and academic sources
 - 23 cases where meaning can drift
 - correction levels (light, medium, deep)
 - a stdlib-only Python checker that compares the source with the rewrite (numbers, units, footnote anchors, legal citations, links and DOIs, protected terms, invisible characters, hedges, negation, modality, conditions, event order)
@@ -199,6 +199,6 @@ MIT. Ayrıntılar [`LICENSE`](LICENSE) dosyasında.
 - a long-document workflow
 - a pre-scan that lists, paragraph by paragraph, the catalogue patterns that can be found by keyword
 - an AI-draft mode: in AI-written text, stock imagery and hype are simplified while the strength of each claim is kept
-- 202 regression tests and 9 eval cases
+- 245 regression tests and 9 eval cases
 
 In a test on 16 unseen texts (8 real texts from the web, 8 written by Codex and Gemini), Aynen's rewrites had no major meaning drift and one minor drift, as judged by Codex and Gemini. In the AI-written texts, 10–16% of the words changed, while texts that were already natural (a news story, a column, a public-agency page, an article abstract, a law-firm post) were left unchanged. It does not promise to evade AI detectors.

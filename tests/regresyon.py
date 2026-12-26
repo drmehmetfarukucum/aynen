@@ -15,7 +15,6 @@ bulması gereken kalıp kimlikleri verilir (tam olarak bunlar; boş liste hiç i
 Ayrıca tarama.py'deki her kalıp kimliğinin references/kaliplar.md'de bulunduğu denetlenir.
 "soru", hedefli sorularda geçmesi gereken türlerdir; boş liste hiç soru çıkmamasını bekler.
 """
-import importlib.util
 import json
 import os
 import sys
@@ -25,29 +24,28 @@ AD = {v: k for k, v in DUZEY.items()}
 BURASI = os.path.dirname(os.path.abspath(__file__))
 
 
-def yukle(yol):
-    sys.dont_write_bytecode = True  # scripts/ altına __pycache__ yazılmasın
-    spec = importlib.util.spec_from_file_location("anlam_denetimi", yol)
-    modul = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(modul)
-    return modul
-
-
 def main():
     ayrinti = "-v" in sys.argv
     yollar = [a for a in sys.argv[1:] if a != "-v"]
     betik = yollar[0] if yollar else os.path.join(BURASI, "..", "scripts", "anlam_denetimi.py")
-    denetim = yukle(betik)
+    klasor = os.path.dirname(os.path.abspath(betik))
+    sys.dont_write_bytecode = True  # scripts/ altına __pycache__ yazılmasın
+    sys.path.append(klasor)
+    import anlam_denetimi as denetim
+    try:
+        import bolumle
+    except ImportError:
+        bolumle = None
+    try:
+        import tarama
+    except ImportError:
+        tarama = None
     with open(os.path.join(BURASI, "vakalar.json"), encoding="utf-8") as f:
         vakalar = json.load(f)
 
-    bolumle_yolu = os.path.join(os.path.dirname(betik), "bolumle.py")
-    bolumle = yukle(bolumle_yolu) if os.path.exists(bolumle_yolu) else None
-    tarama_yolu = os.path.join(os.path.dirname(betik), "tarama.py")
-    tarama = yukle(tarama_yolu) if os.path.exists(tarama_yolu) else None
     gecen = 0
     if tarama:
-        with open(os.path.join(os.path.dirname(betik), "..", "references", "kaliplar.md"), encoding="utf-8") as f:
+        with open(os.path.join(klasor, "..", "references", "kaliplar.md"), encoding="utf-8") as f:
             kaliplar = f.read()
         eksik = sorted({k for k, _, _, _ in tarama.KALIPLAR if "### %s " % k not in kaliplar})
         vakalar.append({"id": "TARAMA-KIMLIK", "kimlik_eksik": eksik})

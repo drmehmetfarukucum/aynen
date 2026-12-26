@@ -13,7 +13,7 @@ Tıbbi metinde anlamı en çok temkin, olumsuzluk ve ilişki/neden ayrımı taş
 > Vardiyalı çalışma, iş sağlığında önemi giderek büyüyen kritik bir mesele hâline gelmiştir. Bu çalışmada bir lojistik deposunda çalışan 412 işçide gece vardiyası ile bel ağrısı arasındaki ilişki incelenmektedir. Veriler 2025 yılının Mart-Haziran döneminde yüz yüze görüşmeyle toplanmış, lojistik regresyon analiziyle değerlendirilmiştir. Bulgular, gece vardiyasında çalışanlarda bel ağrısı sıklığının gündüz vardiyasına göre daha yüksek olduğunu göstermektedir (OR 1,84; %95 GA 1,21–2,79; p=0,004). Bununla birlikte, yaş grupları arasında istatistiksel olarak anlamlı bir fark bulunmamıştır. Bu bulgular, gece çalışmasının bel ağrısıyla ilişkili olabileceğini düşündürmektedir. Vardiya planlamasında ergonomik risklerin göz önünde bulundurulması çok önemlidir.
 
 ---
-Denetim (metne dahil değil): seviye hafif · betik 0 KESİN, KONTROL satırları tek tek incelendi · iki yönlü önerme kontrolü yapıldı. Son okuma sizde.
+Denetim (metne dahil değil): hafif düzeltme · denetim aracı hata bulmadı, uyardığı 1 yere bakıldı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
@@ -45,7 +45,7 @@ Aşağıdaki metin akıcıdır ve yapay zeka izlerinin çoğunu temizler, ama ye
 
 > Vardiyalı çalışma iş sağlığının önemli konularından biri. Bir lojistik deposundaki 421 çalışanla yaptığımız bu çalışmada gece vardiyasının bel ağrısına etkisini inceledik. Gece çalışanlarda bel ağrısı daha sık görüldü (OR 1.84; p=0,004). Yaşın ise bir etkisi yoktu. Kısacası gece çalışması bel ağrısını artırıyor, bu yüzden vardiyalar ergonomik risklere göre planlanmalı.
 
-1. **412 → 421** ve **1,84 → 1.84**: değer ve biçim bozuldu, %95 GA düştü. Betik bunları KESİN olarak yakalar.
+1. **412 → 421** ve **1,84 → 1.84**: değer ve biçim bozuldu, %95 GA düştü. Denetim aracı bunları KESİN olarak yakalar.
 2. **işçi → çalışan:** terim değişti (ANL-14).
 3. **"yaptığımız ... inceledik":** Kaynakta olmayan "biz" eklendi ve edilgen anlatım birinci kişiye döndü (ANL-11, register).
 4. **"ilişki" → "etkisi", "ilişkili olabileceği" → "artırıyor":** ilişki nedenselliğe, temkin kesinliğe dönüştü (ANL-01, ANL-05).

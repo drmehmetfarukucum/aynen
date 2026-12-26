@@ -10,16 +10,13 @@ seçilir (Kaynakça, Kaynaklar, References, Bibliography ya da --koru parçası;
 başlıklarıyla birlikte). Çalışma parçaları korunmayan başlıklardan, başlık sınırında
 bölünerek, en çok 1.500 sözcük olacak biçimde toplanır. Çıkış kodu: 0, kullanım hatasında 2.
 """
-import importlib.util
 import os
 import re
 import sys
 
 sys.dont_write_bytecode = True  # scripts/ altına __pycache__ yazılmasın
-_spec = importlib.util.spec_from_file_location(  # -I betiğin klasörünü sys.path'e koymaz
-    "anlam_denetimi", os.path.join(os.path.dirname(os.path.abspath(__file__)), "anlam_denetimi.py"))
-ad = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(ad)
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))  # -I bu klasörü yola koymaz
+import anlam_denetimi as ad  # noqa: E402
 
 SINIR = 1500
 TANIM = re.compile(r"^\[\^[^\]\s]+\]:")  # shortcut: girintili devam satırı olan çok paragraflı dipnot tanımı ana metin sayılır

@@ -1,6 +1,16 @@
 # Bağlaçlar ve geçiş sözleri
 
-Bu dosya, Türkçe bağlaçların ve cümleler arasındaki geçiş sözlerinin hangi ilişkiyi kurduğunu gösterir. Bir eşanlamlılar listesi değildir: Aynı grupta duran iki söz bile çoğu zaman farklı bir ilişki kurar. Amaç, doğallaştırırken bir bağlacı silmenin, bölmenin ya da değiştirmenin ilişkiyi bozup bozmadığına karar vermektir.
+Bu dosya, Türkçe bağlaçların ve cümleler arasındaki geçiş sözlerinin hangi ilişkiyi kurduğunu gösterir. Bir eş anlamlılar listesi değildir: Aynı grupta duran iki söz bile çoğu zaman farklı bir ilişki kurar. Amaç, doğallaştırırken bir bağlacı silmenin, bölmenin ya da değiştirmenin ilişkiyi bozup bozmadığına karar vermektir.
+
+## Dizin
+
+1. Nasıl okunur
+2. Önce: bağlaç gerekli mi? (Yol 1 silme · Yol 2 noktayla bölme · Yol 3 zarf-fiil · Yol 4 de/da · Yol 5 virgül · koruyup sadeleştirme)
+3. İşlev envanteri (ekleme · güçlendirme ve ölçek · karşıtlık · beklenti çelişkisi ve kabul · sebep · sonuç · konuşanın çıkarımı · doğrulama · örnekleme ve özetleme · koşul · seçenek · dışlama ve düzeltme · ki)
+4. Anlam tuzakları
+5. Dağıtma tuzağı
+6. Yazım ve noktalama
+7. Kaynaklar
 
 ## Nasıl okunur
 
@@ -62,7 +72,7 @@ Aşağıdaki beş yol bağlaç yükünü azaltır. Her birinin bir anlam riski v
 - **Sonra:** *Teknisyen kapağı açıp filtreyi değiştirdi.*
 - **Anlam riski**
   - **Kip aktarımı:** -ıp almış fiil kendi zaman ve kip ekini taşımaz, ana yüklemin ekini paylaşır [Doğan 2023, s. 36, Delice'den aktararak]. Kipleri farklı iki yüklemi -ıp ile bağlama: "bildirir ve durdurabilir" → "bildirip durdurabilir" yazılırsa bildirim yükümlülüğü olanağa döner. Örnek ve ayrıntı: `cumle-ritmi.md` → D1, ANL-07.
-  - **İşlev bağlamdan çıkar:** -ıp sıra da eşzamanlılık da bildirebilir; -ınca ve -arak yeni bir sebep ya da şart ilişkisi ekleyebilir [Akay Ahmed ve Ekşi 2023, s. 19-20, 31]. Ayrıntı: `cumle-ritmi.md` → D1, D2, D7.
+  - **İşlev bağlamdan çıkar:** -ıp sıra da eş zamanlılık da bildirebilir; -ınca ve -arak yeni bir sebep ya da şart ilişkisi ekleyebilir [Akay Ahmed ve Ekşi 2023, s. 19-20, 31]. Ayrıntı: `cumle-ritmi.md` → D1, D2, D7.
   - **Özne:** Ediskun'a göre -ıp almış fiil sonraki fiille aynı kişi tarafından yapılır. Farklı özneli örnekler de vardır [Akay Ahmed ve Ekşi 2023, s. 20]. Özneleri farklı iki cümleyi -ıp ile bağlarsan kimin ne yaptığı belirsizleşebilir (ANL-19).
 
 ### Yol 4: de/da ile ekleme
@@ -93,7 +103,7 @@ Bazen bağlaç gereklidir ama ağırdır. O zaman aynı işlevi gören daha sade
 
 - **Önce:** *Ölçümler tekrarlandı. Bununla birlikte, ikinci ölçümde de aynı sapma görüldü.*
 - **Sonra:** *Ölçümler tekrarlandı. Ancak ikinci ölçümde de aynı sapma görüldü.*
-- Burada "Bununla birlikte" kabul olarak okunuyor: Ölçümün tekrarı, sapmanın kaybolmasını bekletir. "Ancak" aynı ilişkiyi kurar. Bağlaç "Ayrıca" olsaydı kabul ilişkisi kaybolurdu.
+- Burada "Bununla birlikte" kabul olarak okunuyor: Ölçüm tekrarlanınca sapmanın kaybolması beklenir. "Ancak" aynı ilişkiyi kurar. Bağlaç "Ayrıca" olsaydı kabul ilişkisi kaybolurdu.
 
 ## İşlev envanteri
 
@@ -294,7 +304,7 @@ Her madde şu sırayla verilir: söz · işlev · register · kaynak. Altında y
 
 **yani** · açıklama, yeniden söyleme · G, N · [TDK-GTS]
 - TDK: "demek oluyor ki"; "sözün kısası, doğrusu".
-- Yerine geçmez: *örneğin*; "yani" eşdeğeri verir, "örneğin" bir üyeyi. *hatta*; ölçek bildirmez.
+- Yerine geçmez: *örneğin*; "yani" eş değeri verir, "örneğin" bir üyeyi. *hatta*; ölçek bildirmez.
 - Örnek: *Sözleşme on iki ay, yani bir yıl sürecek.*
 
 **meğer / meğerse** · sonradan fark etme · G · [TDK-GTS]
@@ -393,7 +403,7 @@ Her madde şu sırayla verilir: söz · işlev · register · kaynak. Altında y
 ✗ *Kayıtlar dijital ortama taşındı. Arşiv odası boşaltıldı.* → *Kayıtlar dijital ortama taşındığı için arşiv odası boşaltıldı.* (Kaynakta sebep yok.)
 
 - **Önce:** *Kayıtlar dijital ortama taşındı. Arşiv odası boşaltıldı.*
-- **Sonra:** *Kayıtlar dijital ortama taşındı ve arşiv odası boşaltıldı.*
+- **Güvenli:** İki cümleyi olduğu gibi bırak. "Ve" bile burada sıra ya da sonuç sezdirir.
 
 Aşağıdaki çiftler eş anlamlı sanılır ama değildir. Her birinde soldaki söz sağdakiyle değiştirilirse ilişki değişir.
 
@@ -414,13 +424,13 @@ Aşağıdaki çiftler eş anlamlı sanılır ama değildir. Her birinde soldaki 
 
 **Denetimde bak:** Kaynaktaki her bağlaç yeni metinde aynı iki parça arasında, aynı işlevle duruyor mu? Yeni metindeki her bağlacın kaynakta bir karşılığı var mı?
 
-Denetim betiği bazı bağlaçların sayısını izler, işlevini okumaz. Bu tablodaki kaymalarla yapılan sınamada betik bir kısmına yalnızca bir KONTROL satırı verdi (ör. ama → oysa, demek ki → bu yüzden). Bir kısmını ise hiç görmedi (ör. hatta → ayrıca, -dığı sürece → -dığı takdirde, hem … hem → ya … ya). Uyarı çıkmaması ilişkinin korunduğunu göstermez.
+Denetim betiği bazı bağlaçların sayısını izler, işlevini okumaz. Bu tablodaki kaymalarla yapılan sınamada betik bir kısmına yalnızca bir KONTROL satırı verdi (ör. ama → oysa, demek ki → bu yüzden). Bir kısmını ise hiç görmedi (ör. hatta → ayrıca, -dığı sürece → -dığı takdirde). Uyarı çıkmaması ilişkinin korunduğunu göstermez.
 
 ## Dağıtma tuzağı
 
 Aynı ilişki için sırayla farklı bağlaç kullanmak da bir yapay zekâ izidir. Bir paragrafta art arda *Ancak … Bununla birlikte … Öte yandan … Buna karşın …* gelir, ama dördü de aynı ilişkiyi taşır.
 
-- **Kanıt:** Wikipedia'nın yapay zekâ metni rehberi, aynı sözü tekrarlamamak için eşanlamlılar arasında dolaşmayı ("elegant variation") daha çok eski modellerde görülen bir iz olarak sayar. Olası nedeni olarak bazı modellerin tekrarı cezalandıran ayarlarını gösterir [WP-AI]. İngilizce denemelerde ChatGPT metinlerinin sözcük çeşitliliği insan metinlerinden yüksek çıktı [Herbold 2023]. İngilizce haber metinlerinde ise sonuç tersineydi [Muñoz-Ortiz 2024]. Yani iz, türe ve modele göre değişir.
+- **Kanıt:** Wikipedia'nın yapay zekâ metni rehberi, aynı sözü tekrarlamamak için eş anlamlılar arasında dolaşmayı ("elegant variation") daha çok eski modellerde görülen bir iz olarak sayar. Olası nedeni olarak bazı modellerin tekrarı cezalandıran ayarlarını gösterir [WP-AI]. İngilizce denemelerde ChatGPT metinlerinin sözcük çeşitliliği insan metinlerinden yüksek çıktı [Herbold 2023]. İngilizce haber metinlerinde ise sonuç tersineydi [Muñoz-Ortiz 2024]. Yani iz, türe ve modele göre değişir.
 - **Ters iz:** Aynı bağlacı her cümlenin başına koymak da iz olabilir. ChatGPT-3'ün Türkçe bir metninde ardışık cümleler aynı "Ancak" kalıbıyla kurulmuştu [Coşar 2025, s. 382-383].
 - **Neden sorun:** Her bağlaç farklı bir ilişkiye işaret eder. "Bununla birlikte" kabul, "öte yandan" karşılık da bildirebilir. Dört farklı söz okuru dört farklı ilişki aramaya iter [değerlendirme].
 - **Kural:** Aynı ilişki için aynı bağlaç ya da hiç bağlaç. Farklı ilişki için farklı bağlaç. Eşanlamlılar arasında dolaşma; bağlaç gereksinimini azalt: Aynı türden maddeleri tek cümlede topla, karşılaştırmada "ise" kullan.
@@ -450,8 +460,8 @@ Erişim tarihi hepsi için 5 Kasım 2026.
 - **[AÜ-TUR237]** Ankara Üniversitesi Açık Ders Malzemeleri. *TUR237 Türkiye Türkçesi Sözcük Türleri, 12. hafta: Bağlaçlar.* https://acikders.ankara.edu.tr/mod/resource/view.php?id=88502 — Korkmaz'ın (*Türkiye Türkçesi Grameri*, 2014, s. 1095-1136) işlevsel sınıflandırması bu nottan aktarıldı; kitabın kendisi okunmadı.
 - **[Deniz ve Demir 2019]** Deniz, Kemalettin ve Demir, Elif. "İşlevlerine Göre Bağlaçları Konu Edinen Araştırmalar." *Millî Eğitim* 48 (Özel Sayı 1) (2019): 903-915. https://dergipark.org.tr/en/download/article-file/931223 — Türkçe öğretiminde bağlaçları işlevlerine göre inceleyen 21 çalışmayı derler. Bu dosyadaki işlev gruplarının (ekleme, karşıtlık, sebep, sonuç, açıklama, pekiştirme, şart, seçme) yaygınlığına dayanak olarak kullanıldı.
 - **[İşsever]** İşsever, Selçuk. *Türkçede Bilgi Yapısının Gerçekleşmesi: Konu ve Odak* (ders notu). Ankara Üniversitesi Açık Ders Malzemeleri. https://acikders.ankara.edu.tr/mod/resource/view.php?id=115977
-- **[Coşar 2025]** Coşar, Asiye Mevhibe. "Söz Dizimi Açısından ChatGPT'nin Türkçesine Bir Bakış." *Uludağ Üniversitesi Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi* 26/48 (2025): 377-389. (Makalenin kendi atıf satırı 2025 yılını verir; kabul tarihi 4 Kasım 2024.)
-- **[Bergin ve Atasoy 2026]** Bergin, Burak ve Atasoy, Arzu. "Söz Varlığı Unsurları Bağlamında Yapay Zekâ ve Öğrenci Metinleri Üzerine Bir İnceleme." *Uluslararası Türkçe Öğretimi Araştırmaları Dergisi* 6/2 (2026): 415-438. https://dergipark.org.tr/tr/download/article-file/5339956 — s. 425, Tablo 9 (en sık 50 sözcük). https://doi.org/10.21550/sosbilder.1568554
+- **[Coşar 2025]** Coşar, Asiye Mevhibe. "Söz Dizimi Açısından ChatGPT'nin Türkçesine Bir Bakış." *Uludağ Üniversitesi Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi* 26/48 (2025): 377-389. https://doi.org/10.21550/sosbilder.1568554 (Makalenin kendi atıf satırı 2025 yılını verir; kabul tarihi 4 Kasım 2024.)
+- **[Bergin ve Atasoy 2026]** Bergin, Burak ve Atasoy, Arzu. "Söz Varlığı Unsurları Bağlamında Yapay Zekâ ve Öğrenci Metinleri Üzerine Bir İnceleme." *Uluslararası Türkçe Öğretimi Araştırmaları Dergisi* 6/2 (2026): 415-438. https://dergipark.org.tr/tr/download/article-file/5339956 — s. 425, Tablo 9 (en sık 50 sözcük).
 - **[Herbold 2023]** Herbold, Steffen; Hautli-Janisz, Annette; Heuer, Ute; Kikteva, Zlata; Trautsch, Alexander. "AI, write an essay for me: A large-scale comparison of human-written versus ChatGPT-generated essays." arXiv:2304.14276v1, 2023. https://arxiv.org/abs/2304.14276
 - **[Kobak 2025]** Kobak, Dmitry; González-Márquez, Rita; Horvát, Emőke-Ágnes; Lause, Jan. "Delving into LLM-assisted writing in biomedical publications through excess vocabulary." arXiv:2406.07016v5, 3 Temmuz 2025. https://arxiv.org/abs/2406.07016
 - **[Muñoz-Ortiz 2024]** Muñoz-Ortiz, Alberto; Gómez-Rodríguez, Carlos; Vilares, David. "Contrasting Linguistic Patterns in Human and LLM-Generated News Text." *Artificial Intelligence Review* 57 (2024): 265. https://arxiv.org/abs/2308.09067

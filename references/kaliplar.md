@@ -1,11 +1,12 @@
 # Yapay zekâ kalıpları
 
-Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede toplar. Her kalıpta neye benzediği, neden yapay durduğu, nasıl düzeltileceği, hangi durumda dokunulmayacağı ve düzeltirken anlamın nerede kayabileceği yazılıdır. Örnek cümlelerin hepsi bu dosya için yazıldı ve `scripts/anlam_denetimi.py` ile sınandı.
+Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede toplar. Her kalıpta neye benzediği, neden yapay durduğu, nasıl düzeltileceği, hangi durumda dokunulmayacağı ve düzeltirken anlamın nerede kayabileceği yazılıdır. Örnek cümlelerin hepsi bu dosya için yazıldı ve `scripts/anlam_denetimi.py` ile sınandı.
 
 ## Kullanmadan önce
 
 - **Anlam önce gelir.** Her öneri `anlam-kaymasi.md`'deki kurallara (ANL-01…ANL-23) tabidir. Bir düzeltme temkini, dereceyi, kapsamı, olumsuzluğu, koşulu, kipi, zamanı, kanıtsallığı, özneyi, karşılaştırmayı, terimi, sayıyı ya da atfı değiştiriyorsa yapılmaz. İki dosya çatışırsa `anlam-kaymasi.md` kazanır.
 - **Kalıp kanıt değildir.** Bunlar olasılık işaretleridir. İnsanlar da aynı kalıpları kullanır. Tek bir kalıp bir metni yapay yapmaz; yoğunluğa ve birlikteliğe bak [WP-AI].
+- **İz çıkmaması da kanıt değildir.** Bu katalog için incelenen dokuz yeni model metninde sözcükle arama yalnızca dört iz buldu; belirgin olanlar cümlenin kuruluşundaydı (YPI-03, YPI-05, YPI-08) [gözlem; kaynak doğrulanamadı].
 - **Register belirler.** Aynı kalıp bir türde iz, başka bir türde olağan dildir. Her kalıbın **Dokunma** satırı bunu söyler. Akademik metinde "-mektedir", hukukta yükümlülük bildiren geniş zaman, tutanakta yükümlüyü adlandıran "tarafından" iz değildir.
 - **Yazarın sesi korunur.** Deneme, köşe yazısı ve konuşma metninde retorik soru, ironi, bilinçli tekrar, kısa vurucu cümle ve devrik cümle yazarın seçimidir (ANL-21). Kullanıcının yapay zekâ izinden yakındığı bir yapay zekâ taslağında bu istisnalar geçerli değildir (SKILL.md, "Yapay zekâ taslağı").
 - **İyi metne dokunma.** Zaten iyi yazılmış bir metinde değişiklik üretme. Gereksiz her değişiklik yalnızca risk ekler.
@@ -25,7 +26,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 | **ACL** · Açılış ve kapanış | ACL-01 Açılış dolgusu · ACL-02 Sohbet açılışı ve onay · ACL-03 Sohbet kapanışı · ACL-04 Kapanış dolgusu · ACL-05 Özet kapanış · ACL-06 Şablon değerlendirme kapanışı · ACL-07 Yol haritası duyurusu |
 | **KLS** · Klişe ve dolgu sözler | KLS-01 Bağlam klişeleri · KLS-02 "Söz konusu" sıklığı · KLS-03 "Önemli bir rol" ailesi · KLS-04 Önem ve miras şişirmesi · KLS-05 Süs pekiştirme · KLS-06 Moda sözcükler · KLS-07 Reklam dili · KLS-08 Vurgu dolgusu · KLS-09 Dolgu sıfat-fiil |
 | **DLB** · Dil bilgisi ve sözdizimi | DLB-01 "-mektedir" yığılması · DLB-02 "Olarak" ve "olup" fazlalığı · DLB-03 "Tarafından" fazlalığı · DLB-04 Ad-fiil yığılması · DLB-05 Ağır yardımcı fiil · DLB-06 Sona eklenen yorum |
-| **YPI** · Yapı ve ritim | YPI-01 Cümle uzunluğu tekdüzeliği · YPI-02 Üçlü sıralama · YPI-03 Kalıp tekrarı · YPI-04 Kendi sorup kendi cevaplama · YPI-05 Olumsuz koşutluk · YPI-06 Eş anlamlı döndürme · YPI-07 Ekleme geçişi yığılması |
+| **YPI** · Yapı ve ritim | YPI-01 Cümle uzunluğu tekdüzeliği · YPI-02 Üçlü sıralama · YPI-03 Kalıp tekrarı · YPI-04 Kendi sorup kendi cevaplama · YPI-05 Olumsuz koşutluk · YPI-06 Eş anlamlı döndürme · YPI-07 Ekleme geçişi yığılması · YPI-08 Özdeyiş gibi biten paragraf |
 | **CEV** · Çeviri etkisi | CEV-01 Çeviri deyim · CEV-02 "Sahip olmak" kalıbı · CEV-03 Gereksiz "bir" · CEV-04 Gereksiz zamir · CEV-05 İngilizce anlamıyla kullanılan sözcük · CEV-06 İngilizceden kelime kelime çevrilmiş isim zinciri |
 | **NOK** · Noktalama ve yazım | NOK-01 Uzun çizgi · NOK-02 Başlık büyük harfi · NOK-03 Ünlem bolluğu · NOK-04 İki noktalı ilan |
 | **BIC** · Biçim ve yerleşim | BIC-01 Madde işaretine düşkünlük · BIC-02 Kalın yazı bolluğu · BIC-03 Emoji · BIC-04 Gereksiz başlık · BIC-05 Sohbet ve şablon kalıntısı · BIC-06 Görüntülenmeyen Markdown işareti |
@@ -78,7 +79,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 - **Belirti:** Son paragrafın "Sonuç olarak", "Özetle", "Kısacası", "Tüm bunlar göz önüne alındığında" ile açılması.
 - **Neden yapay görünür:** Eski modeller metni "Sonuç" bölümü ve "özetle" sözleriyle kapatmaya yatkındı [WP-AI]. İncelenen bir ChatGPT-4 denemesi de "Sonuç olarak" ile başlayan bir paragrafla biter [COS25, s. 388].
 - **Ne yapılır:** Bağlaç yalnızca kapanışı duyuruyorsa sil, ardından gelen cümleyi koru. Bir çıkarımı önceki bulgulara bağlıyorsa koru ya da aynı bağı kuran bir sözle değiştir ("bu yüzden").
-- **Dokunma:** Makale ve raporun "Sonuç" başlıklı bölümü (başlığın ve bölümün kendisi); bulgudan yeni bir çıkarım bağlayan "sonuç olarak"; hukuki metinde hükme geçiş; uzun belgede yönetici özeti. Kısa bir özet paragrafının son cümlesinde yalnızca toparlama işi gören "Sonuç olarak" ise dolgudur ve silinebilir.
+- **Dokunma:** Makale ve raporun "Sonuç" başlıklı bölümü (başlığın ve bölümün kendisi); bulgudan yeni bir çıkarım bağlayan "sonuç olarak"; hukuki metinde hükme geçiş; uzun belgede yönetici özeti. Ayrım için cümleye bak: Önceki bulgunun sonucunu söylüyorsa bağ kalır; yalnızca toparlıyor ya da yeni bir öneri veya değerlendirme getiriyorsa "Sonuç olarak" dolgudur, silinir.
 - **Anlam riski:** ANL-06 (çıkarım bağı düşer), ANL-07 (kapanıştaki önerinin kipi), ANL-01 (temkin).
 - **Ayrıntı:** `baglaclar-ve-gecisler.md` → "sonuç olarak / sonuçta", "kısacası" ve Yol 1.
 - **Önce → Sonra:** *Sonuç olarak, düzenli mola vermek, uzun süre ekran başında çalışan kişilerde göz yorgunluğunu azaltmaya yardımcı olabilir.* → *Düzenli mola vermek, uzun süre ekran başında çalışan kişilerde göz yorgunluğunu azaltmaya yardımcı olabilir.*
@@ -136,7 +137,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 
 ### KLS-03 · "Önemli bir rol oynamaktadır" ailesi
 
-- **Belirti:** "önemli bir rol oynamaktadır", "kilit bir rol üstlenmektedir", "katkıda bulunmaktadır", "olanak sağlamaktadır", "zemin hazırlamaktadır", "büyük önem taşımaktadır" kalıplarının aynı metinde yinelenmesi.
+- **Belirti:** "önemli bir rol oynamaktadır", "kilit bir rol üstlenmektedir", "katkıda bulunmaktadır", "olanak sağlamaktadır", "zemin hazırlamaktadır", "büyük önem taşımaktadır", "hayati önem taşımaktadır" kalıplarının aynı metinde yinelenmesi.
 - **Neden yapay görünür:** 147 ChatGPT-4o mini metninde en sık deyim "rol oynamak"tır (105 kez). "Olanak sağlamak" 99, "katkıda bulunmak" 87, "zemin hazırlamak" 20 kez geçer. Aynı konulardaki 147 öğrenci metninde "rol oynamak" en sık 50 deyim arasında yoktur; "katkıda bulunmak" 7 kez geçer [BA26, s. 427]. Sözlükte "rol oynamak"ın mecaz anlamı zaten "önemli etkisi olmak"tır [TDK-GTS].
 - **Ne yapılır:** İlişkinin türünü koruyarak kalıbı çeşitlendir. Katkıysa "payı var", "katkı sağlar"; önem değerlendirmesiyse "için önemlidir". Hiçbirini neden fiiline ("belirler", "artırır", "çok etkiler") çevirme.
 - **Dokunma:** Akademik metinde tek tük "önemli rol oynar" olağandır; başka bir çalışmanın bulgusunu aktaran cümlede söz aynen kalır; tiyatro ve sinemada gerçek rol.
@@ -156,14 +157,14 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 
 - **Belirti:** Ölçülebilir bir büyüklük bildirmeyen, çoğu zaman üst üste binen pekiştirmeler: "son derece kritik", "inanılmaz derecede", "muazzam", "hayati öneme sahip", "olağanüstü".
 - **Neden yapay görünür:** 2024 PubMed özetlerinde fazla kullanılan sözcüklerin hemen hepsi içerik değil üslup sözcüğüdür; 319 sözcüğün yaklaşık üçte ikisi fiil, altıda biri sıfattır ("crucial" örnekler arasındadır) [KOB25]. "Kritik" sözlükte "endişe verici, çok tehlikeli (durum)" ya da "nazik" anlamındadır; "çok önemli" anlamındaki kullanım sözlükte yoktur [TDK-GTS].
-- **Ne yapılır:** Pekiştirme yığılmasında birini bırak ("son derece kritik bir öneme sahip" → "son derece önemli"). Tek bir süsü eş güçte sade bir sözle değiştir ("inanılmaz derecede hızlı" → "çok hızlı"). Gücü düşürme.
+- **Ne yapılır:** Pekiştirme yığılmasında birini bırak ("son derece kritik bir öneme sahip" → "çok önemli"). Tek bir süsü eş güçte sade bir sözle değiştir ("inanılmaz derecede hızlı" → "çok hızlı"; "son derece kritik bir risk" → "çok ciddi bir risk"). Gücü düşürme.
 - **Dokunma:** Derece sözleri ("büyük ölçüde", "anlamlı düzeyde", "neredeyse") iddianın parçasıdır (ANL-02); tıpta ve mühendislikte "kritik" bir terimdir (kritik hasta, kritik sıcaklık); güvenlik uyarısındaki vurgu; reklamda ve konuşma dilinde abartı türün sesidir.
 - **Anlam riski:** ANL-02 (güç düşer ya da artar), ANL-14 (terim), ANL-07 (uyarının gücü).
-- **Önce → Sonra:** *Laboratuvarda koruyucu gözlük takmak son derece kritik bir öneme sahiptir.* → *Laboratuvarda koruyucu gözlük takmak son derece önemlidir.*
+- **Önce → Sonra:** *Laboratuvarda koruyucu gözlük takmak son derece kritik bir öneme sahiptir.* → *Laboratuvarda koruyucu gözlük takmak çok önemlidir.*
 
 ### KLS-06 · Moda sözcükler
 
-- **Belirti:** "yolculuk" (öğrenme yolculuğu, sürdürülebilirlik yolculuğu), "serüven", "ekosistem" (girişim ekosistemi), "sinerji", "vizyon", "değer katmak", "keşfetmek".
+- **Belirti:** "yolculuk" (öğrenme yolculuğu, dönüşüm yolculuğu, "yeni yolculuklara"), "serüven", "ekosistem" (girişim ekosistemi), "sinerji", "vizyon", "değer katmak", "keşfetmek".
 - **Neden yapay görünür:** Sözlükte "yolculuk"un mecaz anlamı bir zamana ya da mekâna zihinsel olarak gitmektir; "ekosistem" yalnızca ekolojik bir sistemdir [TDK-GTS]. Süreç ya da kurum ağı anlamındaki kullanımlar sözlükte yoktur. İncelenen bir ChatGPT-4 denemesinde "yolculuk" 3, "serüven" 2 kez geçer ve metin bir "keşif yolculuğu" mecazıyla biter [COS25, s. 381–382, 388].
 - **Ne yapılır:** Mecazın arkasındaki somut sözü kullan ("kariyer yolculuğu" → "kariyer", "sürdürülebilirlik yolculuğu" → "sürdürülebilirlik çalışmaları"). Somut karşılık kaynaktan çıkmıyorsa uydurma. Sade karşılık aynı şeyi anlatmıyorsa ("sinerji" ile "iş birliği" aynı değildir) sözü bırak.
 - **Dokunma:** "Dijital dönüşüm" ve "kentsel dönüşüm" sözlükte kayıtlı birleşik sözlerdir [TDK-GTS]; program, proje ve kurum adları; biyolojide "ekosistem"; gezi yazısında gerçek "yolculuk"; yazarın bilinçli mecazı.
@@ -207,7 +208,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 - **Belirti:** E-posta, blog, duyuru ya da ürün açıklamasında art arda yüklemlerin "-mektedir/-maktadır" ile kurulması.
 - **Neden yapay görünür:** "-mAktA" günlük konuşmada hemen hiç kullanılmaz; ağırlıkla resmi, idari, ticari, akademik ve öğretici metinlerde görülür, edebi metinde de yaygın değildir [AKS11, s. 337]. Bu dağılımı Ergin (1977) ve Göksel ve Kerslake (2005) de kaydeder [AKS11'in aktarımıyla, s. 336–337]. Akaslan farkın biçemsel değil sözcelemsel olduğunu savunur; kullanım dağılımı ise değişmez. "-mekte-dir" ayrıca her zaman kesinlik katar [AKS11, s. 336]. Gündelik metinde zincirleme kullanım bürokratik bir ses verir.
 - **Ne yapılır:** Gündelik registerda süren durumu "-iyor", genel doğruyu geniş zamanla yaz. Zamanı ve görünüşü koru. "-mıştır"ı yalnızca tamamlanmışlık bildiriyorsa "-dı" yap (ANL-09).
-- **Dokunma:** Akademik, resmi, idari ve hukuki metinde "-mektedir" zinciri türün olağan dilidir; hafif seviyede akademik metne dokunma; dergi ya da kurum kuralı belirler; mevzuatta geniş zaman yükümlülük bildirir.
+- **Dokunma:** Akademik, tıbbi, hukuki, mevzuat metninde ve makama yazılan resmî yazıda "-mektedir" zinciri türün olağan dilidir. Çalışanlara giden duyuru, olay raporu ve iş yazışması bu gruba girmez, orada azaltılır; dergi ya da kurum kuralı belirler; mevzuatta geniş zaman yükümlülük bildirir.
 - **Anlam riski:** ANL-08 (süren durum bitmiş olaya döner), ANL-09, ANL-10 (-DIr kesinliği), ANL-07.
 - **Ayrıntı:** `cumle-ritmi.md` → Teşhis (3. işaret) ve D6.
 - **Önce → Sonra:** *Kafeteryada bu hafta bakım çalışması yapılmaktadır. Bu nedenle öğle yemeği ikinci katta verilmektedir.* → *Kafeteryada bu hafta bakım çalışması yapılıyor. Bu nedenle öğle yemeği ikinci katta veriliyor.*
@@ -284,9 +285,9 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 
 ### YPI-03 · Kalıp tekrarı
 
-- **Belirti:** Ardışık cümlelerin aynı iskeletle kurulması: "Bazıları için X … Bazıları için Y … Bazıları için Z"; aynı "Ancak … ve … bizi daha … yapar" yapısının paragraf paragraf yinelenmesi.
+- **Belirti:** Ardışık cümlelerin aynı iskeletle kurulması: "Bazıları için X … Bazıları için Y … Bazıları için Z"; kişisel paylaşımda "Birincisi, … İkincisi, … Üçüncüsü, …" diye aynı kuruluşla sayılan dersler; aynı "Ancak … ve … bizi daha … yapar" yapısının paragraf paragraf yinelenmesi.
 - **Neden yapay görünür:** ChatGPT-3'ün Türkçe denemesinde aynı öge dizilişi ve aynı cümle iskeleti defalarca yinelenir; yazar bunu hazır kalıpların kendi içinde yinelenmesine bağlar [COS25, s. 382]. ChatGPT metinleri aynı sözcük ve deyimleri öğrenci metinlerinden daha sık yineler [BA26, s. 430–431].
-- **Ne yapılır:** Yinelenen iskeletlerden birini ya da ikisini farklı kur (öğe sırası, eksiltili cümle). Her önermeyi ve niceleyiciyi koru.
+- **Ne yapılır:** Yinelenen iskeletlerden birini ya da ikisini farklı kur (öğe sırası, eksiltili cümle). Sayılan derslerde sıra sözlerini azalt; derslerin sayısını ve sırasını koru, girişte "üç ders" yazıyorsa üçü de seçilebilir kalsın. Her önermeyi ve niceleyiciyi koru.
 - **Dokunma:** Bilinçli tekrar (anafora) yazarın sesidir; şiir, hitabet, slogan; şartname ve mevzuatta aynı kuruluş bir kesinlik aracıdır.
 - **Anlam riski:** ANL-21 (bilinçli tekrar), ANL-12 (öğe sırası değişince vurgu kayar), ANL-20 (dağılım).
 - **Ayrıntı:** `cumle-ritmi.md` → Teşhis (2. işaret), D7 ve Odak ve vurgu.
@@ -304,9 +305,9 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 
 ### YPI-05 · Olumsuz koşutluk ve düzeltici çerçeve
 
-- **Belirti:** Kimsenin ileri sürmediği bir yanılgıyı düzelterek söze girmek: "Bu yalnızca bir X değil, aynı zamanda bir Y'dir.", "Mesele X değil, Y.", "X yerine Y'ye bakmak gerekir."
-- **Neden yapay görünür:** "Yalnızca X değil, Y de" ve "X değil, Y" kalıpları yapay zekâ metninin bilinen izleridir; 2026 ortasından sonraki modellerde "X yerine Y" diye düzelten çerçeveler de görülür [WP-AI]. "Aynı zamanda" ChatGPT metinlerinde en sık 14. sözcüktür (295 kez); öğrenci metinlerinde en sık 50 sözcük arasında yoktur [BA26, s. 425].
-- **Ne yapılır:** "Yalnızca X değil, aynı zamanda Y" → "hem X hem Y". Karşıtlık gerçek bir görüşe cevapsa (kaynakta o görüş varsa) koru.
+- **Belirti:** Kimsenin ileri sürmediği bir yanılgıyı düzelterek söze girmek: "Bu yalnızca bir X değil, aynı zamanda bir Y'dir.", "Mesele X değil, Y.", "X yerine Y'ye bakmak gerekir." Kısa bir metinde üç ya da daha çok "X değil, Y" karşıtlığı da aynı izdir.
+- **Neden yapay görünür:** "Yalnızca X değil, Y de" ve "X değil, Y" kalıpları yapay zekâ metninin bilinen izleridir; 2026 ortasından sonraki modellerde "X yerine Y" diye düzelten çerçeveler de görülür [WP-AI]. Bir yapay zekâ tespit şirketinin ölçümüne göre "yalnızca X değil, Y" yapısı yapay zekâ metninde insan metnine göre yaklaşık üç kat sık geçer ve model güncellemeleriyle azalmamıştır [OKS26]. "Aynı zamanda" ChatGPT metinlerinde en sık 14. sözcüktür (295 kez); öğrenci metinlerinde en sık 50 sözcük arasında yoktur [BA26, s. 425].
+- **Ne yapılır:** "Yalnızca X değil, aynı zamanda Y" → "hem X hem Y". Karşıtlık yineleniyorsa birini bırak, ötekilerin kuruluşunu değiştir ve iki öğeyi de koru: "Bu tarif ustalık değil, sabır ister" → "Bu tarif sabır ister, ustalık istemez". Karşıtlık gerçek bir görüşe cevapsa (kaynakta o görüş varsa) koru.
 - **Dokunma:** Tartışma ve eleştiri metninde gerçek bir karşı görüşe cevap; hukukta "X değil, Y uygulanır" bir ayrım hükmüdür; yazarın sesi.
 - **Anlam riski:** ANL-04 (olumsuzluğun neye bağlı olduğu), ANL-12 ("yalnızca" odağı), ANL-18.
 - **Ayrıntı:** "yalnızca"nın yeri için `cumle-ritmi.md` → Odak ve vurgu; "hem … hem" ve "değil" için `baglaclar-ve-gecisler.md` → İşlev envanteri.
@@ -332,15 +333,24 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 - **Ayrıntı:** `baglaclar-ve-gecisler.md` → Yol 1, Yol 4, "ayrıca" maddesi ve Dağıtma tuzağı.
 - **Önce → Sonra:** *Yeni ofiste her katta bir dinlenme alanı var. Bunun yanı sıra, otoparkta elektrikli araçlar için şarj noktaları bulunuyor. Ayrıca, bina metro istasyonuna yürüme mesafesinde.* → *Yeni ofiste her katta bir dinlenme alanı var. Otoparkta elektrikli araçlar için şarj noktaları bulunuyor. Bina metro istasyonuna yürüme mesafesinde.*
 
+### YPI-08 · Özdeyiş gibi biten paragraf
+
+- **Belirti:** Paragrafların art arda kısa, genelleyen ve alıntılanmak için yazılmış gibi duran bir cümleyle bitmesi: "Doğru zamanda durabilmek de bir stratejidir.", "Kolaylık artıyor, temas azalıyor.", "Ve belki de asıl cesaret budur."
+- **Neden yapay görünür:** Bu katalog için incelenen dokuz yeni model metninden ikisinde görüldü: bir kişisel paylaşım ve bir köşe yazısı [gözlem; kaynak doğrulanamadı].
+- **Ne yapılır:** Cümle paragrafın söylediğini yineliyorsa önceki cümleye bağla ya da somut hâliyle, düz söyle. Yeni bir yargı bildiriyorsa yargıyı koru, yalnızca söyleyişini sadeleştir. Birden çok paragraf böyle bitiyorsa birini bırakıp ötekilerin kuruluşunu değiştir. Konuyla ilgisi olmayan genel bir özdeyişse KLS-07 ve TON-06 geçerlidir.
+- **Dokunma:** Gerçek bir köşe yazarının, konuşmacının ya da şairin kapanışı; slogan; tek başına bir tane olması iz değildir.
+- **Anlam riski:** ANL-15 (yargı silinir), ANL-02 (gücü değişir), ANL-06 (önceki cümleyle kaynakta olmayan bir sebep bağı kurulur), ANL-21 (yazarın vurucu cümlesi).
+- **Önce → Sonra:** *İlk ay her siparişi kendim hazırladım ve hiçbirini zamanında yetiştiremedim. İşi paylaşmak da bir beceridir.* → *İlk ay her siparişi kendim hazırladım ve hiçbirini zamanında yetiştiremedim; işi paylaşmak da beceri ister.*
+
 ---
 
 ## CEV · Çeviri etkisi
 
 ### CEV-01 · Çeviri deyim
 
-- **Belirti:** İngilizce deyimlerin sözcüğü sözcüğüne çevirisi: "günün sonunda" (sonuçta), "masaya getirmek" (beraberinde getirmek, katmak), "fark yaratmak", "oyunun kurallarını değiştirmek", "kutunun dışında düşünmek", "aynı sayfada olmak"; e-postanın başında "Umarım bu e-posta sizi iyi bulur."
+- **Belirti:** İngilizce deyimlerin sözcüğü sözcüğüne çevirisi: "günün sonunda" (sonuçta), "masaya getirmek" (beraberinde getirmek, katmak), "fark yaratmak", "oyunun kurallarını değiştirmek", "kutunun dışında düşünmek", "aynı sayfada olmak", "bir üst seviyeye taşımak", "bir adım öteye taşımak"; e-postanın başında "Umarım bu e-posta sizi iyi bulur."
 - **Neden yapay görünür:** "Günün sonunda", "masaya getirmek" ve "fark yaratmak" Güncel Türkçe Sözlük'te deyim olarak yer almaz. Türkçede yerleşik "masaya yatırmak" ise başka anlamdadır: bir konuyu araştırmak, enine boyuna tartışmak [TDK-GTS]. Bu kalıpların İngilizceden geçtiği gözleme dayanır [gözlem; kaynak doğrulanamadı].
-- **Ne yapılır:** Türkçedeki yerleşik karşılığı aynı anlam ve güçte kullan. Mecazın ne kastettiği belli değilse sor ("aynı sayfada olmak": aynı fikirde olmak mı, aynı bilgiye sahip olmak mı?). E-postadaki çeviri iyi dilek cümlesini aynı işi gören olağan bir sözle değiştir ("Umarım iyisinizdir.") ya da kullanıcıya sorarak sil; ardından gelen selamlamaya ve hitaba dokunma (ACL-02).
+- **Ne yapılır:** Türkçedeki yerleşik karşılığı aynı anlam ve güçte kullan. Mecazın ne kastettiği belli değilse sor ("aynı sayfada olmak": aynı fikirde olmak mı, aynı bilgiye sahip olmak mı?). E-postadaki çeviri iyi dilek cümlesini aynı işi gören olağan bir sözle değiştir ("Umarım iyisinizdir."); ardından gelen selamlamaya ve hitaba dokunma (ACL-02).
 - **Dokunma:** Gerçek anlamda kullanım ("Günün sonunda kasayı sayarız." = akşam); kullanıcının ekip içi yazışmada bilerek kullandığı iş jargonu; alıntı.
 - **Anlam riski:** ANL-08 (gerçek zaman bildiren "günün sonunda"), ANL-02, ANL-14.
 - **Önce → Sonra:** *Yeni proje yöneticimiz, sağlık sektöründeki on yıllık deneyimini masaya getiriyor. Günün sonunda, hepimiz aynı hedef için çalışıyoruz.* → *Yeni proje yöneticimiz, sağlık sektöründeki on yıllık deneyimini beraberinde getiriyor. Sonuçta hepimiz aynı hedef için çalışıyoruz.*
@@ -380,7 +390,6 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 - **Dokunma:** Sözcük Türkçe anlamıyla kullanıldığında ("dramatik bir sahne", "agresif davranış"); tıpta ve mühendislikte terim olan "kritik"; marka ve kampanya adları.
 - **Anlam riski:** ANL-02 (büyüklük ve hız), ANL-14 (terim), ANL-16 ("ele almaya başladı" → "çözdü").
 - **Önce → Sonra:** *Yeni yazılımla birlikte iade taleplerinde dramatik bir düşüş yaşandı ve ekip kalan şikâyetleri adreslemeye başladı.* → *Yeni yazılımla birlikte iade taleplerinde keskin bir düşüş yaşandı ve ekip kalan şikâyetleri ele almaya başladı.*
-
 
 ### CEV-06 · İngilizceden kelime kelime çevrilmiş isim zinciri
 
@@ -515,7 +524,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 - **Belirti:** Başlık ve madde başlarında süs emojisi (🚀, ✅, 💡, 📌); resmi ya da bilgi veren metinde emoji.
 - **Neden yapay görünür:** Yapay zekâ metninde emojiler çoğu zaman bölüm başlıklarının ve madde başlarının önüne konur [WP-AI].
 - **Ne yapılır:** Süs emojisini sil. Emoji bir anlam taşıyorsa (✅ tamamlandı, ❌ yok ya da yapılmadı) bunu sözle yaz. Metinde zaten yazıyorsa yalnızca emojiyi sil.
-- **Dokunma:** Sosyal medya; kullanıcının kendi mesajlaşma üslubu; durumu emojiyle gösteren tablolar.
+- **Dokunma:** Sosyal medya; kullanıcının kendi mesajlaşma üslubu; ürün metninde markanın bilinen üslubu (bilinmiyorsa sil ve notta söyle); durumu emojiyle gösteren tablolar.
 - **Anlam riski:** ANL-04 (❌ bir olumsuzluk taşır), ANL-16 (✅ tamamlanma bilgisi), ANL-21 (ironik emoji).
 - **Önce → Sonra:**
 
@@ -684,7 +693,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 51 kalıbı sekiz kümede to
 
 ## Kaynaklar
 
-Erişim tarihi hepsi için 5 Kasım 2026'dır. Sayfa numaraları yalnızca okunan tam metinlerden verilmiştir.
+Başka bir tarih yazılmadıkça erişim tarihi 5 Kasım 2026'dır. Sayfa numaraları yalnızca okunan tam metinlerden verilmiştir.
 
 - **[TDK-NOK]** Türk Dil Kurumu. *Yazım Kılavuzu: Noktalama İşaretleri* (uzun çizgi, kısa çizgi, virgül, ünlem, iki nokta, tırnak). https://yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html ve https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/
 - **[TDK-BH]** Türk Dil Kurumu. *Büyük Harflerin Kullanıldığı Yerler* (md. 21 ve uyarısı; E; iki noktadan sonra büyük harf). https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/
@@ -698,3 +707,4 @@ Erişim tarihi hepsi için 5 Kasım 2026'dır. Sayfa numaraları yalnızca okuna
 - **[HER23]** Herbold, Steffen; Hautli-Janisz, Annette; Heuer, Ute; Kikteva, Zlata; Trautsch, Alexander (2023). "A large-scale comparison of human-written versus ChatGPT-generated essays." *Scientific Reports* 13. https://arxiv.org/abs/2304.14276 (yalnızca özet okundu).
 - **[MUN24]** Muñoz-Ortiz, Alberto; Gómez-Rodríguez, Carlos; Vilares, David (2024). "Contrasting linguistic patterns in human and LLM-generated news text." *Artificial Intelligence Review* 57, 265. https://arxiv.org/abs/2308.09067 (yalnızca özet okundu).
 - **[WP-AI]** Wikipedia (WikiProject AI Cleanup). "Wikipedia:Signs of AI writing." https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing. Topluluk tarafından güncellenen, gözleme dayalı bir rehberdir; kendisi de işaretlerin kanıt olmadığını vurgular. BIC-06 için "Markup irregularities" bölümü okundu.
+- **[OKS26]** Gazete Oksijen (15 Temmuz 2026). "'Yalnızca… değil, ayrıca…': Yapay zeka neden bu kalıbı kullanmaktan vazgeçemiyor?" https://gazeteoksijen.com/bilim-ve-teknoloji/yalnizca-degil-ayrica-yapay-zeka-neden-bu-kalibi-kullanmaktan-vazgecemiyor-282429 (Pangram'ın ölçümü bu haberin aktarımıyla kullanıldı; veri kümesi haberde anlatılmıyor. Erişim: 26 Aralık 2026.)

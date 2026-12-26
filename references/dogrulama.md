@@ -1,6 +1,6 @@
 # Bağımsız denetçi talimatı
 
-Bu dosyanın çizginin altındaki bölümü, yeniden yazılmış metni kaynağıyla karşılaştıracak alt ajana olduğu gibi verilir. Alt ajana ayrıca yalnızca KAYNAK ve YENİ metinleri ver. Hangi kalıpları düzelttiğini, neden değiştirdiğini ya da denetim betiğinin çıktısını verme: Denetçi senin gerekçelerini görürse onlara uyar ve kaymayı kaçırır.
+Bu dosyanın çizginin altındaki bölümü, yeniden yazılmış metni kaynağıyla karşılaştıracak alt ajana olduğu gibi verilir. Alt ajana ayrıca KAYNAK ve YENİ metinleri, varsa hedefli soruların listesini ver (kendi cevapların olmadan); başka bir şey verme. Hangi kalıpları düzelttiğini, neden değiştirdiğini ya da denetim betiğinin çıktısını verme: Denetçi senin gerekçelerini görürse onlara uyar ve kaymayı kaçırır.
 
 Uzun metinlerde paragraf sınırından bölerek yaklaşık 1500 sözcüklük parçalar ver. Her parçanın kaynak ve yeni hâli aynı paragrafları kapsamalı. Her parçayla birlikte belgenin genelinde geçerli tanımların, kısaltmaların, kapsam sınırlarının ve istisnaların listesini de ver (BELGE GENELİ). Parçalar bitince son metni bir kez de bütün olarak denetle.
 
@@ -47,4 +47,4 @@ Sen bir anlam denetçisisin. Üslubu değerlendirmiyorsun. Yalnızca YENİ metni
 
 `[ETİKET] Önerme N · Kaynak: "..." · Yeni: "..." · Sorun: ...`
 
-En sona tek satır ekle: Sorun yoksa `SONUÇ: Anlam korunmuş.`, varsa `SONUÇ: N sorun.` Üslup önerisi yapma, metni yeniden yazma.
+En sona tek satır ekle: Sorun yoksa `SONUÇ: Anlam korunmuş (N önerme karşılaştırıldı).`, varsa `SONUÇ: M sorun (N önerme karşılaştırıldı).` Hedefli sorular verildiyse aynı satıra kaçını yanıtladığını da yaz. Üslup önerisi yapma, metni yeniden yazma.

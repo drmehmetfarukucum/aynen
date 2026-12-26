@@ -1,14 +1,14 @@
 # Yazım ve noktalama
 
-Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını toplar. Kurallar TDK'nın çevrim içi yazım kuralları sayfalarına ve Güncel Türkçe Sözlük'e dayanır. Bir yazım düzeltmesi anlamı değiştirebiliyorsa `anlam-kaymasi.md` kazanır.
+Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını toplar. Kurallar TDK'nin çevrim içi yazım kuralları sayfalarına ve Güncel Türkçe Sözlük'e dayanır. Bir yazım düzeltmesi anlamı değiştirebiliyorsa `anlam-kaymasi.md` kazanır.
 
 ## Okuma anahtarı
 
-- **Etiket:** `[TDK-NOK Virgül 10]` şu demektir: TDK'nın "Noktalama İşaretleri (Açıklamalar)" sayfası, Virgül bölümü, 10. madde. Etiketlerin bağlantıları en sondaki Kaynaklar bölümündedir.
+- **Etiket:** `[TDK-NOK Virgül 10]` şu demektir: TDK'nin "Noktalama İşaretleri (Açıklamalar)" sayfası, Virgül bölümü, 10. madde. Etiketlerin bağlantıları en sondaki Kaynaklar bölümündedir.
 - **Yanlış → Doğru:** Anlamı koruyan düzeltme. Her çift `scripts/anlam_denetimi.py` ile sınandı ve KESİN sonuç vermedi.
 - **Doğru + betik uyarısı:** Anlamı koruyan ama betiğin uyarı verebileceği düzeltme: özel adın kesmesi, kısaltma noktası, alıntıdaki tırnak, yüzde işaretinin boşluğu. Betik bu değişikliği KONTROL olarak bildirebilir; kaynakla karşılaştırıp onayla.
 - **Kayma:** Yazımın ya da noktalamanın anlamı bilerek değiştirdiği örnek. Bunlar uygulanmaz, tanınır.
-- **[Aynen tercihi]:** TDK'nın değil, bu skill'in uygulama kararı.
+- **[Aynen tercihi]:** TDK'nin değil, bu skill'in uygulama kararı.
 - **[kaynak doğrulanamadı]:** Okunan TDK sayfalarında karşılığı bulunamayan kural.
 
 ## Dizin
@@ -79,7 +79,7 @@ Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını topl
 
 - **YN-24** Cümle içinde virgüllerle ayrılmış tür ya da takımları birbirinden ayırır [TDK-NOK Noktalı Virgül 1]. Gruplama bilgisi taşır (YA-03).
 - **YN-25** Ögeleri arasında virgül bulunan sıralı cümleleri ayırır [TDK-NOK Noktalı Virgül 2]. İkiden çok eş değer ögesinde virgül bulunan cümlede özneden sonra da konabilir [TDK-NOK Noktalı Virgül 3]. Bu kullanım isteğe bağlıdır. Varsa koru.
-- **Not:** Grup ayırmayan bir noktalı virgülü noktaya çevirmek güvenlidir. Virgüle çevirmek grupları silebilir. [Aynen tercihi]
+- **Not:** Grup ayırmayan bir noktalı virgülü noktaya çevirmek çoğu zaman güvenlidir. Baştaki koşul, sebep, temkin ya da olumsuzluk ikinci bölümü de kapsıyorsa dokunma: *Onay gelirse iş başlar; ekip sahaya çıkar.* (ANL-17). Virgüle çevirmek grupları silebilir. [Aynen tercihi]
 
 ### İki nokta
 
@@ -98,7 +98,7 @@ Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını topl
 - **YN-31** Bilinmeyen ya da kuşkulu bilgi için ayraç içinde kullanılır: *1987 (?)* [TDK-NOK Soru 3; Yay Ayraç 7]. Silinirse kuşku kalkar (YA-04).
 - **YN-32** "mı/mi" ile kurulan yan cümle, temel cümlenin zarf tümleciyse sona soru işareti konmaz. Sıralı soru cümlelerinde işaret en sona konur [TDK-NOK Soru UYARI'ları].
   - Yanlış → Doğru: *Alarm çaldı mı binayı boşaltıyoruz?* → *Alarm çaldı mı binayı boşaltıyoruz.*
-  - Yanlış → Doğru: *Rapor bu hafta mı? Gelecek hafta mı?* → *Rapor bu hafta mı, gelecek hafta mı?*
+  - Yanlış → Doğru: *Rapor bu hafta mı?, gelecek hafta mı?* → *Rapor bu hafta mı, gelecek hafta mı?*
 
 ### Ünlem
 
@@ -114,7 +114,7 @@ Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını topl
 
 ### Uzun çizgi ( — )
 
-- **YN-39** TDK'ya göre uzun çizgi, satır başına alınan konuşmaları gösterir. Buna konuşma çizgisi denir. Oyunlarda konuşanın adından sonra da konabilir. Konuşma tırnak içinde verilmişse kullanılmaz [TDK-NOK Uzun Çizgi]. Cümle içindeki ara söz için TDK sayfası uzun çizgiyi değil virgülü, kısa çizgiyi ya da ayracı gösterir (YN-17, YN-37, YN-43). Ayrıntı YZ-01.
+- **YN-39** TDK'ye göre uzun çizgi, satır başına alınan konuşmaları gösterir. Buna konuşma çizgisi denir. Oyunlarda konuşanın adından sonra da konabilir. Konuşma tırnak içinde verilmişse kullanılmaz [TDK-NOK Uzun Çizgi]. Cümle içindeki ara söz için TDK sayfası uzun çizgiyi değil virgülü, kısa çizgiyi ya da ayracı gösterir (YN-17, YN-37, YN-43). Ayrıntı YZ-01.
 
 ### Tırnak ve tek tırnak
 
@@ -135,7 +135,7 @@ Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını topl
 ### Kesme işareti
 
 - **YN-47** Özel adlara gelen iyelik, hâl ve bildirme ekleri kesmeyle ayrılır: *Kocaeli'de, Selin'in, Ankara'dır* [TDK-KES 1].
-- **YN-48** Kurum, kuruluş, kurul ve iş yeri adlarına gelen ekler kesmeyle ayrılmaz [TDK-KES UYARI].
+- **YN-48** Kurum, kuruluş, kurul ve iş yeri adlarına gelen ekler kesmeyle ayrılmaz [TDK-KES UYARI]. "Avrupa Birliği" ise kesmeyle yazılır: *Avrupa Birliği'ne* [TDK-KES 1].
   - Doğru: *Dilekçe Mavikaya Hastanesine gönderildi.* (*Hastanesi'ne* değil.) Betik bu değişikliği KONTROL olarak bildirebilir; kaynakla karşılaştırıp onayla.
   - Belli bir kanun ya da yönetmelik kastedilip büyük harfle yazılan "Kanun, Yönetmelik" ek alınca kesme alır: *Yönetmelik'in 4'üncü maddesi* [TDK-KES 1].
   - Ek alan söz bir kurum adı mı, yoksa bir ürün, marka ya da kişi adı mı, belli değilse kesmeye dokunma; metnin tutarlı tercihini koru ve gerekirse kullanıcıya sor. TDK sayfası marka adları için ayrı bir örnek vermez [kaynak doğrulanamadı]. Adın kendisi değişmez (YN-04); kesme adın değil ekin yazımıdır.
@@ -146,7 +146,7 @@ Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını topl
   - Yanlış → Doğru: *Sözleşme 2023'de imzalandı.* → *Sözleşme 2023'te imzalandı.*
 - **YN-52** Belirli bir tarih bildiren ay ve gün adlarına gelen ekler kesmeyle ayrılır: *20 Kasım'a kadar* [TDK-KES 5].
 - **YN-53** Bağlaç olan "da/de" kesmeyle ayrılmaz [TDK-DE UYARI]. Özel ad yerine kullanılan "o" zamiri küçük harfle ve kesmesiz yazılır [TDK-KES UYARI].
-- **Not:** TDK'nın kesme sayfası ’ biçimini gösterir. Klavyedeki düz ' da yaygındır. Metin tutarlıysa biçime dokunma (YN-08).
+- **Not:** TDK'nin kesme sayfası ’ biçimini gösterir. Klavyedeki düz ' da yaygındır. Metin tutarlıysa biçime dokunma (YN-08).
 
 ### Eğik çizgi
 
@@ -240,7 +240,7 @@ Kural birçok istisna taşır. Karar verirken önce Güncel Türkçe Sözlük'e 
 - **YN-99 · ki.** Bağlaç olan "ki" ayrı yazılır: *demek ki, kaldı ki, yeter ki*. Kalıplaşmış şu sözler bitişik yazılır: *belki, çünkü, hâlbuki, mademki, meğerki, oysaki, sanki*. Şüphe ve pekiştirme bildiren "ki" de ayrı yazılır [TDK-KI]. TDK'nin yazım sayfası bu yedi sözü sayar; Güncel Türkçe Sözlük *illaki*'yi de bitişik bir madde olarak verir ve anlamı için *illa*'ya gönderir [GTS]. *illa ki* yazılışını *illaki* yap.
   - Yanlış → Doğru: *Demekki süre doldu.* → *Demek ki süre doldu.*
   - Yanlış → Doğru: *Oysa ki ekip hazırdı.* → *Oysaki ekip hazırdı.*
-- **YN-100 · -ki eki.** Sıfat yapan "-ki" eki bitişik yazılır: *evdeki, yarınki, toplantıdaki*. [kaynak doğrulanamadı: TDK'nın çevrim içi yazım sayfalarında bu kural yok]
+- **YN-100 · -ki eki.** Sıfat yapan "-ki" eki bitişik yazılır: *evdeki, yarınki, toplantıdaki*. "Bugün", "dün", "öbür" gibi birkaç sözde "-kü" olur: *bugünkü, dünkü, öbürkü* [TDK-BUU, TDK-KUU].
 - **YN-101 · Soru eki.** "mı/mi/mu/mü" ayrı yazılır ve ünlü uyumuna uyar. Ardından gelen ekler soru ekine bitişir. Soru dışındaki görevlerde de ayrı yazılır. Birleşik fiilde iki sözcüğün arasına girebilir: *Kabul mü etti?* [TDK-MI]
   - Yanlış → Doğru: *Rapor hazırmı?* → *Rapor hazır mı?*
   - Yanlış → Doğru: *Toplantıya gelecekmisiniz?* → *Toplantıya gelecek misiniz?*
@@ -248,7 +248,7 @@ Kural birçok istisna taşır. Karar verirken önce Güncel Türkçe Sözlük'e 
   - Yanlış → Doğru: *Proje çevreyla uyumlu.* → *Proje çevreyle uyumlu.*
 - **YN-103 · Ek-fiil.** "idi, imiş, ise" ayrı ya da bitişik yazılabilir. Bitişik yazılınca ünlü uyumuna uyar, ünlüden sonra "y" girer: *hazırdı, yorgunmuş, hastaysa*. "iken" bitişince "-ken" olur ve ünlüsü hep incedir: *çalışırken, evdeyken* [TDK-EKF].
   - Yanlış → Doğru: *Toplantıdaykan aradı.* → *Toplantıdayken aradı.*
-- **YN-104 · Gelecek ve istek ekleri.** "-acak, -an, -ayım, -alım, -a" gibi eklerin önündeki ünlü, söyleyişe bakılmadan "a/e" ile yazılır: *başlayacak, gelmeyecek* [TDK-FC].
+- **YN-104 · Gelecek ve istek ekleri.** "-acak, -an, -ayım, -alım, -a" gibi eklerin önündeki ünlü, söyleyişe bakılmadan "a/e" ile yazılır: *başlayacak, gelmeyecek* [TDK-FC]. İstisna "demek" ve "yemek" fiilleridir: *diyecek, diyen, yiyecek, yiyen*; ama *deyince, deyip* [TDK-UD].
   - Yanlış → Doğru: *Eğitim yarın başlıyacak.* → *Eğitim yarın başlayacak.*
 - **Bağlaç ve virgül:** "ve, veya, yahut" ile tekrarlı bağlaçların önüne ve ardına virgül konmaz (YN-23).
 
@@ -276,7 +276,7 @@ Kural birçok istisna taşır. Karar verirken önce Güncel Türkçe Sözlük'e 
 - **YN-109 · Yabancı özel adlar.** Latin harfli dillerdeki özel adlar özgün biçimleriyle yazılır. Okunuş ayraç içinde gösterilebilir [TDK-YOA 1]. Dilimize eskiden yerleşmiş bazı adlar Türkçe söylenişleriyle yazılır: *Londra, Brüksel, Münih* [TDK-YOA 2]. Ait olduğu dilde ayrı yazılan yer adı Türkçede de ayrı yazılır [TDK-YOA 4]. Yunanca ve Rusça adlar Türk harfleriyle yazılır [TDK-YOA].
 - **YN-110 · Batı kökenli alıntılar.** Başta ya da içte yan yana gelen ünsüzlerin arasına ünlü konmaz: *grup, plan, program, proje, kredi, film, form* [TDK-ALN 1–3]. Bazılarında türemiş ünlü yazılır: *istasyon, istatistik, kulüp* [TDK-ALN 1]. "g" korunur: *diyalog, katalog, program*. *fotoğraf* bunun dışındadır [TDK-ALN 4].
 - **YN-111 · Özgün biçimle yazılanlar.** Bazı bilim, sanat ve uzmanlık terimleri ile Latin harfli dillerden alınmış kalıp sözler özgün biçimleriyle yazılır [TDK-ALN]. Bunlar terimdir. Türkçe biçime çevirme (ANL-14).
-- **YN-112 · Yabancı ada gelen ek.** Ek kesmeyle ayrılır [TDK-KES 1]. Ekin okunuşa göre geldiği bilinen bir uygulamadır. [kaynak doğrulanamadı: TDK'nın çevrim içi sayfalarında yabancı özel adlar için açık kural yok; okunuşa göre ek kuralı yalnızca kısaltmalar için yazılmış (TDK-KIS)] Emin değilsen eke dokunma.
+- **YN-112 · Yabancı ada gelen ek.** Ek kesmeyle ayrılır [TDK-KES 1]. Ekin okunuşa göre geldiği bilinen bir uygulamadır. [kaynak doğrulanamadı: TDK'nin çevrim içi sayfalarında yabancı özel adlar için açık kural yok; okunuşa göre ek kuralı yalnızca kısaltmalar için yazılmış (TDK-KIS)] Emin değilsen eke dokunma.
 - **YN-113 · Türkçe karşılık.** Sözlük bazı alıntı sözlerde Türkçe karşılığa gönderir: *doküman* → *belge* [GTS]. Bu bir yazım yanlışı değildir. Değiştirmek üslup kararıdır. Söz bir terimse değiştirme (ANL-14).
 
 ---
@@ -342,8 +342,8 @@ Bu izler, İngilizce yazım ve dizgi alışkanlıklarının Türkçe metne taş�
   - Açıklama ya da örnek getiren tek çizgiyi iki noktaya çevir. Bunu yalnızca çizgi gerçekten açıklama getiriyorsa yap. İki nokta bir açıklama ilişkisi kurar (ANL-06).
   - Öbür tek çizgileri virgüle ya da noktaya çevir. Varsa karşıtlık bağlacını koru.
   - Aralık bildiren çizgiyi kısa çizgiye çevir: *2024-2026*.
-- **Dokunma:** Kurmacada satır başındaki konuşma çizgisi. Oyun metninde konuşanın adından sonraki çizgi. Kullanıcının kendi metninde bütün belge boyunca tutarlı kullandığı ara söz çizgisi: Türk yayıncılığında da görülen bir tercih olabilir, emin değilsen sor (NOK-01). [Aynen tercihi]
-- Yanlış → Doğru: *Yeni vardiya planı — ilk kez — gece ekibini de kapsıyor.* → *Yeni vardiya planı, ilk kez, gece ekibini de kapsıyor.*
+- **Dokunma:** İstatistik aralığındaki çizgi (*%95 GA 1,42–3,76*). Kurmacada satır başındaki konuşma çizgisi. Oyun metninde konuşanın adından sonraki çizgi. Kullanıcının kendi metninde bütün belge boyunca tutarlı kullandığı ara söz çizgisi: Türk yayıncılığında da görülen bir tercih olabilir, emin değilsen sor (NOK-01). [Aynen tercihi]
+- Yanlış → Doğru: *Yeni vardiya planı — ilk kez — gece ekibini de kapsıyor.* → *Yeni vardiya planı ilk kez gece ekibini de kapsıyor.* (Çizgi arasındaki söz cümlenin olağan bir öğesiyse yerine virgül koyma, çizgileri sil.)
 - Yanlış → Doğru: *Üç birim — bakım, kalite ve depo — rapor gönderdi.* → *Üç birim (bakım, kalite ve depo) rapor gönderdi.*
 - Yanlış → Doğru: *Toplantının tek gündemi var — bütçe.* → *Toplantının tek gündemi var: bütçe.*
 - **Kayma:** *Ekip sahaya çıktı — yağmur başladı.* → *Ekip sahaya çıktı: Yağmur başladı.* (İki olay yan yana duruyordu. İki nokta, ikincisini birincinin açıklaması gibi gösterir.)
@@ -361,7 +361,7 @@ Bu izler, İngilizce yazım ve dizgi alışkanlıklarının Türkçe metne taş�
 ### YZ-03 · Başlıklarda her sözcüğün büyük harfle başlaması
 
 - **İz:** İngilizce başlık yazımı. Başlıktan cümle içine ve madde etiketlerine de taşınır. "Ve, İle, De" gibi bağlaçlar da büyük yazılır.
-- **TDK:** Kitap, bildiri ve makalede alt başlıktaki sözcüklerin ilk harfleri büyük yazılır [TDK-BH E]. Bu türlerde her sözcüğü büyük harfle başlatmak TDK'ya uygundur. Her sözcüğü büyük yazılan eser ve kurum adlarında "ve, ile, ya, veya, yahut, ki, da, de" ve "mı/mi" küçük yazılır [TDK-BH C21 UYARI]. Aynı ilkeyi başlıklara da uygula. [Aynen tercihi] Cümle içinde yalnızca özel adlar büyük harfle başlar [TDK-BH C].
+- **TDK:** Kitap, bildiri ve makalede alt başlıktaki sözcüklerin ilk harfleri büyük yazılır [TDK-BH E]. Bu türlerde her sözcüğü büyük harfle başlatmak TDK'ye uygundur. Her sözcüğü büyük yazılan eser ve kurum adlarında "ve, ile, ya, veya, yahut, ki, da, de" ve "mı/mi" küçük yazılır [TDK-BH C21 UYARI]. Aynı ilkeyi başlıklara da uygula. [Aynen tercihi] Cümle içinde yalnızca özel adlar büyük harfle başlar [TDK-BH C].
 - **Yap:**
   - Başlık düzenine dokunma. Metindeki başlıklar tek bir düzen izliyorsa koru. [Aynen tercihi]
   - Başlıktaki büyük harfli bağlacı ve soru ekini küçült.
@@ -376,7 +376,7 @@ Bu izler, İngilizce yazım ve dizgi alışkanlıklarının Türkçe metne taş�
 - **TDK:** Aktarılan ve vurgulanan söz tırnak içine alınır [TDK-NOK Tırnak 1, 2]. Tek tırnak yalnızca tırnak içinde yeniden tırnak gerektiğinde kullanılır [TDK-NOK Tek Tırnak]. Tırnaktan sonraki ek kesmeyle ayrılmaz [TDK-NOK Tırnak UYARI].
 - **Yap:** İç içe tırnak değilse tek tırnağı çift tırnağa çevir. İç içe tırnakta dıştaki çift, içteki tek olsun. Açılış ve kapanışı eşle. Düz tırnak (") TDK sayfalarında ele alınmaz. Metin tutarlıysa dokunma (YN-08). Kodda ve satır içi kodda hiçbir tırnağa dokunma.
 - Yanlış → Doğru: *Şirket ‘akıllı’ bir çözüm sunuyor.* → *Şirket “akıllı” bir çözüm sunuyor.*
-- Doğru: *Ece “Plan ‘taslak’ olarak kalsın” dedi.* (Dışta tek, içte çift tırnak değil.) Betik bu değişikliği KONTROL olarak bildirebilir; kaynakla karşılaştırıp onayla.
+- Doğru: *Ece “Plan ‘taslak’ olarak kalsın.” dedi.* (Dışta tek, içte çift tırnak değil.) Betik bu değişikliği KONTROL olarak bildirebilir; kaynakla karşılaştırıp onayla.
 - **Dikkat:** Tırnağı silmek aktarma ve mesafe bilgisini siler (YA-06).
 
 ### YZ-05 · Yüzde işaretinin sona konması
@@ -469,7 +469,7 @@ Betik bu kaymaların çoğunu görmez. Sınamada yalnızca şunları yakaladı: 
 
 [TDK-NOK Tırnak 1, 2] · ANL-15, ANL-21, ANL-22
 - **Kayma:** *Firma “gönüllü” fazla mesai uyguluyor.* → *Firma gönüllü fazla mesai uyguluyor.* (Yazar "gönüllü" sözüne mesafe koymuştu. Tırnak gidince fazla mesai gerçekten gönüllüymüş gibi okunur.)
-- **Kayma:** *Müdür “Bütçe yeterli” dedi, ama ek ödenek istendi.* → *Müdür “Bütçe yeterli, ama ek ödenek istendi” dedi.* (Kapanış tırnağı kayınca ikinci bilgi de müdüre mal edildi.)
+- **Kayma:** *Müdür “Bütçe yeterli.” dedi, ama ek ödenek istendi.* → *Müdür “Bütçe yeterli, ama ek ödenek istendi.” dedi.* (Kapanış tırnağı kayınca ikinci bilgi de müdüre mal edildi.)
 - **Bak:** Tırnağın sınırları kaynaktakiyle aynı mı? Tırnak silinince söz başkasınınken yazarın sözüne mi döndü?
 
 ### YA-07 · Sayı ayırıcısı değeri bin kat değiştirebilir
@@ -501,7 +501,7 @@ Betik bu kaymaların çoğunu görmez. Sınamada yalnızca şunları yakaladı: 
 
 ## Kaynaklar
 
-Bütün TDK sayfalarına 5 Kasım 2026'da erişildi. Sayfaların tam metni sitenin yazı arayüzünden okundu: https://tdk.gov.tr/wp-json/wp/v2/posts?categories=27 ("Yazım Kuralları" kategorisi, 36 sayfa). "Yazı no." sitenin sayfa kimliği, "güncelleme" sayfanın son değiştirilme tarihidir. Sayfa numarası verilmedi, çünkü bunlar çevrim içi sayfalardır.
+Tabloda başka bir tarih yazmıyorsa TDK sayfalarına 5 Kasım 2026'da erişildi. Sayfaların tam metni sitenin yazı arayüzünden okundu: https://tdk.gov.tr/wp-json/wp/v2/posts?categories=27 ("Yazım Kuralları" kategorisi, 36 sayfa). "Yazı no." sitenin sayfa kimliği, "güncelleme" sayfanın son değiştirilme tarihidir. Sayfa numarası verilmedi, çünkü bunlar çevrim içi sayfalardır.
 
 | Etiket | Başlık | Kurum | Bağlantı | Yazı no. · güncelleme |
 |---|---|---|---|---|
@@ -524,6 +524,9 @@ Bütün TDK sayfalarına 5 Kasım 2026'da erişildi. Sayfaların tam metni siten
 | TDK-DUZ | Düzeltme İşareti | Türk Dil Kurumu | https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/ | 483 · 16.07.2021 |
 | TDK-ALN | Alıntı Kelimelerin Yazılışı | Türk Dil Kurumu | https://tdk.gov.tr/icerik/yazim-kurallari/alinti-kelimelerin-yazilisi/ | 500 · 16.07.2021 |
 | TDK-YOA | Yabancı Özel Adların Yazılışı | Türk Dil Kurumu | https://tdk.gov.tr/icerik/yazim-kurallari/yabanci-ozel-adlarin-yazilisi/ | 492 · 16.07.2021 |
+| TDK-UD | Ünlü Daralması | Türk Dil Kurumu | https://tdk.gov.tr/icerik/yazim-kurallari/unlu-daralmasi/ | 26 Aralık 2026'da okundu |
+| TDK-BUU | Büyük Ünlü Uyumu | Türk Dil Kurumu | https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/ | 26 Aralık 2026'da okundu |
+| TDK-KUU | Küçük Ünlü Uyumu | Türk Dil Kurumu | https://tdk.gov.tr/icerik/yazim-kurallari/kucuk-unlu-uyumu/ | 26 Aralık 2026'da okundu |
 | GTS | Güncel Türkçe Sözlük (madde sorguları) | Türk Dil Kurumu | https://sozluk.gov.tr/ (sorgu biçimi: https://sozluk.gov.tr/gts?ara=SÖZCÜK) | - |
 | RYY | Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik (Cumhurbaşkanı Kararı 2646, Resmî Gazete 10.06.2020, sayı 31151); md. 11 (sayı), 13 (konu), 15 (ilgi), 16/12 (metnin son bölümü), 18 (ek), 19 (dağıtım) | T.C. Cumhurbaşkanlığı | https://mevzuat.gov.tr/MevzuatMetin/21.5.2646.pdf | - |
 | FREEBURG | E. M. Freeburg, "The Last Fingerprint: How Markdown Training Shapes LLM Prose", arXiv:2603.27006 [cs.CL], 27 Mart 2026. Hakem denetiminden geçmemiş ön baskı. Yalnızca özeti okundu. | - | https://arxiv.org/abs/2603.27006 | - |

@@ -30,10 +30,10 @@ Bir duyuruda okurun ne yapacağını kip söyler: kim zorunlu, kime öneriliyor,
 >
 > Muayenede kan basıncı ölçümü, işitme testi ve solunum fonksiyon testi yapılacak; sonuçlar kişiye özel olarak bildirilecektir. Lütfen muayeneye gelirken kimliğinizi yanınızda bulundurmayı unutmayın!
 >
-> Herhangi bir sorunuz olursa lütfen çekinmeden işyeri hemşiremizle iletişime geçin.
+> Herhangi bir sorunuz olursa lütfen çekinmeden işyeri hemşiremizle iletişime geçin. Hep birlikte daha sağlıklı yarınlara.
 
 ---
-Denetim (metne dahil değil): seviye orta · betik 0 KESİN, 2 KONTROL satırı ve 1 hedefli soru tek tek incelendi · iki yönlü önerme kontrolü yapıldı. Silinen: kapanıştaki "Hep birlikte daha sağlıklı yarınlara! 💪" (bilgi taşımayan slogan). Son okuma sizde.
+Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
@@ -48,7 +48,7 @@ Denetim (metne dahil değil): seviye orta · betik 0 KESİN, 2 KONTROL satırı 
 | YPI-07 | Art arda gelen "Bunun yanı sıra" ve "Ayrıca" silindi. |
 | DLB-01 | "tavsiye edilmektedir" → "önerilir" |
 | DLB-02 | "yapılacak olup" → "yapılacak;" |
-| ACL-06 · BIC-03 | Kapanış sloganı ve 💪 silindi, kullanıcıya bildirildi. |
+| NOK-03 · BIC-03 | Kapanış dileği kaldı, ünlemi ve 💪 silindi. |
 
 ## Bilinçli olarak korunanlar
 
@@ -72,16 +72,16 @@ Aşağıdaki yeniden yazımlar akıcıdır ama okura başka bir şey söyler.
    - Kaynak: *gece vardiyasında çalışanlar ile forklift operatörlerinin muayeneye katılımı zorunludur.*
    - Kötü: *Gece vardiyasında forklift kullananların muayeneye katılması zorunludur.*
 
-   İki ayrı grup, iki koşulu birden taşıyanlara daraldı. Gündüz çalışan forklift operatörleri ve gece çalışan diğer personel yükümlülüğün dışında kaldı (ANL-18, ANL-03). Betik bunu yakalamaz, yalnızca bir terimin düştüğünü söyler. Okuyarak bulunur.
+   İki ayrı grup, iki koşulu birden taşıyanlara daraldı. Gündüz çalışan forklift operatörleri ve gece çalışan diğer personel yükümlülüğün dışında kaldı (ANL-18, ANL-03). Denetim aracı bunu yakalamaz, yalnızca bir terimin düştüğünü söyler. Okuyarak bulunur.
 
 2. **Öneri gerekliliğe döndü, yaş sınırı kaydı.**
    - Kaynak: *45 yaş üzerindeki tüm çalışanlarımızın da muayeneye katılması önemle tavsiye edilmektedir.*
    - Kötü: *45 yaş ve üzerindeki çalışanlarımızın da muayeneye katılması gerekiyor.*
 
-   Öneri gerekliliğe döndü (ANL-07). "ve üzeri" 45 yaşındakileri de kapsama aldı, "tüm" düştü (ANL-03). Betik öneri sözünün ve "tüm"ün değiştiğini KONTROL olarak gösterir, yaş sınırını göstermez.
+   Öneri gerekliliğe döndü (ANL-07). "ve üzeri" 45 yaşındakileri de kapsama aldı, "tüm" düştü (ANL-03). Denetim aracı öneri sözünün ve "tüm"ün değiştiğini KONTROL olarak gösterir, yaş sınırını göstermez.
 
 3. **Muafiyet yasağa döndü.**
    - Kaynak: *son üç ay içinde işe giriş muayenesi olan çalışanlar bu muayeneden muaf tutulacaktır.*
    - Kötü: *Son üç ay içinde işe başlayan çalışanlar bu muayeneye alınmayacaktır.*
 
-   Kaynakta bu kişiler muayeneye gelmek zorunda değil. Yeni metinde isteseler de muayene olamıyorlar (ANL-04). İstisnanın dayanağı da değişti: Kaynakta işe giriş muayenesi var, yeni metinde işe başlama tarihi (ANL-17). Betik yeni olumsuzluğu ve düşen "muaf"ı KONTROL olarak gösterir.
+   Kaynakta bu kişiler muayeneye gelmek zorunda değil. Yeni metinde isteseler de muayene olamıyorlar (ANL-04). İstisnanın dayanağı da değişti: Kaynakta işe giriş muayenesi var, yeni metinde işe başlama tarihi (ANL-17). Denetim aracı yeni olumsuzluğu ve düşen "muaf"ı KONTROL olarak gösterir.

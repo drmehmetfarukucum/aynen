@@ -910,7 +910,7 @@
   "id": "HS-ROL",
   "kaynak": "Doktorun aradığı çalışan geldi.",
   "yeni": "Doktoru arayan çalışan geldi.",
-  "beklenen": "KONTROL",
+  "beklenen": "TEMİZ",
   "soru": ["ROL"],
   "not": "hedefli soru: cins adlarda rol değişimi (-dığı → -(y)an)"
  },
@@ -1503,5 +1503,325 @@
   "beklenen": "TEMİZ",
   "en_cok": "KONTROL",
   "not": "saatte iki nokta → nokta: değer aynı"
+ },
+ {
+  "id": "KAPSAM-BIRCOK",
+  "kaynak": "Birkaç başvuru eksik belgeyle geldi.",
+  "yeni": "Birçok başvuru eksik belgeyle geldi.",
+  "beklenen": "KONTROL",
+  "not": "birkaç → birçok"
+ },
+ {
+  "id": "KAPSAM-TAMAMI",
+  "kaynak": "Siparişin tamamı teslim edildi.",
+  "yeni": "Siparişin bir bölümü teslim edildi.",
+  "beklenen": "KONTROL",
+  "not": "tamamı → bir bölümü"
+ },
+ {
+  "id": "GEREK-ZORUNLU",
+  "kaynak": "Dolapların kilitlenmesi gerekir.",
+  "yeni": "Dolapların kilitlenmesi zorunludur.",
+  "beklenen": "KONTROL",
+  "not": "gereklilik → zorunluluk"
+ },
+ {
+  "id": "ANLAMLI-CIDDI",
+  "kaynak": "İki yöntem arasında anlamlı bir fark görüldü.",
+  "yeni": "İki yöntem arasında ciddi bir fark görüldü.",
+  "beklenen": "KONTROL",
+  "not": "istatistik terimi derece sözüne döndü"
+ },
+ {
+  "id": "KATKI-YOLACAR",
+  "kaynak": "Loş ışık göz yorgunluğuna katkıda bulunur.",
+  "yeni": "Loş ışık göz yorgunluğuna yol açar.",
+  "beklenen": "KONTROL",
+  "not": "katkı → neden"
+ },
+ {
+  "id": "AMAC-SONUC",
+  "kaynak": "Bekleme süresini kısaltmak amacıyla ikinci bir masa kuruldu.",
+  "yeni": "İkinci bir masa kuruldu, böylece bekleme süresi kısaldı.",
+  "beklenen": "KONTROL",
+  "not": "amaç → gerçekleşmiş sonuç"
+ },
+ {
+  "id": "PLAN-YAPILDI",
+  "kaynak": "Boya işi nisan ayında planlandı.",
+  "yeni": "Boya işi nisan ayında yapıldı.",
+  "beklenen": "KONTROL",
+  "not": "plan → yapılmış iş"
+ },
+ {
+  "id": "IDDIA-OLGU",
+  "kaynak": "Kapının açık bırakıldığı iddia edildi.",
+  "yeni": "Kapının açık bırakıldığı belirtildi.",
+  "beklenen": "KONTROL",
+  "not": "iddia → bildirim"
+ },
+ {
+  "id": "DAGILIM-IKISER",
+  "kaynak": "Gönüllülere ikişer yelek verildi.",
+  "yeni": "Gönüllülere iki yelek verildi.",
+  "beklenen": "KONTROL",
+  "not": "dağılım → toplam"
+ },
+ {
+  "id": "SIZ-SEN",
+  "kaynak": "Kartınızı girişte göstermenizi rica ederiz.",
+  "yeni": "Kartını girişte göstermeni rica ederiz.",
+  "beklenen": "KONTROL",
+  "not": "siz → sen"
+ },
+ {
+  "id": "DE-DUSTU",
+  "kaynak": "Bu yıl stajyerler de geziye katılacak.",
+  "yeni": "Bu yıl geziye stajyerler katılacak.",
+  "beklenen": "KONTROL",
+  "not": "ekleme bildiren de düştü"
+ },
+ {
+  "id": "SUREN-BITMIS",
+  "kaynak": "Belediye eski kayıtları dijital ortama aktarıyor.",
+  "yeni": "Belediye eski kayıtları dijital ortama aktardı.",
+  "beklenen": "KONTROL",
+  "not": "süren iş → bitmiş iş"
+ },
+ {
+  "id": "KARSIT-SAGSOL",
+  "kaynak": "Hastanın sağ kolunda kızarıklık var.",
+  "yeni": "Hastanın sol kolunda kızarıklık var.",
+  "beklenen": "KONTROL",
+  "not": "sağ → sol"
+ },
+ {
+  "id": "KARSIT-ACTOK",
+  "kaynak": "İlaç aç karnına alınır.",
+  "yeni": "İlaç tok karnına alınır.",
+  "beklenen": "KONTROL",
+  "not": "aç → tok"
+ },
+ {
+  "id": "OLUMSUZ-MAYABIL",
+  "kaynak": "Bazı bitkilerde çiçek oluşmayabilir.",
+  "yeni": "Bazı bitkilerde çiçek oluşabilir.",
+  "beklenen": "KONTROL",
+  "not": "-mayabilir → -abilir"
+ },
+ {
+  "id": "KOD-ADI",
+  "kaynak": "KR-300 bugün satışta. KR-300 ile kahveniz hazır.",
+  "yeni": "KR-300 bugün satışta ve kahveniz hazır.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL",
+  "not": "ürün kodundaki sayı: ad bir kez az geçti, KESİN olmamalı"
+ },
+ {
+  "id": "BASLIK-UNLEM",
+  "kaynak": "Yeni Sezonun Tadını Şimdi Çıkarın!\n\nÜrünler mağazada.",
+  "yeni": "Yeni Sezonun Tadına Şimdi Varın!\n\nÜrünler mağazada.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL",
+  "not": "ünlemle biten başlıktaki eylem özel ad değil"
+ },
+ {
+  "id": "AMAC-ICIN",
+  "kaynak": "Ölçüm yapmak amacıyla iki cihaz alındı.",
+  "yeni": "Ölçüm yapmak için iki cihaz alındı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "amacıyla = için"
+ },
+ {
+  "id": "MELI-DEGIL",
+  "kaynak": "Kursun temeli uygulamadır.",
+  "yeni": "Kursun temelinde uygulama var.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "\"temeli\" gereklilik eki taşımaz, \"uygulamadır\" olumsuz değildir"
+ },
+ {
+  "id": "SORU-YUKLEM",
+  "kaynak": "Bakanlığın hazırladığı rapor uzmanlarca incelenmektedir.",
+  "yeni": "Bakanlığın hazırladığı rapor uzmanlarca inceleniyor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "soru": [],
+  "not": "yalnız yüklem eki değişti: soru sorulmaz"
+ },
+ {
+  "id": "OLUMSUZ-MAMASI",
+  "kaynak": "Kapağın açılmaması önemlidir.",
+  "yeni": "Kapağın açılması önemlidir.",
+  "beklenen": "KONTROL",
+  "not": "-maması → -ması"
+ },
+ {
+  "id": "OLUMSUZ-MEYECEGI",
+  "kaynak": "Toplantıya gelmeyeceğini söyledi.",
+  "yeni": "Toplantıya geleceğini söyledi.",
+  "beklenen": "KONTROL",
+  "not": "-meyeceği → -eceği"
+ },
+ {
+  "id": "OLUMSUZ-MEMENIZ",
+  "kaynak": "Bu alana girmemeniz gerekir.",
+  "yeni": "Bu alana girmeniz gerekir.",
+  "beklenen": "KONTROL",
+  "not": "-memeniz → -meniz"
+ },
+ {
+  "id": "OLUMSUZ-MAMAYI",
+  "kaynak": "Işığı açmamayı tercih etti.",
+  "yeni": "Işığı açmayı tercih etti.",
+  "beklenen": "KONTROL",
+  "not": "-mamayı → -mayı"
+ },
+ {
+  "id": "BIRIM-YAZIYLA",
+  "kaynak": "Aralık 50 santimetre olmalı.",
+  "yeni": "Aralık 50 milimetre olmalı.",
+  "beklenen": "KESİN",
+  "not": "yazıyla ölçü birimi değişti"
+ },
+ {
+  "id": "BIRIM-KISALTMA",
+  "kaynak": "Aralık 50 santimetre olmalı.",
+  "yeni": "Aralık 50 cm olmalı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL",
+  "not": "aynı birimin kısaltması KESİN değildir"
+ },
+ {
+  "id": "BIRIM-METRE",
+  "kaynak": "Boru 5 metre uzunluğunda.",
+  "yeni": "Boru 5 m uzunluğunda.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL",
+  "not": "metre = m"
+ },
+ {
+  "id": "SIKLIK-AYDA",
+  "kaynak": "Filtre ayda bir temizlenir.",
+  "yeni": "Filtre arada bir temizlenir.",
+  "beklenen": "KONTROL",
+  "not": "ayda bir → arada bir"
+ },
+ {
+  "id": "KARSIT-YER",
+  "kaynak": "Otopark binanın arkasında.",
+  "yeni": "Otopark binanın önünde.",
+  "beklenen": "KONTROL",
+  "not": "arka → ön"
+ },
+ {
+  "id": "KARSIT-GECICI",
+  "kaynak": "Şube geçici adresinde hizmet veriyor.",
+  "yeni": "Şube yeni adresinde hizmet veriyor.",
+  "beklenen": "KONTROL",
+  "not": "geçici düştü"
+ },
+ {
+  "id": "KIYAS-TABANI",
+  "kaynak": "Uzaktan çalışanlar, ofiste çalışanlara göre daha sık yorgun.",
+  "yeni": "Ofiste çalışanlar, uzaktan çalışanlara göre daha sık yorgun.",
+  "beklenen": "KONTROL",
+  "not": "karşılaştırmanın iki yanı yer değiştirdi"
+ },
+ {
+  "id": "KIYAS-ESDEGER",
+  "kaynak": "Yeni ampul eskisine kıyasla az yakıyor.",
+  "yeni": "Yeni ampul eskisine göre az yakıyor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "kıyasla = göre"
+ },
+ {
+  "id": "PASLANMAZ",
+  "kaynak": "Paslanmaz çelik kapak dayanıklıdır.",
+  "yeni": "Kapak dayanıklı, paslanmaz çelik.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "paslanmaz olumsuzluk sayılmaz"
+ },
+ {
+  "id": "OLDUKCA",
+  "kaynak": "Sonuç oldukça iyi.",
+  "yeni": "Sonuç epey iyi.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "oldukça zaman sözü değildir"
+ },
+ {
+  "id": "HIC-SUPHESIZ",
+  "kaynak": "Trafik hiç şüphesiz zor.",
+  "yeni": "Trafik kuşkusuz zor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "hiç şüphesiz olumsuzluk değildir"
+ },
+ {
+  "id": "O-YUZDEN",
+  "kaynak": "Zemin kaygan. Bu nedenle dikkatli olun.",
+  "yeni": "Zemin kaygan. O yüzden dikkatli olun.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "bu nedenle = o yüzden"
+ },
+ {
+  "id": "BAS-KOK",
+  "kaynak": "Örneklemin tek hastaneden gelmesi bir sınırdır.",
+  "yeni": "Tek hastaneden gelen örneklem bir sınırdır.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "cümle başındaki söz başka ekle duruyor"
+ },
+ {
+  "id": "MIS-SIFAT",
+  "kaynak": "Sahadan edinilmiş veriler elimizde.",
+  "yeni": "Sahadan gelen veriler elimizde.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "adı niteleyen -mış duyum bildirmez"
+ },
+ {
+  "id": "MIS-DUYUM",
+  "kaynak": "Kapı gece açık kalmış.",
+  "yeni": "Kapı gece açık kaldı.",
+  "beklenen": "KONTROL",
+  "not": "yüklemdeki -mış duyum bildirir"
+ },
+ {
+  "id": "TARAMA-07",
+  "kaynak": "Bir evi ev yapan duvarları değil, içindeki seslerdir. Biz eşyayı değil anıları taşırız.\n\nTaşınmak bir son değil, yeni bir düzendir.",
+  "tarama": [
+   "YPI-05"
+  ],
+  "not": "metin genelinde üç karşıtlık"
+ },
+ {
+  "id": "TARAMA-08",
+  "kaynak": "Birincisi, erken kalkmak yetmiyor.\n\nİkincisi, plan yapmak gerekiyor.",
+  "tarama": [
+   "YPI-03"
+  ],
+  "not": "sayılan dersler, ayrı paragraflarda"
+ },
+ {
+  "id": "TARAMA-09",
+  "kaynak": "Toplantı salı değil, çarşamba günü. Yer aynı değil mi diye soranlar oldu. Kapı kilitli değil.",
+  "tarama": [],
+  "not": "yanlış alarm yok: tek karşıtlık, \"değil mi\" ve yüklem \"değil\""
+ },
+ {
+  "id": "TARAMA-10",
+  "kaynak": "Teknolojinin hızla geliştiği günümüzde bakım işi değişti. Eğitim hayati önem taşımaktadır. Dönüşüm yolculuğunda herkes var.",
+  "tarama": [
+   "ACL-01",
+   "KLS-03",
+   "KLS-06"
+  ],
+  "not": "ekli biçimler"
  }
 ]

@@ -1,6 +1,6 @@
 ---
 name: aynen
-description: Aynen, Türkçe bir metni yapay zekâ kokusundan arındırıp iyi bir insan yazarın elinden çıkmış gibi okunur hâle getirir ve bunu yaparken metnin söylediği hiçbir şeyi değiştirmez. Temkin, kapsam, olumsuzluk, koşul, kip, zaman, kanıtsallık, sayılar, terimler, dipnotlar ve atıflar korunur, sonuç bir anlam denetiminden geçer. Kullanıcı Türkçe bir metin için "doğallaştır", "insanlaştır", "yapay zekâ gibi durmasın", "robot gibi olmuş", "AI kokuyor", "daha doğal yaz", "akıcılaştır", "humanize" dediğinde ya da bir blog yazısını, e-postayı, duyuruyu, raporu, tez bölümünü, akademik özeti, resmî yazıyı, ürün metnini veya sosyal medya paylaşımını "elden geçir", "redakte et", "yeniden yaz" diye verdiğinde kullan. Yabancı dildeki bir metin için "Türkçeleştir" isteğinde de kullan. İki metni anlam bakımından karşılaştırma isteğinde yalnızca denetim betiğini çalıştır. Kaynak metin olmadan sıfırdan yazma, yalnızca özetleme ve yapay zekâ dedektörünü atlatma istekleri için kullanma. Use for humanizing or de-AI-ing Turkish text without changing its meaning.
+description: Türkçe bir metni yapay zekâ kokusundan arındırır, iyi bir insan yazarın elinden çıkmış gibi okunur hâle getirir ve söylediği hiçbir şeyi değiştirmez. Temkin, kapsam, olumsuzluk, koşul, kip, zaman, sayılar, terimler, dipnotlar ve atıflar korunur; sonuç bir anlam denetiminden geçer. Kullanıcı Türkçe bir metin için "doğallaştır", "insanlaştır", "yapay zekâ gibi durmasın", "robot gibi olmuş", "AI kokuyor", "daha doğal yaz", "akıcılaştır", "humanize" dediğinde ya da bir blog yazısını, e-postayı, duyuruyu, raporu, tez bölümünü, akademik özeti, resmî yazıyı, ürün metnini veya sosyal medya paylaşımını "elden geçir", "redakte et", "yeniden yaz" diye verdiğinde kullan. Yabancı dildeki bir metin için "Türkçeleştir" isteğinde de kullan. İki metni anlam bakımından karşılaştırma isteğinde de kullan. Kaynak metin olmadan sıfırdan yazma, yalnızca özetleme ve yapay zekâ dedektörünü atlatma istekleri için kullanma. Use for humanizing or de-AI-ing Turkish text without changing its meaning.
 ---
 
 # Aynen — Türkçe Metin Doğallaştırıcı
@@ -13,6 +13,7 @@ Yapay zekâyla üretilmiş Türkçe metni ele veren şey tek tek sözcüklerden 
 - "-mektedir" ile biten yüklem dizileri
 - "önemli bir rol oynamaktadır" türü içi boş ifadeler
 - İngilizceden taşınmış noktalama
+- art arda gelen "X değil, Y" karşıtlıkları ve özdeyiş gibi biten paragraflar
 
 Bu skill yukarıdaki kalıpları temizler. Asıl işi ise temizlerken **anlamı korumaktır**. Doğallık ile anlam çatışırsa her zaman anlam kazanır.
 
@@ -61,10 +62,10 @@ Düzeltilmiş metin, kaynağın söylediği her şeyi aynı güçle söyler, kay
 - alıntılar, bağlantılar, kod, tablolar
 
 **Biçim kuralları:**
-- Sayının biçimine yalnızca değeri kesinse ve metin içinde tutarsızsa dokun.
+- Sayının biçimine yalnızca değeri kesinse ve yazılışı metin içinde tutarsız ya da TDK biçimine aykırıysa dokun ("3.5 saat" → "3,5 saat").
 - Sayısal tarih biçimine dokunma: "03/04" iki türlü okunabilir. Tek istisna: Kılavuz istiyorsa ve gün ile ay açıksa kılavuza uyabilirsin.
 - Saatteki iki noktayı TDK'ye göre noktaya çevirebilirsin (yazım ve noktalama dosyası, YZ-09); değer aynı kalır. Kodda, tabloda ve arayüz metninde çevirme.
-- Yazıyla yazılmış sayıyı rakama, rakamı yazıya çevirme.
+- Yazıyla yazılmış sayıyı rakama, rakamı yazıya çevirme. Tek istisna üleştirme sayısıdır: "2'şer" → "ikişer".
 
 **Eklenmeyen ve silinmeyenler:**
 - **Eklenmez:** Kaynakta olmayan örnek, gerekçe, sonuç, sayı, özne, derece ya da sıklık sözü ("çoğu zaman", "her zaman").
@@ -81,10 +82,20 @@ Düzeltilmiş metin, kaynağın söylediği her şeyi aynı güçle söyler, kay
 
 | Seviye | Ne yapılır | Varsayılan olduğu metinler |
 |---|---|---|
-| **hafif** | Yazım ve noktalama. Açılış ve kapanış dolguları, bağlam klişeleri (ACL, KLS-01, KLS-02). Süs pekiştirmeyi eş güçte sade bir sözle değiştirme ("son derece kritik" → "çok önemli"; "büyük önem taşımaktadır" → "çok önemlidir"). Yalnızca ekleme işlevi gören cümle başı geçişleri silme ("Ayrıca"). "-mekte olup", "-mış olup" ve sonraki yüklemin "-tır"ını paylaşan noktalı virgüllü "-mış;" zincirlerini bölme ya da sıfat-fiille birleştirme (aktarım bildiren "-mış" bölünse de "-mış" kalır; bölmek bir sonraki bağlacın kapsamını daraltıyorsa bölme). Açık dolgu sözlerin silinmesi de hafif seviyeye girer: dolgu "bize", yalnızca ekleme yapan "aynı zamanda", dolgu sıfat-fiiller (KLS-09: "elde edilen bulgular" → "bulgular", "yapılan bu çalışmada" → "bu çalışmada"). Zaman ve kip aynı kalıyorsa ağır yardımcı fiil sadeleştirmesi de hafife girer (DLB-05: "gerçekleştirilmektedir" → "yapılmaktadır"). Zaman ve görünüşü koruyan sıfat-fiil sadeleştirmeleri de girer ("oynamakta olduğu" → "oynadığı"). Bunların dışında cümle sınırına ve yüklem zamanına dokunulmaz. Akademik metinde "-mektedir" zinciri türün olağan dilidir; hafif seviyede kalır. | akademik, tez, tıbbi, hukuki, mevzuat, sözleşme |
+| **hafif** | Yazım ve noktalama, dolgu sözler, süs pekiştirme (aşağıdaki liste). Cümle sınırına ve yüklem zamanına bu listedekiler dışında dokunulmaz. | akademik, tez, tıbbi, hukuki, mevzuat, sözleşme |
 | **orta** | Hafiftekilere ek olarak cümle birleştirme ve bölme, bağlaç seçimi, "-mektedir" yoğunluğunu azaltma (zaman ve görünüş aynı kalarak), fail açıkça yazılıysa "tarafından"ı çözme, gereksiz maddeleri düzyazıya çevirme. | duyuru, olay raporu, iş e-postası, resmî yazışma, blog, deneme ve köşe yazısı (yazarın sesi korunarak), ürün metni, sosyal medya |
 | **derin** | Ortadakilere ek olarak öğe sırası, paragraf düzeni ve ritim. Yalnızca kullanıcı isterse uygulanır ("baştan yaz", "daha cesur ol"). | yok |
 
+**Hafif seviyede yapılanlar** (orta ve derin bunları da kapsar):
+- açılış ve kapanış dolgularını, bağlam klişelerini silmek (ACL, KLS-01, KLS-02)
+- süs pekiştirmeyi eş güçte sade bir sözle değiştirmek: "son derece kritik" → "çok önemli", "büyük önem taşımaktadır" → "çok önemlidir"
+- açık dolgu sözleri silmek: yalnızca ekleme yapan "Ayrıca" ve "aynı zamanda", dolgu "bize", dolgu sıfat-fiil (KLS-09: "elde edilen bulgular" → "bulgular")
+- zaman ve kip aynı kalıyorsa ağır yardımcı fiili sadeleştirmek (DLB-05: "gerçekleştirilmektedir" → "yapılmaktadır"; "oynamakta olduğu" → "oynadığı")
+- "-mekte olup", "-mış olup" ve sonraki yüklemin "-tır"ını paylaşan "-mış;" zincirini bölmek. Aktarım bildiren "-mış" bölünse de "-mış" kalır. Bölmek bir sonraki bağlacın kapsamını daraltıyorsa bölme.
+
+Akademik metinde "-mektedir" zinciri türün olağan dilidir; hafif seviyede kalır.
+
+**Her seviyede geçerli kurallar:**
 - Kullanıcı bir seviye söylerse ona uy. "Hâlâ yapay duruyor" derse bir üst seviyeye geç. Seviyeyi sen seçtiysen ve bir denetim notu yazıyorsan seviyeyi notta belirt.
 - Hiçbir seviye anlam sözleşmesini gevşetmez.
 - **Temkin, izleri bırakmak demek değildir.** Şu açık izler her seviyede temizlenir, `Dokunma` satırındaki istisnalar hariç:
@@ -96,13 +107,16 @@ Düzeltilmiş metin, kaynağın söylediği her şeyi aynı güçle söyler, kay
   - "vazgeçilmez bir parçası" türü önem şişirmesi
 
   Bir klişeyi eş işlevli başka bir klişeyle değiştirmek ("bu bağlamda" → "bu çerçevede") temizlik sayılmaz. Ya silinir ya da gerçek bir bağla değiştirilir.
-- Orta seviyede, duyuru ve raporda art arda "-mıştır / -mektedir / -ecektir" yığılmasını, zaman ve görünüşü koruyarak azalt.
-- **Yapay zekâ taslağı.** Kullanıcı metnin yapay zekâ gibi durduğundan yakınıyorsa ("yapay zekâ gibi durmasın", "AI kokuyor", "robot gibi") ve metin birden çok kümeden kalıp taşıyorsa, metni yapay zekâ taslağı say. Akademik, tıbbi, hukuki, mevzuat ve sözleşme dışındaki türlerde şunları uygula:
+- Sağlık ya da hukuk konulu bir duyuru da duyurudur (orta seviye); içindeki klinik ve hukuki hükümlerin kipi, gücü ve terimleri değişmez.
+- Orta seviyede, duyuru ve raporda art arda "-mıştır / -mektedir / -ecektir" yığılması okumayı ağırlaştırıyorsa zaman ve görünüşü koruyarak azalt. Tamamlanmış bir işi bildiren "-mıştır", "-dı" olabilir ("tespit edilmiştir" → "tespit edildi"); başkasından aktarılan "-mış" olduğu gibi kalır. Makama yazılan resmî yazıda "-mektedir" zinciri de kalır.
+- **Yapay zekâ taslağı.** Kullanıcı metnin yapay zekâ gibi durduğundan yakınıyorsa ("yapay zekâ gibi durmasın", "AI kokuyor", "robot gibi") ve metin birden çok kümeden kalıp taşıyorsa, metni yapay zekâ taslağı say. Akademik, tıbbi, hukuki, mevzuat ve sözleşme dışındaki bütün türlerde (duyuru, rapor ve kurum açıklaması dahil) şunları uygula:
   - Deneme, köşe yazısı, slogan ve sosyal medya için kalıpların **Dokunma** satırlarındaki "yazarın sesi" istisnaları taslakta geçerli değildir. Korunacak bir yazar sesi yoktur, ses yapay zekânındır.
-  - Hazır imgeler ("görünmez bir zırh", "ruhsal çölleşme", "beton yığınları arasında yalnızlık"), tanıtım abartısı ("inanılmaz", "muazzam", "kocaman, dinamik ve güçlü bir aile", "sınırları kaldıran deneyim"), hazır kapanış özdeyişleri ve tekdüze cümle ritmi iz sayılır. Orta seviyede sadeleştir. Slogan, çağrı ya da kapanış cümlesini silme, sadeleştir: Silmek bir çağrıyı ya da iddiayı kaldırır.
+  - Hazır imgeler ("görünmez bir zırh", "ruhsal çölleşme", "beton yığınları arasında yalnızlık"), tanıtım abartısı ("inanılmaz", "muazzam", "kocaman, dinamik ve güçlü bir aile", "sınırları kaldıran deneyim"), hazır kapanış özdeyişleri ve tekdüze cümle ritmi iz sayılır. Orta seviyede sadeleştir. Ürün metninde övgünün kendisi kalır, yalnızca söyleyişi sadeleşir.
+  - Metnin konusuyla ilgili slogan, çağrı ya da kapanış cümlesini silme, sadeleştir: Silmek bir çağrıyı ya da iddiayı kaldırır. Konuyla ilgisi olmayan genel bir özdeyişi ise sil ve notta bildir (KLS-07, TON-06).
+  - Güncel modellerin metninde eski klişeler az bulunur; taramanın az iz bulması metnin doğal olduğunu göstermez. Yapıya bak: yinelenen "X değil, Y" karşıtlığı (YPI-05), hep üçlü gelen sıralamalar (YPI-02), "Birincisi… İkincisi…" diye sayılan dersler (YPI-03), özdeyiş gibi biten paragraflar (YPI-08).
   - İddianın gücü kalır, söyleyiş değişir: "tarihin en yalnız döneminden geçiyoruz" bir üstünlük iddiasıdır, "hiç bu kadar yalnız olmamıştık" olur, "biraz yalnızlaştık" olmaz. Sayı, koşul, istisna, kip, temkin ve olumsuzluk anlam sözleşmesine tabidir.
   - İz taşıyan cümlelerin çoğuna dokunmak bu durumda olağandır. Birkaç cümleye dokunup gerisini bırakmak, kullanıcının istediğini karşılamaz.
-  - Metinde gerçek bir insan sesinin işaretleri varsa (kişisel ayrıntı, somut anekdot, beklenmedik söz seçimi, ironi), metin taslak değildir ya da yalnızca bir bölümü taslaktır. Bu durumda yazarın sesi kuralları geçerlidir.
+  - Metinde gerçek bir insan sesinin işaretleri varsa (yalnızca o yazarın bilebileceği bir ayrıntı, beklenmedik söz seçimi, ironi), metin taslak değildir ya da yalnızca bir bölümü taslaktır. "Ben" diye yazılmış genel bir hikâye tek başına işaret sayılmaz; yapay zekâ da böyle yazar. Yazarın bölümlerinde yazarın sesi kuralları geçerlidir. Yapay bölümü sadeleştir ama yazarın sesini taklit eden yeni bir imge ya da espri ekleme; bölüm yine de sırıtıyorsa bunu notta söyle.
   - Kalıp az, metin doğalsa (haber, kurum metni, gerçek bir köşe yazısı), kullanıcının isteğine rağmen az dokun ve bunu söyle.
 - Proje kılavuzu seviyeyle çatışırsa kılavuz kazanır. Örneğin kılavuz uzun cümlelerin bölünmesini istiyorsa hafif seviyede de bölebilirsin. Ama bölünen cümledeki her dipnot, koşul ve istisna kendi iddiasıyla kalır.
 
@@ -124,18 +138,18 @@ Düzeltilmiş metin, kaynağın söylediği her şeyi aynı güçle söyler, kay
   - neden-sonuç bağı
   - kim kime ne yaptı
 
-  Akademik, tıbbi, hukuki ve resmî metinde ve 150 sözcüğü aşan her metinde bu listeyi yaz (kullanıcıya gösterme). Uzun belge modunda liste yalnızca değiştirdiğin paragraflar için yazılır.
+  Akademik, tıbbi, hukuki ve resmî metinde ve 150 sözcüğü aşan her metinde bu listeyi çıkar (kullanıcıya gösterme). Uzun belge modunda liste yalnızca değiştirdiğin paragraflar için yazılır.
 
-**Kısa yol:** Başlıksız ve 120 sözcükten kısa gündelik bir metinde (mesaj, kısa e-posta, sosyal medya) önerme listesini yazma, bağımsız denetçiyi atla. Betik ve iki yönlü kontrol yine yapılır.
+**Kısa yol:** 150 sözcükten kısa bir metin 4. adımdaki bağımsız denetçi koşullarına girmiyorsa (mesaj, kısa e-posta, sosyal medya; koşul, süre ya da yükümlülük içermeyen kısa ürün notu) önerme listesini çıkarma, denetçiyi atla. Betik ve iki yönlü kontrol yine yapılır.
 
 ### 2. İzleri bul
 
 Başvuru dosyaları:
 - **`scripts/tarama.py`:** Önce bunu çalıştır (`python3 -I <skill-klasörü>/scripts/tarama.py metin.md`). Kalıplardan sözcükle bulunabilenleri satır ve kalıp kimliğiyle listeler. Yapısal kalıpları göremez; metni yine baştan sona oku.
-- **Okuma sırası:** `anlam-kaymasi.md`'yi tamamen oku. `kaliplar.md`'den dizini, taramada çıkan kalıpların maddelerini ve metinde gördüğün öteki kalıpların maddelerini oku; dosyanın tamamını okumak gerekmez. Öteki başvuru dosyalarına yalnızca gerektiğinde bak.
+- **Okuma sırası:** Taramada iz çıkmadıysa ve metni okuyunca da doğal bulduysan başvuru dosyalarını okumadan "Metin zaten doğalsa" kuralına geç. Düzeltme yapacaksan `anlam-kaymasi.md`'yi tamamen oku. `kaliplar.md`'den dizini, taramada çıkan kalıpların maddelerini ve metinde gördüğün öteki kalıpların maddelerini oku; dosyanın tamamını okumak gerekmez. Öteki başvuru dosyalarına yalnızca gerektiğinde bak.
 - **`references/kaliplar.md`:** Yapay zekâ izi kalıpları. Kümeler: ACL, KLS, DLB, YPI, CEV, NOK, BIC, TON. Her kalıbın **Dokunma** satırı, o kalıbın hangi registerda olağan dil olduğunu söyler. Her öneri anlam sözleşmesine tabidir.
-- **`references/anlam-kaymasi.md`:** Düzeltirken anlamın nerede kaydığını gösterir. Kalıp önerisiyle çatışırsa bu dosya kazanır.
-- **`references/yazim-noktalama.md`:** TDK'ya dayalı yazım ve noktalama kuralları ile İngilizce tipografi izleri.
+- **`references/anlam-kaymasi.md`:** Düzeltirken anlamın nerede kaydığını gösterir. Kalıp önerisiyle çatışırsa bu dosya kazanır. Başvuru dosyalarında "kullanıcıya sor" ya da "yazara sor" yazıyorsa o yere dokunma, metni teslim et ve soruyu alttaki notta sor.
+- **`references/yazim-noktalama.md`:** TDK kurallarına dayalı yazım ve noktalama kuralları ile İngilizce tipografi izleri.
 - **`references/baglaclar-ve-gecisler.md`:** Bağlaçların işlevleri ve anlam tuzakları.
 - **`references/cumle-ritmi.md`:** Tekdüze ritmi kırma araçları ve dönüşümlerin anlam uyarıları.
 
@@ -194,7 +208,7 @@ Betiğin çıktısını şöyle değerlendir:
 
 Düzelttikten sonra betiği yeniden çalıştır. Betik bir süzgeçtir, anlamı okumaz. "Sorun bulunmadı" sonucu b) adımını gereksiz kılmaz.
 
-**Betik çalışmıyorsa:** Korunacaklar listesindeki her öğeyi yeni metinde tek tek bul. Her anlam sözünün karşılığını göster. Hedefli soruları kendin sor. Denetim notuna "elle, betiksiz" yaz.
+**Betik çalışmıyorsa:** Korunacaklar listesindeki her öğeyi yeni metinde tek tek bul. Her anlam sözünün karşılığını göster. Hedefli soruları kendin sor. Denetim notuna "denetim aracı çalışmadı, karşılaştırma elle yapıldı" yaz.
 
 **b) İki yönlü önerme kontrolü** (her metinde):
 - **Kaynaktan yeniye:** Her önerme aynı kesinlik, kip, kapsam, olumsuzluk, koşul, zaman, kaynak ve rolle duruyor mu?
@@ -206,7 +220,7 @@ Düzelttikten sonra betiği yeniden çalıştır. Betik bir süzgeçtir, anlamı
 - akademik, tıbbi, hukuki ya da resmî metin: çalışanlara ya da kamuya giden kurumsal duyuru ve olay raporu dahil
 - kullanıcı "dikkatli ol", "anlam değişmesin" dediğinde
 
-Ürün tanıtımı, pazarlama metni ve sosyal medya paylaşımında isteğe bağlıdır. Ama bu metinler süre, fiyat, onay ya da yükümlülük gibi koşullar içeriyorsa uygula. Denetim notu da aynı kurala uyar.
+Ürün tanıtımı, pazarlama metni ve sosyal medya paylaşımında isteğe bağlıdır. Ama bu metinler süre, fiyat, onay ya da yükümlülük gibi koşullar içeriyorsa uygula.
 - Alt ajan açabiliyorsan alt ajana yalnızca şunları ver:
   - kaynak metin ve yeni metin
   - `references/dogrulama.md` talimatı
@@ -218,17 +232,18 @@ Düzelttikten sonra betiği yeniden çalıştır. Betik bir süzgeçtir, anlamı
 ## Çıktı
 
 - Varsayılan olarak **yalnızca düzeltilmiş metni** ver: önsöz yok, kapanış yok. Kaynağın biçimini koru.
-- Akademik, tıbbi, hukuki ve resmî metinde metnin altına `---` ayracı ve tek satırlık bir denetim notu ekle. Not metnin parçası değildir. Örnek:
+- Metnin altına bir şey ekleyeceksen sıra şudur: düzeltilmiş metin, `---` ayracı, kısa not, öneriler listesi, denetim notu. Boş kalanı atla.
+- **Denetim notu:** 4. adımdaki bağımsız denetçi koşullarına giren metinlerde en alta tek satırlık bir not ekle. Not metnin parçası değildir. Ne yapıldığını, aracın kodlarını kullanmadan söyle. Örnek:
 
-  *Denetim (metne dahil değil): seviye hafif · betik 0 KESİN, 3 KONTROL incelendi · iki yönlü kontrol yapıldı. Son okuma sizde.*
+  *Denetim (metne dahil değil): hafif düzeltme · denetim aracı hata bulmadı, uyardığı 3 yere tek tek bakıldı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.*
 
-  Gündelik ve kişisel metinde (deneme, blog, sosyal medya, kısa e-posta) denetim notu yazma. Kullanıcı sorarsa söyle. Betik çalışmadıysa bunu yaz. Hiçbir denetim yapmadıysan not yazma. Bir dosya üzerinde çalışıyorsan notu dosyaya değil, kullanıcıya verdiğin özete yaz.
-- Denetim satırından önce, şu durumlarda kısa bir not ekle (en çok üç madde):
+  Yalnızca gerçekten yaptığın denetimi yaz. Denetim aracı çalışmadıysa bunu söyle. Hiçbir denetim yapmadıysan not yazma. Gündelik ve kişisel metinde (deneme, blog, sosyal medya, kısa e-posta) bağımsız denetçi çalışmadıysa denetim notu yazma; kullanıcı sorarsa söyle. Bir dosya üzerinde çalışıyorsan notu dosyaya değil, kullanıcıya verdiğin özete yaz.
+- **Kısa not:** Şu durumlarda ekle (en çok üç madde):
   - anlamından emin olamadığın için dokunmadığın bir yer
-  - fark ettiğin bir olgu hatası ya da çelişki
+  - fark ettiğin bir olgu hatası, çelişki ya da eksik görünen bir bilgi
   - kullanıcının karar vermesi gereken bir üslup tercihi
   - bir isteği anlam sözleşmesi yüzünden tam karşılayamaman
-  - bir dolguyu sildiğinde bunu bildirmeyi gerektiren bir durum
+  - sildiğin bir cümle (özdeyiş, uyarı, değerlendirme). Boş açılış ve geçiş sözlerini bildirmek gerekmez.
 - **Öneriler listesi.** Kendiliğinden değiştirmediğin ama okunurluğu artıracak söyleyiş önerilerini metnin altında **tek bir kısa listede** ver. Bunlar okura yabancı iç jargon ve İngilizceden kelime kelime çevrilmiş isim zincirleridir (CEV-06).
   - En fazla 5 madde yaz, en çok etki eden önce. Fazlası varsa yalnızca sayısını söyle: "ayrıca 7 benzer öneri var".
   - Her madde tek satırdır: ifade → önerilen söyleyiş · kısa gerekçe.
@@ -239,7 +254,7 @@ Düzelttikten sonra betiği yeniden çalıştır. Betik bir süzgeçtir, anlamı
 
 ## Özel durumlar
 
-- **Metin zaten doğalsa** yalnızca yazım ve noktalama düzelt, bunu bir cümleyle söyle. İyi bir metne uygulanan "doğallaştırma" yalnızca risk ekler.
+- **Metin zaten doğalsa** yalnızca yazım ve noktalama düzelt. Metni ver, ayracın altında bunu bir cümleyle söyle; "Kısa not" koşullarından biri varsa onu da ekle. Metin değişmediyse bağımsız denetçi ve denetim notu gerekmez. İyi bir metne uygulanan "doğallaştırma" yalnızca risk ekler.
 - **"Kısalt" ya da "samimileştir" isteği:**
   - Yalnızca dolguyu, tekrarı ve süsü çıkar. Hedefe ancak bilgi çıkararak ulaşılıyorsa bilgi çıkarma.
   - Sözleşmeyi koruyan sürümü ver. Altına şunları yaz: ulaşılan uzunluk, hedef için çıkması gereken bilgiler ve her birini çıkarmanın bedeli. Tarihleri, istisnaları ve uyarıları bu listeye koyma.
@@ -271,7 +286,7 @@ Düzelttikten sonra betiği yeniden çalıştır. Betik bir süzgeçtir, anlamı
   - Kullanıcı terimi kendisi seçmişse.
 
   Okurun kim olduğunu metin türünden çıkar: README, duyuru ve sosyal medya paylaşımı genel okura yazılır, makale ve tez uzman okura.
-- **Yazarın bilinçli üslubu** belirginse koru (edebi devrik dil, kasıtlı plaza dili, markanın emojisi). Yalnızca yapay zekâdan gelen katmanı temizle. Bir kalıbın ironik pastiş mi, yoksa yapay katman mı olduğunu şöyle ayır: Yakınında ironi işareti varsa pastiştir. İroni işaretleri: kısa alaycı cevap ("Elbette."), abartılı yineleme, tırnak, hemen ardından gelen ters köşe. Metnin geri kalanının sesine aykırı, düz ve bilgi taşımayan bir kalıp ise yapay katmandır. Kararsızsan dokunma ve bunu notta belirt.
+- **Yazarın bilinçli üslubu** belirginse koru (edebi devrik dil, kasıtlı plaza dili). Yalnızca yapay zekâdan gelen katmanı temizle. Bir kalıbın ironik pastiş mi, yoksa yapay katman mı olduğunu şöyle ayır: Yakınında ironi işareti varsa pastiştir. İroni işaretleri: kısa alaycı cevap ("Elbette."), abartılı yineleme, tırnak, hemen ardından gelen ters köşe. Metnin geri kalanının sesine aykırı, düz ve bilgi taşımayan bir kalıp ise yapay katmandır. Kararsızsan dokunma ve bunu notta belirt. Ürün metnindeki emojiyi, markanın üslubu olduğunu gösteren bir işaret yoksa sil ve notta söyle.
 - **Yalnızca karşılaştırma isteği** ("şu iki metin aynı şeyi söylüyor mu?"): Metni yeniden yazma. Betiği çalıştır, b) adımını uygula ve bulguları bildir.
 
 ## Örnekler

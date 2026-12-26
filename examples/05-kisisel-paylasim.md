@@ -36,7 +36,7 @@ Kişisel paylaşımda metnin çoğu yazarın sesidir: retorik soru, öz-ironi, e
 >
 > #işsağlığı #ergonomi #çalışansağlığı
 
-(Kişisel paylaşımda denetim notu yazılmaz. Denetim yine yapıldı: betik 0 KESİN, 0 KONTROL, 3 hedefli soru incelendi.)
+(Kişisel paylaşımda denetim notu yazılmaz. Denetim yine yapıldı: denetim aracı uyarı vermedi, sorduğu 3 soruya bakıldı.)
 
 ## Düzeltilen kalıplar
 
@@ -67,16 +67,16 @@ Kişisel paylaşımda metnin çoğu yazarın sesidir: retorik soru, öz-ironi, e
    - Kaynak: *Sabahın yedisinde kim esneme yapmak ister ki? 😅*
    - Kötü: *Sabahın yedisinde kimse esneme yapmak istemez.*
 
-   Yazar okuru gülümsetiyordu; yeni metin bir olgu ileri sürüyor ve 48 kişiden 30'unun katıldığı sonraki cümleyle çelişiyor. Öz-ironi ve emoji de gitti (ANL-21, ANL-18). Betik yeni olumsuzluğu KONTROL olarak gösterir.
+   Yazar okuru gülümsetiyordu; yeni metin bir olgu ileri sürüyor ve 48 kişiden 30'unun katıldığı sonraki cümleyle çelişiyor. Öz-ironi ve emoji de gitti (ANL-21, ANL-18). Denetim aracı yeni olumsuzluğu KONTROL olarak gösterir.
 
 2. **Temkin silindi, sebep eklendi.**
    - Kaynak: *Üç ayın sonunda ... 17'den 9'a düştü. Elbette bu düşüşün tek nedeni program olmayabilir; aynı dönemde raf yükseklikleri de yeniden düzenlendi.*
    - Kötü: *Program sayesinde üç ayın sonunda ... 17'den 9'a düştü.*
 
-   Yazarın temkini ve ikinci açıklama silindi, kaynakta olmayan bir sebep bağı kuruldu (ANL-01, ANL-05, ANL-06). Paylaşım artık yazarın bilerek kaçındığı bir iddiada bulunuyor. Betik düşen temkini ve eklenen "sayesinde"yi KONTROL olarak gösterir.
+   Yazarın temkini ve ikinci açıklama silindi, kaynakta olmayan bir sebep bağı kuruldu (ANL-01, ANL-05, ANL-06). Paylaşım artık yazarın bilerek kaçındığı bir iddiada bulunuyor. Denetim aracı düşen temkini ve eklenen "sayesinde"yi KONTROL olarak gösterir.
 
 3. **Sayı niceleyiciye, vardiya bütün çalışanlara döndü.**
    - Kaynak: *Ama ilk haftadan itibaren — inanın ya da inanmayın — vardiyadaki 48 kişiden 30'u düzenli olarak katılmaya başladı*
    - Kötü: *Ama inanın ya da inanmayın, çalışanların çoğu düzenli olarak katılmaya başladı.*
 
-   Kapsam bir vardiyadan bütün çalışanlara genişledi, kesin sayı "çoğu"na indi (ANL-03). "ilk haftadan itibaren" düştü (ANL-08). Betik düşen sayıları KESİN olarak yakalar.
+   Kapsam bir vardiyadan bütün çalışanlara genişledi, kesin sayı "çoğu"na indi (ANL-03). "ilk haftadan itibaren" düştü (ANL-08). Denetim aracı düşen sayıları KESİN olarak yakalar.

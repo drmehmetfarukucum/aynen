@@ -29,7 +29,7 @@
 > HT-300 ile temiz havanın keyfini çıkarın, çünkü siz en iyisini hak ediyorsunuz!
 
 ---
-Denetim (metne dahil değil): seviye orta · betik 0 KESİN (ilk taslakta bir "HT-300" düştüğü için KESİN çıktı, ürün adı geri kondu), 8 KONTROL satırı ve 1 hedefli soru tek tek incelendi · iki yönlü önerme kontrolü yapıldı. Silinen: "İşte tam bu noktada HT-300 Hava Temizleyici devreye giriyor!" (bilgisi sonraki cümlede). Son okuma sizde.
+Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı, uyardığı 4 yere tek tek bakıldı · iki metin iki yönde karşılaştırıldı. İlk taslakta düşen bir "HT-300" geri kondu. Silinen: "İşte tam bu noktada HT-300 Hava Temizleyici devreye giriyor!" (bilgisi sonraki cümlede). Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
@@ -63,16 +63,16 @@ Denetim (metne dahil değil): seviye orta · betik 0 KESİN (ilk taslakta bir "H
    - Kaynak: *HEPA H13 filtresi, havadaki 0,3 mikronluk partiküllerin %99,95'ini tutarak ...*
    - Kötü: *HEPA H13 filtresi, havadaki partiküllerin %99,95'ini tutarak ...*
 
-   Boyut sınırı düşünce oran havadaki bütün parçacıklar için iddia edilmiş oldu. Ürün, kaynağın vaat etmediği bir şeyi vaat ediyor (ANL-03). Betik düşen 0,3'ü KESİN olarak yakalar.
+   Boyut sınırı düşünce oran havadaki bütün parçacıklar için iddia edilmiş oldu. Ürün, kaynağın vaat etmediği bir şeyi vaat ediyor (ANL-03). Denetim aracı düşen 0,3'ü KESİN olarak yakalar.
 
 2. **Öneri emre, gereklilik olanağa döndü.**
    - Kaynak: *... ön filtrenin iki haftada bir elektrik süpürgesiyle temizlenmesi önerilir. HEPA filtrenin kesinlikle yıkanmaması ve yaklaşık 6 ayda bir değiştirilmesi gerekmektedir.*
    - Kötü: *... ön filtreyi iki haftada bir elektrik süpürgesiyle temizleyin. HEPA filtre yıkanmamalı, yaklaşık 6 ayda bir değiştirilebilir.*
 
-   Öneri emre döndü (ANL-07). "kesinlikle" düştü, yasak yumuşadı (ANL-02). Filtre değişimi bir gereklilikken bir olanağa döndü (ANL-07). Betik üçünü de KONTROL olarak gösterir.
+   Öneri emre döndü (ANL-07). "kesinlikle" düştü, yasak yumuşadı (ANL-02). Filtre değişimi bir gereklilikken bir olanağa döndü (ANL-07). Denetim aracı üçünü de KONTROL olarak gösterir.
 
 3. **Üç iddia ikiye indi.**
    - Kaynak: *Şık tasarımı, sessiz çalışması ve güçlü performansıyla HT-300 ...*
    - Kötü: *Şık ve sessiz tasarımı, güçlü performansıyla HT-300 ...*
 
-   Çalışırken sessiz olmak ayrı bir iddiaydı; şimdi tasarımın bir niteliği gibi okunuyor (YPI-02, ANL-18). Betik bunu yakalamaz. Okuyarak bulunur.
+   Çalışırken sessiz olmak ayrı bir iddiaydı; şimdi tasarımın bir niteliği gibi okunuyor (YPI-02, ANL-18). Denetim aracı bunu yakalamaz. Okuyarak bulunur.

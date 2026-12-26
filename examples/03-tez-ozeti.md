@@ -13,7 +13,7 @@ Hukuk metninde bir önermenin kime ait olduğu ve yürürlükteki hukuku mu, ön
 > Dijitalleşmenin hızla ilerlemesiyle birlikte uzaktan çalışma, çalışma hayatının vazgeçilmez bir parçası hâline gelmiştir. Bu çalışmada, uzaktan çalışan işçiler bakımından işverenin iş sağlığı ve güvenliği yükümlülüğünün kapsamı incelenmektedir. Yürürlükteki mevzuat, işverene uzaktan çalışan işçiler bakımından da sağlık ve güvenlik önlemlerini alma yükümlülüğü yüklemektedir. Ancak işverenin işçinin konutunu denetleme yetkisi kanunda açıkça düzenlenmemiştir. Öğretide bir görüş, bu yetkinin işçinin rızasına bağlı olarak tanınabileceğini savunmaktadır. Kanaatimizce ise konut dokunulmazlığı karşısında denetim, yalnızca önceden bildirilmiş ve işçinin onay verdiği zamanlarda yapılabilmelidir. Çalışma kapsamında incelenen, 2018-2025 yıllarında verilmiş 64 bölge adliye mahkemesi kararı arasında bu konuya doğrudan değinen bir karara rastlanmamıştır. Sonuç olarak, denetim yetkisinin sınırlarının kanunda açıkça düzenlenmesi çok önemlidir; bu düzenleme hem işçinin hem de işverenin hukuki güvenliğine önemli katkılar sağlayacaktır.
 
 ---
-Denetim (metne dahil değil): seviye hafif · betik 0 KESİN, 1 KONTROL satırı ve 4 hedefli soru tek tek incelendi · iki yönlü önerme kontrolü yapıldı. Son okuma sizde.
+Denetim (metne dahil değil): hafif düzeltme · denetim aracı hata bulmadı, uyardığı 1 yere bakıldı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
@@ -43,16 +43,16 @@ Denetim (metne dahil değil): seviye hafif · betik 0 KESİN, 1 KONTROL satırı
    - Kaynak: *Kanaatimizce ise konut dokunulmazlığı karşısında denetim, yalnızca önceden bildirilmiş ve işçinin onay verdiği zamanlarda yapılabilmelidir.*
    - Kötü: *Konut dokunulmazlığı karşısında denetim, yalnızca önceden bildirilmiş ve işçinin onay verdiği zamanlarda yapılabilir.*
 
-   Görüş işareti ve "-meli" düştü. Yazarın olması gereken hukuka ilişkin önerisi, yürürlükteki bir kural gibi okunuyor. Bu, bir önceki cümledeki "kanunda açıkça düzenlenmemiştir" saptamasıyla da çelişiyor (ANL-22, ANL-23). Betik düşen "kanaatimizce"yi ve gereklilik ekini KONTROL olarak gösterir.
+   Görüş işareti ve "-meli" düştü. Yazarın olması gereken hukuka ilişkin önerisi, yürürlükteki bir kural gibi okunuyor. Bu, bir önceki cümledeki "kanunda açıkça düzenlenmemiştir" saptamasıyla da çelişiyor (ANL-22, ANL-23). Denetim aracı düşen "kanaatimizce"yi ve gereklilik ekini KONTROL olarak gösterir.
 
 2. **Tek bir görüş genel kabule döndü.**
    - Kaynak: *Öğretide bir görüş, bu yetkinin işçinin rızasına bağlı olarak tanınabileceğini savunmaktadır.*
    - Kötü: *Öğretide bu yetkinin ancak işçinin rızasıyla tanınabileceği kabul edilmektedir.*
 
-   Bir yazarın görüşü öğretinin ortak kabulüne döndü (ANL-22). "ancak" eklenince rıza tek ve gerekli koşul oldu; kaynak rızaya bağlı bir tanımadan söz ediyor, başka bir yolu dışlamıyor (ANL-17). Betik KONTROL olarak gösterir.
+   Bir yazarın görüşü öğretinin ortak kabulüne döndü (ANL-22). "ancak" eklenince rıza tek ve gerekli koşul oldu; kaynak rızaya bağlı bir tanımadan söz ediyor, başka bir yolu dışlamıyor (ANL-17). Denetim aracı KONTROL olarak gösterir.
 
 3. **Tarama sınırı kesin yokluğa döndü.**
    - Kaynak: *Çalışma kapsamında incelenen, 2018-2025 yılları arasında verilmiş 64 bölge adliye mahkemesi kararı arasında bu konuya doğrudan değinen bir karara rastlanmamıştır.*
    - Kötü: *Bölge adliye mahkemeleri bu konuda henüz karar vermemiştir.*
 
-   Taranan 64 kararla sınırlı bir gözlem, bütün mahkemeler için kesin bir hükme döndü (ANL-22). "doğrudan" düştü: Konuya dolaylı değinen kararlar da yok sayıldı. Kaynakta olmayan "henüz" eklendi (ANL-08). Betik düşen 2018, 2025 ve 64'ü KESİN olarak yakalar.
+   Taranan 64 kararla sınırlı bir gözlem, bütün mahkemeler için kesin bir hükme döndü (ANL-22). "doğrudan" düştü: Konuya dolaylı değinen kararlar da yok sayıldı. Kaynakta olmayan "henüz" eklendi (ANL-08). Denetim aracı düşen 2018, 2025 ve 64'ü KESİN olarak yakalar.

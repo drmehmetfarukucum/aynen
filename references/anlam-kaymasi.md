@@ -46,11 +46,11 @@ Temkin sözleri (olabilir, -abilir/-ebilir, muhtemelen, düşündürmektedir, i�
 
 ### ANL-02 · Derece sözü iddianın parçasıdır
 
-İki tür pekiştirme vardır. **Süs:** eşsiz, muazzam, son derece kritik, inanılmaz. Bunlar eş güçte sade bir sözle değiştirilir (KLS-05). Övgü bildirenler ("eşsiz", "büyüleyici") bir değerlendirmedir; silmeden önce kullanıcıya sorulur (KLS-07). **Derece:** büyük ölçüde, önemli ölçüde, anlamlı düzeyde, belirgin biçimde, hafifçe, kısmen, neredeyse. Bunlar ölçülebilir bir iddianın büyüklüğünü söyler ve korunur.
+İki tür pekiştirme vardır. **Süs:** eşsiz, muazzam, son derece kritik, inanılmaz. Bunlar eş güçte sade bir sözle değiştirilir (KLS-05). Övgü bildirenler ("eşsiz", "büyüleyici") bir değerlendirmedir; silinmez, eş güçte sade bir sözle değiştirilir (KLS-07). **Derece:** büyük ölçüde, önemli ölçüde, anlamlı düzeyde, belirgin biçimde, hafifçe, kısmen, neredeyse. Bunlar ölçülebilir bir iddianın büyüklüğünü söyler ve korunur.
 
 - **Kayma:** *Yeni havalandırma sistemi toz maruziyetini büyük ölçüde azalttı.* → *Yeni havalandırma sistemi toz maruziyetini azalttı.*
 - **Kayma (ekleme):** *Çalışma alanı verimliliği etkiler.* → *Verimlilik büyük ölçüde çalışma alanına bağlıdır.*
-- **Güvenli:** Derece sözünü koru. Süs pekiştirmeyi silerken bile iddianın gücünü düşürüyorsan bir eşdeğerini bırak: *son derece kritik bir rol oynar* → *çok önemli bir rol oynar*. "Çok etkiler" yazma: Önem değerlendirmesini nedensel bir iddiaya çevirir (ANL-05).
+- **Güvenli:** Derece sözünü koru. Süs pekiştirmeyi silerken bile iddianın gücünü düşürüyorsan bir eş değerini bırak: *son derece kritik bir rol oynar* → *çok önemli bir rol oynar*. "Çok etkiler" yazma: Önem değerlendirmesini nedensel bir iddiaya çevirir (ANL-05).
 - **Bak:** Kaynakta olmayan bir derece sözü eklendi mi? Kaynaktaki bir derece sözü düştü mü?
 
 ### ANL-03 · Kapsam ve niceleyiciler
@@ -92,7 +92,7 @@ Olumsuzluk Türkçede çoğu zaman ekle gelir (-mA-, -mAz, -mAdAn) ve uzun bir c
 - **-ınca:** zaman, çoğu zaman sebep de sezdirir
 - **-dığı için / -dığından:** sebep (*geldiğinden* sebep, *geldiğinde* zaman)
 - **-dıkça:** orantı ya da tekrar (*ihtiyaç oldukça* "ihtiyaç olduğu her seferde" demektir, "arttıkça" demek değildir)
-- **-ken:** eşzamanlılık ya da karşıtlık
+- **-ken:** eş zamanlılık ya da karşıtlık
 - **-madan:** öncelik ya da yokluk
 
 - **Kayma (silme):** *Molaları elli dakikada bire çektik. Bu düzenleme sayesinde bel ağrısı şikâyetleri azaldı.* → *Molaları elli dakikada bire çektik. Bel ağrısı şikâyetleri de azaldı.* (Şikâyetlerin azalmasını düzenlemeye bağlayan bilgi kayboldu.)

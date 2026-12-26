@@ -47,7 +47,7 @@ Betik, `kaliplar.md`'deki kalıplardan sözcükle bulunabilenleri her paragrafta
 
 Tarama sonucunu iş yükü tahminiyle birlikte kullanıcıya söyle. Belirgin iz çıkmayan bir dosya büyük olasılıkla zaten temizdir; az değişiklik beklenir.
 
-**Başvuru dosyalarını okuma:** `anlam-kaymasi.md`'yi tamamen oku; anlam her şeyden önce gelir. `kaliplar.md`'nin tamamını okumak gerekmez. Dizinini, taramada çıkan kalıpların maddelerini ve sözcükle aranamayan kalıpların (YPI-01, YPI-02, YPI-03, YPI-06) maddelerini oku.
+**Başvuru dosyalarını okuma:** `anlam-kaymasi.md`'yi tamamen oku; anlam her şeyden önce gelir. `kaliplar.md`'nin tamamını okumak gerekmez. Dizinini, taramada çıkan kalıpların maddelerini ve sözcükle aranamayan kalıpların (YPI-01, YPI-02, YPI-03, YPI-06, YPI-08, CEV-06, NOK-02, BIC-01, BIC-02, BIC-04, BIC-06) maddelerini oku.
 
 ## 3. Belge geneli listesi
 
@@ -95,7 +95,6 @@ Varsayılan seviye hafiftir. Her parça için:
 ## 6. Dosya bitince
 
 İç jargon ve kelime kelime çevrilmiş isim zinciri önerilerini (CEV-06) her parçada ayrı ayrı sunma. Bütün dosya için tek bir öneri listesinde topla: tekrar edenleri birleştir, her öneriyi bir kez yaz. Kullanıcı listeden seçtiklerini toplu olarak onaylasın.
-
 
 Betiği `--fark` ile çalıştır ve fark tablosunu `degisiklikler-<dosya>.md` olarak kaydet. Tabloda değişen her cümle önce ve sonra hâliyle yer alır. Kullanıcı değişiklikleri buradan tek tek gözden geçirir, istemediğini geri alır.
 

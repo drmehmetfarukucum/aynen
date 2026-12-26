@@ -45,7 +45,7 @@
 > Deniz
 
 ---
-Denetim (metne dahil değil): seviye orta · betik 0 KESİN, 4 KONTROL satırı ve 5 hedefli soru tek tek incelendi · iki yönlü önerme kontrolü yapıldı. Silinen: "Umarım yardımcı olur!" (sohbet kapanışı). Son okuma sizde.
+Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı, uyardığı 5 yere tek tek bakıldı · iki metin iki yönde karşılaştırıldı. Silinen: "Umarım yardımcı olur!" (sohbet kapanışı). Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
@@ -80,16 +80,16 @@ Denetim (metne dahil değil): seviye orta · betik 0 KESİN, 4 KONTROL satırı 
    - Kaynak: *Mevcut durumda projenin yaklaşık %70'lik kısmı tamamlanmış durumdadır.*
    - Kötü: *Projenin %70'i bitti.*
 
-   "yaklaşık" düştü. Tahmini bir oran kesin bir ölçüm gibi okunuyor (ANL-01). Betik bunu KESİN olarak yakalar.
+   "yaklaşık" düştü. Tahmini bir oran kesin bir ölçüm gibi okunuyor (ANL-01). Denetim aracı bunu KESİN olarak yakalar.
 
 2. **"Henüz" ve yapamama düştü, "biz" eklendi.**
    - Kaynak: *... saha testlerine henüz başlanamamıştır.*
    - Kötü: *... saha testlerine başlamadık.*
 
-   "henüz" düşünce testlerin başlayacağı bilgisi kayboldu (ANL-08). Yapamama, yapmamaya döndü: Gecikme bir tercih gibi okunuyor. Kaynakta olmayan "biz" eklendi (ANL-11). Betik bunları KONTROL olarak gösterir.
+   "henüz" düşünce testlerin başlayacağı bilgisi kayboldu (ANL-08). Yapamama, yapmamaya döndü: Gecikme bir tercih gibi okunuyor. Kaynakta olmayan "biz" eklendi (ANL-11). Denetim aracı bunları KONTROL olarak gösterir.
 
 3. **Öneri karara döndü.**
    - Kaynak: *Bu doğrultuda, canlıya geçiş tarihinin 15 Aralık'a ertelenmesinin daha uygun olacağını düşünüyorum. ... bu yalnızca bir öneridir ve nihai karar yönlendirme komitesine aittir.*
    - Kötü: *Bu yüzden canlıya geçişi 15 Aralık'a erteliyoruz.*
 
-   Öneri bir karara döndü (ANL-07, ANL-16). Karar yetkisi komiteden yazara ve ekibe geçti (ANL-11). "Bu doğrultuda" bir sebep bağına çevrildi (ANL-06). Akıcı ve kısa, ama komiteyi devre dışı bırakan bir e-posta. Betik düşen öneri cümlesini ve yeni "biz"i KONTROL olarak gösterir.
+   Öneri bir karara döndü (ANL-07, ANL-16). Karar yetkisi komiteden yazara ve ekibe geçti (ANL-11). "Bu doğrultuda" bir sebep bağına çevrildi (ANL-06). Akıcı ve kısa, ama komiteyi devre dışı bırakan bir e-posta. Denetim aracı düşen öneri cümlesini ve yeni "biz"i KONTROL olarak gösterir.
