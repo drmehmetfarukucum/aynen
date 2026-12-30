@@ -62,7 +62,7 @@ Her parçayı bu listeyle birlikte düzelt. Bağımsız denetçiye de bu listeyi
 
 ## 4. İlerleme dosyası
 
-Önerme listelerini `onermeler-<dosya>.md` dosyasına yaz. Önerme listesini yalnızca değiştirdiğin paragraflar için yaz. Değişmeyen cümleleri betik kaynakla birebir karşılaştırır, düşen cümleyi de bildirir. `ilerleme.md` adlı bir dosyada her parça için tek satır tut: parça, durum, betik sonucu, denetçi sonucu, not.
+Önerme listelerini `onermeler-<dosya>.md` dosyasına yaz. Önerme listesini yalnızca değiştirdiğin paragraflar için yaz. Değişmeyen cümleleri betik kaynakla birebir karşılaştırır. Karşılığını bulamadığı cümleyi de bildirir, ama iki cümle birleştirildiyse düşen bir önermeyi görmeyebilir; bunu iki yönlü kontrol yakalar. `ilerleme.md` adlı bir dosyada her parça için tek satır tut: parça, durum, betik sonucu, denetçi sonucu, not.
 
 Durum şunlardan biridir: bekliyor, düzeltildi, denetlendi, kullanıcı onayladı.
 
@@ -81,7 +81,7 @@ Varsayılan seviye hafiftir. Her parça için:
    python3 -I <skill-klasörü>/scripts/anlam_denetimi.py kaynak.md yeni.md --koru "..." --terimler terimler.txt
    ```
 
-   KESİN satırlarının hepsini düzelt, KONTROL satırlarının her birine hüküm ver (SKILL.md 4a). HEDEFLİ SORULAR bölümündeki her soruyu kaynak ve yeni cümle için ayrı ayrı yanıtla, cevapları `onermeler-<dosya>.md` dosyasına yaz (SKILL.md 4b).
+   KESİN satırlarının hepsini düzelt, KONTROL satırlarının her birine hüküm ver (SKILL.md 4a). HEDEFLİ SORULAR bölümündeki her soruyu kaynak ve yeni cümle için ayrı ayrı yanıtla, cevapları `onermeler-<dosya>.md` dosyasına yaz (SKILL.md 4b). OKUNACAK DEĞİŞİKLİKLER satırlarında giren sözün çıkanla aynı şeyi söylediğini tek tek doğrula.
 3. **İki yönlü önerme kontrolü** (SKILL.md 4b): değişen paragraflarda.
 4. **Bağımsız denetçi.** Değişen her parçada çalıştır. Hiç değişmeyen parçada gerekmez. Denetçiye şunları ver:
    - parçanın kaynak ve yeni hâli
@@ -100,6 +100,7 @@ Betiği `--fark` ile çalıştır ve fark tablosunu `degisiklikler-<dosya>.md` o
 
 ## 7. Bütün belge bitince
 
+- Yeni metni baştan sona bir kez de bütün olarak oku. Parça parça denetimde görünmeyen şeylere bak: bölümler arasında çelişen bilgi, iki kez söylenen ya da hiç söylenmeyen bir önerme, değişen terim.
 - `belge-geneli.md`'deki her terim, kısaltma ve tanım bütün dosyalarda aynı mı?
 - Bölümler arası gönderimler duruyor mu?
 - Toplam sözcük sayısı ve dipnot sayısı aynı mı? Betiğin ilk satırı sözcük sayısını, `bolumle.py` dipnot sayısını verir.

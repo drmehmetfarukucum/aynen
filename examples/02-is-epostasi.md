@@ -26,7 +26,7 @@
 
 ## Sonra
 
-> Konu: Depo yönetim sistemi projesinin güncel durumu
+> Konu: Depo Yönetim Sistemi Projesinin Güncel Durumu
 >
 > Merhaba ekip,
 >
@@ -45,13 +45,12 @@
 > Deniz
 
 ---
-Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı, uyardığı 5 yere tek tek bakıldı · iki metin iki yönde karşılaştırıldı. Silinen: "Umarım yardımcı olur!" (sohbet kapanışı). Son okuma sizde.
+Denetim (metne dâhil değil): orta düzeltme · denetim aracı hata bulmadı, uyardığı 5 yere tek tek bakıldı · iki metin iki yönde karşılaştırıldı. Silinen: "Umarım yardımcı olur!" (sohbet kapanışı). Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
 | ID | Ne değişti |
 |---|---|
-| NOK-02 | Konu satırında her sözcük büyük harfle başlıyordu. Metin içinde küçük harfle yazıldığı için "depo yönetim sistemi" bir özel ad değil. "Hakkında Bilgilendirme" de atıldı. |
 | CEV-01 | "Umarım bu e-posta hepinizi iyi bulur!" → "Umarım hepiniz iyisinizdir." |
 | KLS-09 · DLB-05 | "Mevcut durumda ... %70'lik kısmı tamamlanmış durumdadır" → "Şu ana kadar ... %70'i tamamlandı" |
 | DLB-04 | "teslimatında yaşanan gecikme nedeniyle" → "teslimatı geciktiği için"; "hazırlanmasına yönelik çalışmalar ... yürütülmektedir" → "hazırlanması ... sürüyor" |
@@ -60,9 +59,11 @@ Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı, uy
 | YPI-07 | "Bunun yanı sıra" silindi. Ekleme işini "da" görüyor. |
 | YPI-05 | "yalnızca bir zaman kaybı değil, aynı zamanda ... bir fırsattır" → "hem bir zaman kaybı hem de ... bir fırsat" |
 | ACL-03 | "Umarım yardımcı olur!" silindi. |
+| (katalog dışı) | Konu satırının sonundaki "Hakkında Bilgilendirme" silindi. E-postanın bilgi verdiği zaten belli. |
 
 ## Bilinçli olarak korunanlar
 
+- **Konu satırındaki büyük harfler:** TDK'nin e-posta konuları için bir kuralı yok, kullanıcı da değiştirilmesini söylemedi. Olduğu gibi kaldı (NOK-02).
 - **"yaklaşık %70":** "yaklaşık" sayının yanında kaldı (ANL-01).
 - **"henüz başlanamadı":** "henüz" testlerin başlayacağını sezdiriyor (ANL-08). "-ama-" bir yapamamayı bildiriyor, "başlanmadı" yazılmadı. Cümle edilgen kaldı, kaynakta olmayan bir "biz" eklenmedi (ANL-11).
 - **"teslimatı geciktiği için":** Sebep bağı aynı iki olay arasında kaldı (ANL-06).

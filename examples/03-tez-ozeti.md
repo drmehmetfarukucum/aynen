@@ -13,7 +13,7 @@ Hukuk metninde bir önermenin kime ait olduğu ve yürürlükteki hukuku mu, ön
 > Dijitalleşmenin hızla ilerlemesiyle birlikte uzaktan çalışma, çalışma hayatının vazgeçilmez bir parçası hâline gelmiştir. Bu çalışmada, uzaktan çalışan işçiler bakımından işverenin iş sağlığı ve güvenliği yükümlülüğünün kapsamı incelenmektedir. Yürürlükteki mevzuat, işverene uzaktan çalışan işçiler bakımından da sağlık ve güvenlik önlemlerini alma yükümlülüğü yüklemektedir. Ancak işverenin işçinin konutunu denetleme yetkisi kanunda açıkça düzenlenmemiştir. Öğretide bir görüş, bu yetkinin işçinin rızasına bağlı olarak tanınabileceğini savunmaktadır. Kanaatimizce ise konut dokunulmazlığı karşısında denetim, yalnızca önceden bildirilmiş ve işçinin onay verdiği zamanlarda yapılabilmelidir. Çalışma kapsamında incelenen, 2018-2025 yıllarında verilmiş 64 bölge adliye mahkemesi kararı arasında bu konuya doğrudan değinen bir karara rastlanmamıştır. Sonuç olarak, denetim yetkisinin sınırlarının kanunda açıkça düzenlenmesi çok önemlidir; bu düzenleme hem işçinin hem de işverenin hukuki güvenliğine önemli katkılar sağlayacaktır.
 
 ---
-Denetim (metne dahil değil): hafif düzeltme · denetim aracı hata bulmadı, uyardığı 1 yere bakıldı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
+Denetim (metne dâhil değil): hafif düzeltme · denetim aracı hata bulmadı, uyardığı 1 yere bakıldı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
 
 ## Düzeltilen kalıplar
 

@@ -1823,5 +1823,643 @@
    "KLS-06"
   ],
   "not": "ekli biçimler"
+ },
+ {
+  "id": "TASINMAZ-YUKLEM",
+  "kaynak": "Bu yük elle taşınmaz.",
+  "yeni": "Bu yük elle taşınır.",
+  "beklenen": "KONTROL",
+  "not": "taşınmaz yüklem olarak olumsuzdur"
+ },
+ {
+  "id": "PASLANMAZ-YUKLEM",
+  "kaynak": "Bu metal suda paslanmaz.",
+  "yeni": "Bu metal suda paslanır.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "TASINMAZ-DEVRIK",
+  "kaynak": "Taşınmaz bu yük elle, vinç isteyin.",
+  "yeni": "Taşınır bu yük elle, vinç isteyin.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "TASINMAZ-AD",
+  "kaynak": "Taşınmazın satışı mart ayında tamamlandı.",
+  "yeni": "Mart ayında taşınmazın satışı tamamlandı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "taşınmaz ad"
+ },
+ {
+  "id": "AD-SORU",
+  "kaynak": "Ali, Ece ve Can nerede?",
+  "yeni": "Ali, Ece ve Cem nerede?",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "AD-UNLEM",
+  "kaynak": "Ali, Ece ve Can geldi!",
+  "yeni": "Ali, Ece ve Cem geldi!",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "AD-BAS-GOVDE",
+  "kaynak": "Ayşegül dosyayı teslim aldı.",
+  "yeni": "Ayşe dosyayı teslim aldı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "AD-BAS-EK",
+  "kaynak": "Selime dosyayı teslim aldı.",
+  "yeni": "Selim dosyayı teslim aldı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KOD-UZUN-CIZGI",
+  "kaynak": "Bu hatta TS–500 uygulandı.",
+  "yeni": "Bu hatta TS–600 uygulandı.",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "KOD-CIZGI-TURU",
+  "kaynak": "Bu hatta TS–500 uygulandı.",
+  "yeni": "Bu hatta TS-500 uygulandı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "MIS-DEVRIK",
+  "kaynak": "Toplantı iptal edilmiş yine.",
+  "yeni": "Toplantı iptal edildi yine.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "MIS-DEVRIK2",
+  "kaynak": "Ekip gelmiş dün.",
+  "yeni": "Ekip geldi dün.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "ROL-VIRGUL",
+  "kaynak": "Kadın, doktora seslendi.",
+  "yeni": "Kadın doktora seslendi.",
+  "beklenen": "TEMİZ",
+  "soru": [
+   "ROL"
+  ]
+ },
+ {
+  "id": "SIKLIK-DOZ",
+  "kaynak": "İlaç haftada bir uygulanır.",
+  "yeni": "İlaç günde bir uygulanır.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SIKLIK-DOZ2",
+  "kaynak": "Merhem günde iki kez sürülür.",
+  "yeni": "Merhem haftada iki kez sürülür.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "BIRIM-US",
+  "kaynak": "Bu hastaya 5 mg/m² verildi.",
+  "yeni": "Bu hastaya 5 mg/m verildi.",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "BIRIM-ALAN",
+  "kaynak": "Depoda 5 m² yer ayrıldı.",
+  "yeni": "Depoda 5 m³ yer ayrıldı.",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "BIRIM-METREKARE",
+  "kaynak": "Depo 50 metrekare genişliğinde.",
+  "yeni": "Depo 50 m² genişliğinde.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL",
+  "not": "yalnızca yazılış"
+ },
+ {
+  "id": "BIRIM-METREKARE2",
+  "kaynak": "Depoda 50 metrekare yer var.",
+  "yeni": "Depoda 50 metre yer var.",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "KARSIT-ENDIKE",
+  "kaynak": "Bu ilaç gebelikte endikedir.",
+  "yeni": "Bu ilaç gebelikte kontrendikedir.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KARSIT-POZITIF",
+  "kaynak": "Bu numune pozitif çıktı.",
+  "yeni": "Bu numune negatif çıktı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KARSIT-HIPO",
+  "kaynak": "Hastada hipotansiyon gelişti.",
+  "yeni": "Hastada hipertansiyon gelişti.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KARSIT-LEHINE",
+  "kaynak": "Mahkeme davacı lehine karar verdi.",
+  "yeni": "Mahkeme davacı aleyhine karar verdi.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "CUMLE-SILINDI",
+  "kaynak": "Bu form bugün teslim edildi. Ödeme alındı.",
+  "yeni": "Bu form bugün teslim edildi.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "CUMLE-EKLENDI",
+  "kaynak": "Bu form bugün teslim edildi.",
+  "yeni": "Bu form bugün teslim edildi. Banka ödemeyi onayladı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SAYI-YUZBIN",
+  "kaynak": "Toplantıya yüz kişi katıldı.",
+  "yeni": "Toplantıya bin kişi katıldı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SAYI-YUZBIN2",
+  "kaynak": "Arşivde yüz dosya bulundu.",
+  "yeni": "Arşivde bin dosya bulundu.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SAYI-BINESIT",
+  "kaynak": "Etkinliğe 75.000 kişi katıldı.",
+  "yeni": "Etkinliğe 75 bin kişi katıldı.",
+  "beklenen": "KONTROL",
+  "en_cok": "KONTROL",
+  "not": "yalnızca yazılış"
+ },
+ {
+  "id": "NEDEN-TERS",
+  "kaynak": "Toplantı ertelendi, çünkü rapor gecikti.",
+  "yeni": "Toplantı ertelendi, bu yüzden rapor gecikti.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "NEDEN-YON",
+  "kaynak": "Toplantı ertelendi, çünkü rapor gecikti.",
+  "yeni": "Rapor gecikti, bu yüzden toplantı ertelendi.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "neden ve sonuç yerinde"
+ },
+ {
+  "id": "EBIL-OLASI",
+  "kaynak": "İşçi sözleşmeyi feshedebilir.",
+  "yeni": "İşçinin sözleşmeyi feshetmesi olasıdır.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KOSUL-YALIN",
+  "kaynak": "Onay gelse süreç başlar.",
+  "yeni": "Onay geldi, süreç başlar.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "GENIS-GECMIS",
+  "kaynak": "Kurum raporları her yıl yayımlar.",
+  "yeni": "Kurum raporları her yıl yayımladı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "ROL-GENEL",
+  "kaynak": "Bu olayda polis şoförü aradı.",
+  "yeni": "Bu olayda şoför polisi aradı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "ROL-GENEL2",
+  "kaynak": "Müdür teknisyeni uyardı.",
+  "yeni": "Teknisyen müdürü uyardı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "MUDUR",
+  "kaynak": "Müdür raporu imzaladı.",
+  "yeni": "Raporu müdür imzaladı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "not": "müdür soru eki değildir"
+ },
+ {
+  "id": "TERIM-GOVDE",
+  "kaynak": "Bu analizde kan kullanıldı.",
+  "yeni": "Bu analizde kanser dokusu kullanıldı.",
+  "beklenen": "KONTROL",
+  "terimler": "kan"
+ },
+ {
+  "id": "TERIM-EKLI",
+  "kaynak": "Hastanın kanı alındı.",
+  "yeni": "Hastadan kan alındı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "terimler": "kan"
+ },
+ {
+  "id": "BIRIM-IKISOZ",
+  "kaynak": "Arada en az iki metre boşluk bırakın.",
+  "yeni": "Arada en az iki santimetre boşluk bırakın.",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "KARSIT-USTUNE",
+  "kaynak": "Anahtarı dolabın üstüne bıraktım.",
+  "yeni": "Anahtarı dolabın içine bıraktım.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KIYAS-DAHA",
+  "kaynak": "Akşam grubunun puanı sabah grubundan daha yüksekti.",
+  "yeni": "Sabah grubunun puanı akşam grubundan daha yüksekti.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "OKU-SOZ",
+  "kaynak": "İtiraz usulden reddedildi.",
+  "yeni": "İtiraz esastan reddedildi.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "çıkan: usulden; giren: esastan"
+  ]
+ },
+ {
+  "id": "OKU-SILINEN",
+  "kaynak": "Ekip, müdürün yazılı onayını bekliyor.",
+  "yeni": "Ekip, müdürün onayını bekliyor.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "çıkan: yazılı; giren: -"
+  ]
+ },
+ {
+  "id": "OKU-SIRA",
+  "kaynak": "Tatbikat yarın saat dokuzda yapılacak.",
+  "yeni": "Tatbikat yapılacak yarın saat dokuzda.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "sıra ya da noktalama"
+  ]
+ },
+ {
+  "id": "OKU-MEKTEDIR",
+  "kaynak": "Kayıtlar tutulmamaktadır, raporlar gönderilmektedir.",
+  "yeni": "Kayıtlar tutulmuyor, raporlar gönderiliyor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "okunacak": []
+ },
+ {
+  "id": "OKU-AYNI",
+  "kaynak": "Tatbikat yarın yapılacak.",
+  "yeni": "Tatbikat yarın yapılacak.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "okunacak": []
+ },
+ {
+  "id": "MIS-OLUP",
+  "kaynak": "Form bize ulaşmış olup incelemeye alındı.",
+  "yeni": "Form bize ulaştı ve incelemeye alındı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "TD-KOK",
+  "kaynak": "Yazar kitabı çocuklarına adıyor.",
+  "yeni": "Yazar kitabı çocuklarına atıyor.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "çıkan: adıyor; giren: atıyor"
+  ]
+ },
+ {
+  "id": "TD-YUMUSAMA",
+  "kaynak": "Ekip sahaya gitmektedir, durumu takip etmektedir.",
+  "yeni": "Ekip sahaya gidiyor, durumu takip ediyor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "okunacak": []
+ },
+ {
+  "id": "UNLU-DARALMA",
+  "kaynak": "Birim yanıt beklemektedir.",
+  "yeni": "Birim yanıt bekliyor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "okunacak": []
+ },
+ {
+  "id": "KIP-AKTARIM",
+  "kaynak": "Çalışan durumu bildirir ve işten kaçınabilir.",
+  "yeni": "Çalışan durumu bildirip işten kaçınabilir.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KIP-AKTARIM-YOK",
+  "kaynak": "Ekip kaydı açıp raporu gönderebilir.",
+  "yeni": "Ekip kaydı açıp raporu yollayabilir.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "TD-TARTMAK",
+  "en_cok": "TEMİZ",
+  "kaynak": "Kasiyer ürünleri tarıyor.",
+  "yeni": "Kasiyer ürünleri tartıyor.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "giren: tartıyor"
+  ]
+ },
+ {
+  "id": "SINIR-BIRLESME",
+  "kaynak": "O hasta. Çocuk evde kaldı.",
+  "yeni": "O hasta çocuk evde kaldı.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "sıra ya da noktalama"
+  ]
+ },
+ {
+  "id": "TABLO-EK",
+  "kaynak": "Ücretler:\n\n| Kalem | Tutar |\n|---|---|\n| Ücret | 5 TL |",
+  "yeni": "Ücretler:\n\n| Kalem | Tutar |\n|---|---|\n| Ücret | 5 TL |\n| Ek ücret | 500 TL |",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "KOD-SIRA",
+  "kaynak": "Açmak için `1`, kapatmak için `0` girin.",
+  "yeni": "Açmak için `0`, kapatmak için `1` girin.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "BAGLANTI-SIRA",
+  "kaynak": "İade için https://a.org adresine, satış için https://b.org adresine gidin.",
+  "yeni": "İade için https://b.org adresine, satış için https://a.org adresine gidin.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SIKLIK-RAKAM",
+  "kaynak": "Filtre 2 günde bir değiştirilir.",
+  "yeni": "Filtre 2 günde değiştirilir.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SIKLIK-RAKAM2",
+  "kaynak": "Denetim 3 ayda bir yapılır.",
+  "yeni": "Denetim 3 ayda yapılır.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SORU-ISARETI",
+  "kaynak": "Hasta taburcu edildi?",
+  "yeni": "Hasta taburcu edildi.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "AD-UZAYAN",
+  "kaynak": "Selim geldi.",
+  "yeni": "Selime geldi.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "ETTIRGEN-IR",
+  "kaynak": "Bebek süt içiyor.",
+  "yeni": "Bebek süt içiriyor.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "ETTIRGEN-T",
+  "kaynak": "Görevli kapıda bekledi.",
+  "yeni": "Görevli kapıda bekletti.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "ETTIRGEN-YOK",
+  "kaynak": "Ekip kaydı getirdi, müdür imzaladı.",
+  "yeni": "Müdür imzaladı, ekip kaydı getirdi.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL"
+ },
+ {
+  "id": "BOS-CUMLE",
+  "kaynak": "Toplantı bitti. ...",
+  "yeni": "Toplantı bitti. !!!",
+  "beklenen": "TEMİZ"
+ },
+ {
+  "id": "GOVDE-SUSA",
+  "kaynak": "Çocuk susamakta.",
+  "yeni": "Çocuk susmakta.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "giren: susmakta"
+  ]
+ },
+ {
+  "id": "GOVDE-KANA",
+  "kaynak": "Çocuk kanamakta.",
+  "yeni": "Çocuk kanmakta.",
+  "beklenen": "TEMİZ",
+  "okunacak": [
+   "giren: kanmakta"
+  ]
+ },
+ {
+  "id": "GOVDE-DARALMA",
+  "kaynak": "Ekip onay beklemektedir.",
+  "yeni": "Ekip onay bekliyor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "okunacak": []
+ },
+ {
+  "id": "GOVDE-YURU",
+  "kaynak": "Süreç yürümektedir.",
+  "yeni": "Süreç yürüyor.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ",
+  "okunacak": []
+ },
+ {
+  "id": "SAAT-DORT",
+  "kaynak": "Sistem saatte dört kez ölçüm yapar.",
+  "yeni": "Sistem dört kez ölçüm yapar.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SAAT-LITRE",
+  "kaynak": "Pompa saatte 5 litre su verir.",
+  "yeni": "Pompa 5 litre su verir.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "MALI-KIP",
+  "kaynak": "Ekip mali raporu okudu ve imzaladı.",
+  "yeni": "Ekip mali raporu okuyup imzaladı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "GEREKLI-KIP",
+  "kaynak": "Ekip gerekli belgeleri topladı ve dosyaladı.",
+  "yeni": "Ekip gerekli belgeleri toplayıp dosyaladı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "NEZAKET",
+  "kaynak": "Bekleyin lütfen.",
+  "yeni": "Bekleyiniz lütfen.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "TABLO-YINELEME",
+  "kaynak": "Ücretler:\n\n| Kalem | Tutar |\n|---|---|\n| Ücret | 5 TL |",
+  "yeni": "Ücretler:\n\n| Kalem | Tutar |\n|---|---|\n| Ücret | 5 TL |\n| Ücret | 5 TL |",
+  "beklenen": "KESİN"
+ },
+ {
+  "id": "KOD-IS",
+  "kaynak": "Etkinleştirmek için `1`, kapatmak için `0` girin.",
+  "yeni": "Kapatmak için `1`, etkinleştirmek için `0` girin.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "BAGLANTI-IS",
+  "kaynak": "İade için https://a.org adresine, satış için https://b.org adresine gidin.",
+  "yeni": "Satış için https://a.org adresine, iade için https://b.org adresine gidin.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KOD-IS-AYNI",
+  "kaynak": "Etkinleştirmek için `1`, kapatmak için `0` girin.",
+  "yeni": "Etkinleştirmek üzere `1`, kapatmak üzere `0` girin.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "ETTIRGEN-DI",
+  "kaynak": "Bebek süt içti.",
+  "yeni": "Bebek süt içirdi.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KIP-MELIYDI",
+  "kaynak": "Ekip kaydı açtı ve raporu göndermeliydi.",
+  "yeni": "Ekip kaydı açıp raporu göndermeliydi.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KIP-EBILDI",
+  "kaynak": "Ekip kaydı açtı ve raporu gönderebildi.",
+  "yeni": "Ekip kaydı açıp raporu gönderebildi.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KIP-GEREKIYORDU",
+  "kaynak": "Ekip kaydı açtı ve raporu göndermesi gerekiyordu.",
+  "yeni": "Ekip kaydı açıp raporu göndermesi gerekiyordu.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KIP-IHTIMAL",
+  "kaynak": "Ekip bu ihtimali inceledi ve raporladı.",
+  "yeni": "Ekip bu ihtimali inceleyip raporladı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "KIP-GEREK-YOK",
+  "kaynak": "Ek işleme gerek yok, ekip raporu okudu ve imzaladı.",
+  "yeni": "Ek işleme gerek yok, ekip raporu okuyup imzaladı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "KIP-IKISI-MELI",
+  "kaynak": "Çalışan raporu imzalamalı ve teslim etmelidir.",
+  "yeni": "Çalışan raporu imzalayıp teslim etmelidir.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL"
+ },
+ {
+  "id": "IYELIK-MUDUR",
+  "kaynak": "Müdür toplantıya katıldı.",
+  "yeni": "Müdürünüz toplantıya katıldı.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "ONCELIKLE",
+  "kaynak": "Öncelikle raporu inceleyin.",
+  "yeni": "Önce raporu inceleyin.",
+  "beklenen": "TEMİZ",
+  "en_cok": "KONTROL"
+ },
+ {
+  "id": "SAAT-SURE",
+  "kaynak": "Ekip iki saatte dört rapor hazırladı.",
+  "yeni": "Ekip dört raporu iki saatte hazırladı.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "SAAT-YETMIS",
+  "kaynak": "Araç saatte yetmiş kilometre gider.",
+  "yeni": "Araç yetmiş kilometre gider.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SIKLIK-YAZIYLA",
+  "kaynak": "Filtre iki günde bir değiştirilir.",
+  "yeni": "Filtre iki günde değiştirilir.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KOD-SONRA",
+  "kaynak": "`1` açar, `0` kapatır.",
+  "yeni": "`1` kapatır, `0` açar.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "BAGLANTI-SONRA",
+  "kaynak": "https://a.org iadeler, https://b.org satışlar içindir.",
+  "yeni": "https://a.org satışlar, https://b.org iadeler içindir.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "KOD-EDAT",
+  "kaynak": "Açmak için `1`, kapatmak üzere `0` girin.",
+  "yeni": "Açmak üzere `1`, kapatmak için `0` girin.",
+  "beklenen": "TEMİZ",
+  "en_cok": "TEMİZ"
+ },
+ {
+  "id": "SIKLIK-KEZ",
+  "kaynak": "Sensör günde bir kez sıfırlanır.",
+  "yeni": "Sensör günde defalarca sıfırlanır.",
+  "beklenen": "KONTROL"
+ },
+ {
+  "id": "SIKLIK-KEZ2",
+  "kaynak": "Kazan yılda bir kez temizlenir.",
+  "yeni": "Kazan yılda defalarca temizlenir.",
+  "beklenen": "KONTROL"
  }
 ]

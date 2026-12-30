@@ -146,9 +146,9 @@ Türkçede *-dı* bilgiyi doğrudan bilinen bir olgu gibi sunar. *-mış* ise ak
 
 ### ANL-10 · -DIr eki
 
-Ekeylemdeki *-dır* resmi ve akademik metinde kesin bir saptama bildirir (*Bulgular anlamlıdır.*). Gündelik konuşmada ise bir tahmin bildirebilir (*Şimdi evdedir.* "Herhalde evde."). Ek düşürülünce ya da eklenince kesinlik değişebilir.
+Ek-fiildeki *-dır* resmî ve akademik metinde kesin bir saptama bildirir (*Bulgular anlamlıdır.*). Gündelik konuşmada ise bir tahmin bildirebilir (*Şimdi evdedir.* "Herhalde evde."). Ek düşürülünce ya da eklenince kesinlik değişebilir.
 
-- **Kayma:** Gündelik bir mesajdaki *Kargo yarın elinizdedir.* (tahmin) → resmi bir bildirimde *Kargo yarın teslim edilecektir.* (taahhüt)
+- **Kayma:** Gündelik bir mesajdaki *Kargo yarın elinizdedir.* (tahmin) → resmî bir bildirimde *Kargo yarın teslim edilecektir.* (taahhüt)
 - **Güvenli:** Hafif seviyede *-dır*'a dokunma. Orta seviyede, *-dır* kesinlik ya da tahmin bildirmiyorsa ve metnin resmiyeti korunuyorsa düşürülebilir (*Bulgular önemlidir.* → *Bulgular önemli.* gündelik registerda). Gündelik metinde bir tahmin bildiriyorsa yerine *herhalde, muhtemelen* koyarak tahmini görünür kıl ya da olduğu gibi bırak.
 
 ### ANL-11 · Özne ve eylemi yapan
@@ -229,6 +229,7 @@ Bir koşulun dört parçası vardır: koşulun kendisi, sonucu, istisnası ve hi
 - **Kayma:** *İlaç sabah ve akşam alınmalıdır.* → *İlaç sabah veya akşam alınmalıdır.*
 - **Kayma:** *Raporlar PDF veya CSV biçiminde indirilebilir.* → *Raporlar PDF ve CSV biçiminde indirilmelidir.*
 - **Kayma:** *Ahmet raporu imzaladı mı?* → *Ahmet raporu imzaladı.*
+- **İstisna:** Bilgi metninde yazarın sorup hemen kendisinin cevapladığı soru bildirime çevrilebilir (YPI-04). Sorudaki varsayım ve cevap korunur. Deneme ve köşe yazısında soru yazarın sesidir, kalır (ANL-21).
 - **Bak:** "ve, veya, ya da, ve/veya, ne ... ne, hem ... hem" ve soru eklerinin sayısı ve bağlandığı öğeler aynı mı?
 
 ### ANL-19 · Roller: hâl ekleri, çatı, -lı/-sız
@@ -253,12 +254,12 @@ Türkçede kimin kime ne yaptığını ekler söyler. Tek bir ek değişince eyl
 
 ### ANL-21 · Yazarın sesi ve söz sanatları
 
-Deneme, köşe yazısı ve kişisel metinde bazı "kalıplar" yazarın bilinçli seçimidir. Bunları yapay zeka izi sanıp düzeltmek metnin söylediğini değiştirir.
+Deneme, köşe yazısı ve kişisel metinde bazı "kalıplar" yazarın bilinçli seçimidir. Bunları yapay zekâ izi sanıp düzeltmek metnin söylediğini değiştirir.
 
 - **Kayma (retorik soru):** *Kim yadsıyabilir ki bunu?* → *Bunu kimse yadsıyamaz.* (Yazar sormuyor ama okuru düşünmeye çağırıyor. Bildirim o çağrıyı siler.)
 - **Kayma (ironi):** *Ne güzel. Ne verimli. Toplantı yine iki saat sürdü.* → *Toplantı verimli geçti ve iki saat sürdü.*
 - **Kayma (bilinçli tekrar):** *Takvimim doldu. Günüm doldu. Sabrım doldu.* → *Takvimim, günüm ve sabrım doldu.*
-- **Güvenli:** Metnin çoğu insan elinden çıkmışsa yalnızca açık yapay zeka izi taşıyan cümlelere dokun. Soru işaretlerinin sayısı, ironik pastişler ve tekrar dizileri yerinde kalır.
+- **Güvenli:** Metnin çoğu insan elinden çıkmışsa yalnızca açık yapay zekâ izi taşıyan cümlelere dokun. Soru işaretlerinin sayısı, ironik pastişler ve tekrar dizileri yerinde kalır.
 - **Yapay zekâ taslağı:** Hazır imge ve abartı yazar sesi değildir (SKILL.md, "Yapay zekâ taslağı"). Sadeleştirirken iddianın gücünü koru: *Tarihin en yalnız döneminden geçiyoruz.* → *Hiç bu kadar yalnız olmamıştık.* (güvenli); → *Biraz yalnızlaştık.* (kayma: üstünlük iddiası zayıfladı).
 - **Bak:** Kaynaktaki her soru hâlâ soru mu? Bir sözü ironik kullanılan bir cümle hâlâ ironik mi?
 

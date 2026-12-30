@@ -33,7 +33,7 @@ Bir duyuruda okurun ne yapacağını kip söyler: kim zorunlu, kime öneriliyor,
 > Herhangi bir sorunuz olursa lütfen çekinmeden işyeri hemşiremizle iletişime geçin. Hep birlikte daha sağlıklı yarınlara.
 
 ---
-Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
+Denetim (metne dâhil değil): orta düzeltme · denetim aracı hata bulmadı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
@@ -55,7 +55,7 @@ Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı · 
 - **23-27 Kasım 2026, saat 08.30 ile 16.00, her gün:** aynen. Tarih ve saat biçimine dokunulmadı (ANL-08).
 - **"zorunludur" ve "önemle önerilir":** İki ayrı kip türü iki ayrı gruba bağlı kaldı. "tavsiye edilmektedir" aynı basamaktaki "önerilir" oldu, "önemle" düşmedi (ANL-07, ANL-02).
 - **"gece vardiyasında çalışanlar ile forklift operatörleri":** İki ayrı grup. "ve" ile bağlandı, iki grubun kesişimine indirilmedi (ANL-18, ANL-03).
-- **"45 yaş üzerindeki tüm çalışanlarımızın da":** Yaş sınırı (45 dahil değil), "tüm" ve "da" yerinde (ANL-03, ANL-12).
+- **"45 yaş üzerindeki tüm çalışanlarımızın da":** Yaş sınırı (45 dâhil değil), "tüm" ve "da" yerinde (ANL-03, ANL-12).
 - **"muaf tutulacaktır":** Muafiyet bir yükümlülüğü kaldırır, muayeneyi yasaklamaz. İstisna yine işe giriş muayenesi olan bütün çalışanlara bağlı (ANL-17, ANL-04).
 - **"kan basıncı ölçümü, işitme testi ve solunum fonksiyon testi":** Gerçek bir sayım. Üçlü sıralama izi değildir (YPI-02 Dokunma, ANL-18).
 - **"kişiye özel olarak":** Biçim bildiren "olarak" bilgidir. "Yalnızca kişinin kendisine" gibi daha güçlü bir söze de çevrilmedi (DLB-02 Dokunma, ANL-03).

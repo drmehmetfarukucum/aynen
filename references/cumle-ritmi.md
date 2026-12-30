@@ -157,7 +157,7 @@ Her dönüşüm bir yapıyı ötekine çevirir. Her birinde neyin kayabileceğin
 - **Önce:** *Depoda bir jeneratör var. Jeneratör her ay deneniyor.*
 - **Sonra:** *Depodaki jeneratör her ay deneniyor.*
 - **Anlam uyarısı: iddia arka plana geçer.** Sıfat-fiil öbeğine giren bilgi artık ileri sürülmez, bilinen bir şey gibi anılır [değerlendirme]. Gömülen cümle yeni bir bilgi, bir yükümlülük ya da bir uyarı taşıyorsa gömme (ANL-07, "gömme" kayması).
-  ✗ *Ziyaretçilerin baret takması zorunlu. Baretler girişte dağıtılır.* → *Ziyaretçilerin takması zorunlu olan baretler girişte dağıtılır.* (Yükümlülük artık bildirilmiyor, yalnızca anılıyor. Betik bu kaymaya uyarı vermedi.)
+  ✗ *Ziyaretçilerin baret takması zorunlu. Baretler girişte dağıtılır.* → *Ziyaretçilerin takması zorunlu olan baretler girişte dağıtılır.* (Yükümlülük artık bildirilmiyor, yalnızca anılıyor. Betik bunu yalnızca OKUNACAK DEĞİŞİKLİKLER listesine koydu.)
 - **Anlam uyarısı: zaman ve rol.** Sıfat-fiil zaman taşır [TDK-GTS]: *onayladığı* ile *onaylayacağı* farklıdır (ANL-08). *-dığı* ile *-an* rolü değiştirir: *kurulun onayladığı prosedür* ile *kurulu onaylayan prosedür* aynı değildir (ANL-19).
 - Akademik ve resmî metinde sıfat-fiil olağandır; gündelik metinde zinciri uzatma, gerekirse D4 ile çöz.
 
@@ -167,7 +167,7 @@ Her dönüşüm bir yapıyı ötekine çevirir. Her birinde neyin kayabileceğin
 
 - **Ortak öğe hâl ekine uymuyor:**
   - **Önce:** *Bakım ekibi yeni yazılıma alıştı. Ekip yazılımı artık bütün hatlarda kullanıyor.*
-  - ✗ *Bakım ekibi yeni yazılıma alıştı ve artık bütün hatlarda kullanıyor.* ("alışmak" -e ister, "kullanmak" -i ister. İkinci yüklemin nesnesi düştü. Betik uyarı vermedi.)
+  - ✗ *Bakım ekibi yeni yazılıma alıştı ve artık bütün hatlarda kullanıyor.* ("alışmak" -e ister, "kullanmak" -i ister. İkinci yüklemin nesnesi düştü. Betik bunu yalnızca OKUNACAK DEĞİŞİKLİKLER listesine koydu.)
   - **Sonra:** *Bakım ekibi yeni yazılıma alıştı ve yazılımı artık bütün hatlarda kullanıyor.*
 - **Çatı uyuşmuyor:**
   - **Önce:** *Arıza kayıtları incelendi. Ardından bakım planı güncellendi.*
@@ -203,7 +203,7 @@ Her dönüşüm bir yapıyı ötekine çevirir. Her birinde neyin kayabileceğin
 - **Register önce gelir.** Akademik metinde -mektedir, mevzuatta geniş zaman, olay raporunda -dı ve -mış türün dilidir. Ritim için değiştirilmez.
 - **Yazarın sesi iz değildir.** Kısa vurucu cümle, devrik cümle, bilinçli tekrar ve retorik soru yazarın seçimi olabilir (ANL-21).
 - **Kanıtın sınırı.** Cümle uzunluğu ve adlaştırma bulguları İngilizce verilere dayanıyor [Herbold 2023; Muñoz-Ortiz 2024]. Türkçe için yalnızca nitel bir inceleme var [Coşar 2025]. Bulgular türe ve modele göre değişiyor: Sözcük çeşitliliği denemelerde dil modelinde, haberlerde insanda yüksek çıktı. Bu dosyadaki işaretler dedektör ölçütü değildir.
-- **Betik bu kaymaların çoğunu görmez.** Bu dosyadaki ✗ örneklerle yapılan sınamada betik kip aktarımına (D1), yüklemden sonraya itilen yeni bilgiye (D5), vurgu kaymasına (Odak ve vurgu) ve aynı cümlenin sonuna yığılan dipnotlara (D3) uyarı vermedi. D8'deki gömülen yükümlülüğe ve D9'daki düşen nesneye de uyarı vermedi. Kaynakta olmayan "biz"i (D4, D6) ise KESİN olarak yakaladı. Uyarı çıkmaması anlamın korunduğunu göstermez; bu dönüşümleri okuyarak denetle.
+- **Betik bu kaymaların bir bölümünü yalnızca listeler.** Bu dosyadaki ✗ örneklerle yapılan sınamada kip aktarımını (D1), yüklemden sonraya itilen yeni bilgiyi (D5), gömülen yükümlülüğü (D8) ve düşen nesneyi (D9) adlandıramadı, cümleyi yalnızca OKUNACAK DEĞİŞİKLİKLER listesine koydu. Kaynakta olmayan "biz"i (D4, D6) ise KESİN olarak yakaladı. Uyarı çıkmaması anlamın korunduğunu göstermez; bu dönüşümleri okuyarak denetle.
 - **Ritim için anlam değişmez.** Bir dönüşüm kip, zaman, kanıtsallık, kapsam, rol, koşul ya da ilişki değiştiriyorsa yapma. Doğallık ile anlam çatışırsa anlam kazanır.
 
 ## Kaynaklar

@@ -43,7 +43,7 @@ Bu dosya, metni düzeltirken denetlenecek yazım ve noktalama kurallarını topl
 
 ## 2. Noktalama
 
-- **YN-09 · Boşluk.** Nokta, virgül, noktalı virgül, iki nokta, üç nokta, soru, ünlem, tırnak, ayraç ve kesme önceki sözcüğe bitişik yazılır. Kesme dışındaki işaretlerden sonra bir boşluk bırakılır [TDK-NOK giriş].
+- **YN-09 · Boşluk.** Nokta, virgül, noktalı virgül, iki nokta, üç nokta, soru, ünlem, kesme ile kapanış tırnağı ve kapanış ayracı önceki sözcüğe bitişik yazılır. Kesme dışındaki işaretlerden sonra bir boşluk bırakılır [TDK-NOK giriş]. Açılış tırnağı ve açılış ayracından önce boşluk bırakılır, sonrasında bırakılmaz. Kapanış tırnağından sonra başka bir işaret ya da ek geliyorsa araya boşluk girmez: *"Güvenlik Rehberi"nin yeni baskısı*.
   - Yanlış → Doğru: *Ekip hazır , eğitim yarın başlıyor .* → *Ekip hazır, eğitim yarın başlıyor.*
 
 ### Nokta
@@ -431,7 +431,7 @@ Bu izler, İngilizce yazım ve dizgi alışkanlıklarının Türkçe metne taş�
 
 Aşağıdaki örneklerin hepsi **Kayma**dır. Noktalama ya da yazım tek başına anlamı değiştirir. Düzeltme yaparken bu işaretleri ekleme, silme ya da yerinden oynatma.
 
-Betik bu kaymaların çoğunu görmez. Sınamada yalnızca şunları yakaladı: YA-04'teki "(?)", YA-07, YA-08, YA-09 ve YA-10'daki "ve/veya" KONTROL; YA-10'daki eksi işareti KESİN. YA-01, YA-02 ("Merkez de" için yalnızca büyük harf uyarısı), YA-03, YA-05, YA-06 ve öbür soru işareti kaymaları için betik "Sorun bulunmadı" dedi. Bunları sen okursun.
+Betik bu kaymaların bir bölümünü yalnızca listeler. Sınamada YA-04, YA-07, YA-08, YA-09 ve YA-10'daki "ve/veya" için KONTROL, YA-10'daki eksi işareti ile YA-06'daki alıntı sınırı için KESİN verdi. YA-01, YA-03, YA-05 ve YA-06'daki mesafe tırnağı yalnızca OKUNACAK DEĞİŞİKLİKLER listesinde çıktı: Betik noktalamanın değiştiğini söyler, anlamın değiştiğini söyleyemez. YA-02'de uyarı yanlış nedenle, büyük harf yüzünden çıktı.
 
 ### YA-01 · Virgül öznenin ve sıfatın sınırını çizer
 

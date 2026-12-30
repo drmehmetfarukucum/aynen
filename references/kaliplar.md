@@ -37,7 +37,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 Şunlar tek başına yapay zekâ izi değildir. Bunları "düzeltme".
 
 - **Kusursuz yazım ve noktalama.** Usta yazarlar da hatasız yazar [WP-AI].
-- **Karışık register.** Resmi ve gündelik dilin karışması teknik bir geçmişten ya da birden çok yazardan gelebilir [WP-AI].
+- **Karışık register.** Resmî ve gündelik dilin karışması teknik bir geçmişten ya da birden çok yazardan gelebilir [WP-AI].
 - **Tek başına geçiş sözü.** "Ayrıca" gibi sözleri insanlar da kullanır; ancak yığıldığında kalıptır (YPI-07) [WP-AI].
 - **Kıvrık tırnak (“ ”).** TDK'nin kendi kılavuzunda kullandığı işarettir [TDK-NOK].
 - **Akademik metinde "-mektedir".** Türün olağan dilidir (DLB-01) [AKS11].
@@ -121,7 +121,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Belirti:** "Bu bağlamda", "Bu çerçevede", "Bu doğrultuda", "Bu noktada", "Bu açıdan bakıldığında" sözlerinin cümle başlarında sık sık ve belirli bir bağ kurmadan kullanılması.
 - **Neden yapay görünür:** "Bağlam" sözlükte olaylar, durumlar ve ilişkilerden oluşan bir örgüyü anlatır [TDK-GTS]. Belirli bir ilişkiyi göstermeden kullanılınca dolguya döner. Sıklık bilgisi gözleme dayanır [gözlem; kaynak doğrulanamadı].
 - **Ne yapılır:** Söz belirli bir bağ kuruyorsa o bağı açıkça söyleyen bir sözle değiştir ("bu amaçla", "bu konuda"). Kurmuyorsa sil. Arka arkaya gelenlerden yalnızca boş olanı sil.
-- **Dokunma:** Resmi yazışma ve mevzuatta "bu çerçevede", "bu doğrultuda" yerleşiktir ve çoğu zaman belirli bir karara ya da talimata gönderme yapar; akademik metinde seyrek kullanımı olağandır.
+- **Dokunma:** Resmî yazışma ve mevzuatta "bu çerçevede", "bu doğrultuda" yerleşiktir ve çoğu zaman belirli bir karara ya da talimata gönderme yapar; akademik metinde seyrek kullanımı olağandır.
 - **Anlam riski:** ANL-06 (yanlış bağ: "bu doğrultuda" → "bu yüzden" sebep ekler), ANL-16 (amaç), ANL-15 (gönderge).
 - **Ayrıntı:** `baglaclar-ve-gecisler.md` → Yol 1 ve İşlev envanteri (yerine konacak sözün ilişkisi).
 - **Önce → Sonra:** *Kurul, yangın tatbikatlarının yılda iki kez yapılmasını kararlaştırdı. Bu bağlamda, ilk tatbikat mart ayında yapılacaktır.* → *Kurul, yangın tatbikatlarının yılda iki kez yapılmasını kararlaştırdı. İlk tatbikat mart ayında yapılacaktır.*
@@ -129,9 +129,9 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 ### KLS-02 · "Söz konusu" sıklığı
 
 - **Belirti:** Bir paragrafta birden çok "söz konusu"; "bu" ile gösterilebilecek yakın göndergeler için kullanılması; "var" yerine "söz konusu olmak" ("bir gecikme söz konusudur").
-- **Neden yapay görünür:** Söz, sözlükte "sözü edilen, üzerinde konuşulan" anlamında bir sıfattır [TDK-GTS]; resmi bir gösterme aracıdır ve gündelik metinde yığılınca bürokratik durur. Sıklık bilgisi gözleme dayanır [gözlem; kaynak doğrulanamadı].
+- **Neden yapay görünür:** Söz, sözlükte "sözü edilen, üzerinde konuşulan" anlamında bir sıfattır [TDK-GTS]; resmî bir gösterme aracıdır ve gündelik metinde yığılınca bürokratik durur. Sıklık bilgisi gözleme dayanır [gözlem; kaynak doğrulanamadı].
 - **Ne yapılır:** Gönderge açıksa "bu" yap. "Söz konusu olmak" varlık bildiriyorsa "var" ya da (temkinle) "olabilir" yap. Gönderge belirsizleşecekse adı yinele.
-- **Dokunma:** Resmi yazışmada belirli bir belgeyi, kararı ya da kişiyi gösteren "söz konusu" kalır. Hukuk metninde gönderge kesinliği taşır. Önceki bir bölümdeki belirli bir grubu gösteriyorsa "bu X" yap. "Erteleme söz konusu değildir" bir ret ya da olanaksızlık bildirir.
+- **Dokunma:** Resmî yazışmada belirli bir belgeyi, kararı ya da kişiyi gösteren "söz konusu" kalır. Hukuk metninde gönderge kesinliği taşır. Önceki bir bölümdeki belirli bir grubu gösteriyorsa "bu X" yap. "Erteleme söz konusu değildir" bir ret ya da olanaksızlık bildirir.
 - **Anlam riski:** ANL-15 (gönderge), ANL-19 (belirtililik), ANL-04 ve ANL-07 ("söz konusu değil" = "olmayacak").
 - **Önce → Sonra:** *Söz konusu yazılım güncellemesi cuma gecesi yüklenecektir. Söz konusu güncelleme sırasında kısa bir kesinti söz konusu olabilir.* → *Bu yazılım güncellemesi cuma gecesi yüklenecektir. Güncelleme sırasında kısa bir kesinti olabilir.*
 
@@ -149,7 +149,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Belirti:** Sıradan bir olguyu büyük bir anlama bağlayan kalıplar: "önemini bir kez daha gözler önüne sermiştir", "kalbinde kalıcı bir iz bırakmıştır", "yeni bir çağın kapılarını aralamaktadır", "bir mihenk taşıdır", "tarihe geçmiştir".
 - **Neden yapay görünür:** Yapay zekâ metni konuyu önem, miras ve geniş eğilim sözleriyle şişirir [WP-AI]. ChatGPT metinlerinde "iz bırakmak" 12, "ilham vermek" 10, "gözler önüne sermek" 5, "kapı aralamak" 5 kez geçer; hiçbiri öğrenci metinlerinin en sık 50 deyimi arasında değildir [BA26, s. 427].
 - **Ne yapılır:** Mecazı aynı güçte sade bir sözle değiştir ("gözler önüne sermek" → "göstermek"). Değerlendirmeyi silme, çünkü bir iddiadır. Dayanaksız görünüyorsa yazara sor.
-- **Dokunma:** Anma yazısı, tören konuşması, tarih anlatısı, edebi metin; yazarın bilinçli üslubu.
+- **Dokunma:** Anma yazısı, tören konuşması, tarih anlatısı, edebî metin; yazarın bilinçli üslubu.
 - **Anlam riski:** ANL-02 (değerlendirmenin gücü), ANL-22 (yorum olguya döner), ANL-15 ("bir kez daha" bilgisi).
 - **Önce → Sonra:** *Mahalle derneğinin düzenlediği fidan dikme etkinliği, gönüllülüğün gücünü bir kez daha gözler önüne sermiş ve katılımcıların kalbinde kalıcı bir iz bırakmıştır.* → *Mahalle derneğinin düzenlediği fidan dikme etkinliği, gönüllülüğün gücünü bir kez daha göstermiş ve katılımcılarda kalıcı bir iz bırakmıştır.*
 
@@ -158,9 +158,9 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Belirti:** Ölçülebilir bir büyüklük bildirmeyen, çoğu zaman üst üste binen pekiştirmeler: "son derece kritik", "inanılmaz derecede", "muazzam", "hayati öneme sahip", "olağanüstü".
 - **Neden yapay görünür:** 2024 PubMed özetlerinde fazla kullanılan sözcüklerin hemen hepsi içerik değil üslup sözcüğüdür; 319 sözcüğün yaklaşık üçte ikisi fiil, altıda biri sıfattır ("crucial" örnekler arasındadır) [KOB25]. "Kritik" sözlükte "endişe verici, çok tehlikeli (durum)" ya da "nazik" anlamındadır; "çok önemli" anlamındaki kullanım sözlükte yoktur [TDK-GTS].
 - **Ne yapılır:** Pekiştirme yığılmasında birini bırak ("son derece kritik bir öneme sahip" → "çok önemli"). Tek bir süsü eş güçte sade bir sözle değiştir ("inanılmaz derecede hızlı" → "çok hızlı"; "son derece kritik bir risk" → "çok ciddi bir risk"). Gücü düşürme.
-- **Dokunma:** Derece sözleri ("büyük ölçüde", "anlamlı düzeyde", "neredeyse") iddianın parçasıdır (ANL-02); tıpta ve mühendislikte "kritik" bir terimdir (kritik hasta, kritik sıcaklık); güvenlik uyarısındaki vurgu; reklamda ve konuşma dilinde abartı türün sesidir.
+- **Dokunma:** Derece sözleri ("büyük ölçüde", "anlamlı düzeyde", "neredeyse") iddianın parçasıdır (ANL-02); tıpta ve mühendislikte "kritik" bir terimdir (kritik hasta, kritik sıcaklık); güvenlik uyarısındaki vurgu; can güvenliği ve sağlık metninde "hayati" sözlük anlamındadır ve kalır ("hayati önem taşımaktadır" → "hayati önem taşır"); reklamda ve konuşma dilinde abartı türün sesidir.
 - **Anlam riski:** ANL-02 (güç düşer ya da artar), ANL-14 (terim), ANL-07 (uyarının gücü).
-- **Önce → Sonra:** *Laboratuvarda koruyucu gözlük takmak son derece kritik bir öneme sahiptir.* → *Laboratuvarda koruyucu gözlük takmak çok önemlidir.*
+- **Önce → Sonra:** *Toplantı notlarını aynı gün paylaşmak son derece kritik bir öneme sahiptir.* → *Toplantı notlarını aynı gün paylaşmak çok önemlidir.*
 
 ### KLS-06 · Moda sözcükler
 
@@ -169,7 +169,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Ne yapılır:** Mecazın arkasındaki somut sözü kullan ("kariyer yolculuğu" → "kariyer", "sürdürülebilirlik yolculuğu" → "sürdürülebilirlik çalışmaları"). Somut karşılık kaynaktan çıkmıyorsa uydurma. Sade karşılık aynı şeyi anlatmıyorsa ("sinerji" ile "iş birliği" aynı değildir) sözü bırak.
 - **Dokunma:** "Dijital dönüşüm" ve "kentsel dönüşüm" sözlükte kayıtlı birleşik sözlerdir [TDK-GTS]; program, proje ve kurum adları; biyolojide "ekosistem"; gezi yazısında gerçek "yolculuk"; yazarın bilinçli mecazı.
 - **Anlam riski:** ANL-11 (kaynakta olmayan somut özne ya da eylem), ANL-14 (terim ve özel ad), ANL-16 (süreç tamamlanmış gibi görünür).
-- **Önce → Sonra:** *Şirketimizin sürdürülebilirlik yolculuğunda tedarikçilerimizle güçlü bir sinerji yaratmayı hedefliyoruz.* → *Sürdürülebilirlik çalışmalarımızda tedarikçilerimizle güçlü bir sinerji yaratmayı hedefliyoruz.*
+- **Önce → Sonra:** *Şirketimizin sürdürülebilirlik yolculuğunda tedarikçilerimizle güçlü bir sinerji yaratmayı hedefliyoruz.* → *Şirketimizin sürdürülebilirlik çalışmalarında tedarikçilerimizle güçlü bir sinerji yaratmayı hedefliyoruz.*
 
 ### KLS-07 · Reklam dili
 
@@ -206,9 +206,9 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 ### DLB-01 · "-mektedir" yığılması
 
 - **Belirti:** E-posta, blog, duyuru ya da ürün açıklamasında art arda yüklemlerin "-mektedir/-maktadır" ile kurulması.
-- **Neden yapay görünür:** "-mAktA" günlük konuşmada hemen hiç kullanılmaz; ağırlıkla resmi, idari, ticari, akademik ve öğretici metinlerde görülür, edebi metinde de yaygın değildir [AKS11, s. 337]. Bu dağılımı Ergin (1977) ve Göksel ve Kerslake (2005) de kaydeder [AKS11'in aktarımıyla, s. 336–337]. Akaslan farkın biçemsel değil sözcelemsel olduğunu savunur; kullanım dağılımı ise değişmez. "-mekte-dir" ayrıca her zaman kesinlik katar [AKS11, s. 336]. Gündelik metinde zincirleme kullanım bürokratik bir ses verir.
-- **Ne yapılır:** Gündelik registerda süren durumu "-iyor", genel doğruyu geniş zamanla yaz. Zamanı ve görünüşü koru. "-mıştır"ı yalnızca tamamlanmışlık bildiriyorsa "-dı" yap (ANL-09).
-- **Dokunma:** Akademik, tıbbi, hukuki, mevzuat metninde ve makama yazılan resmî yazıda "-mektedir" zinciri türün olağan dilidir. Çalışanlara giden duyuru, olay raporu ve iş yazışması bu gruba girmez, orada azaltılır; dergi ya da kurum kuralı belirler; mevzuatta geniş zaman yükümlülük bildirir.
+- **Neden yapay görünür:** "-mAktA" günlük konuşmada hemen hiç kullanılmaz; ağırlıkla resmî, idari, ticari, akademik ve öğretici metinlerde görülür, edebî metinde de yaygın değildir [AKS11, s. 337]. Bu dağılımı Ergin (1977) ve Göksel ve Kerslake (2005) de kaydeder [AKS11'in aktarımıyla, s. 336–337]. Akaslan farkın biçemsel değil sözcelemsel olduğunu savunur; kullanım dağılımı ise değişmez. "-mekte-dir" ayrıca her zaman kesinlik katar [AKS11, s. 336]. Gündelik metinde zincirleme kullanım bürokratik bir ses verir.
+- **Ne yapılır:** Gündelik registerda süren durumu "-iyor", genel doğruyu, tanımı ve kuralı geniş zamanla yaz ("Bu alana ambar adı verilmektedir" → "verilir"). Zamanı ve görünüşü koru. "-mıştır"ı yalnızca tamamlanmışlık bildiriyorsa "-dı" yap (ANL-09).
+- **Dokunma:** Akademik, tıbbi, hukuki, mevzuat metninde ve makama yazılan resmî yazıda "-mektedir" zinciri türün olağan dilidir; dergi ya da kurum kuralı belirler; mevzuatta geniş zaman yükümlülük bildirir. Çalışanlara giden duyuru, olay raporu ve iş yazışması bu gruba girmez, orada azaltılır.
 - **Anlam riski:** ANL-08 (süren durum bitmiş olaya döner), ANL-09, ANL-10 (-DIr kesinliği), ANL-07.
 - **Ayrıntı:** `cumle-ritmi.md` → Teşhis (3. işaret) ve D6.
 - **Önce → Sonra:** *Kafeteryada bu hafta bakım çalışması yapılmaktadır. Bu nedenle öğle yemeği ikinci katta verilmektedir.* → *Kafeteryada bu hafta bakım çalışması yapılıyor. Bu nedenle öğle yemeği ikinci katta veriliyor.*
@@ -216,9 +216,9 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 ### DLB-02 · "Olarak" ve "olup" fazlalığı
 
 - **Belirti:** İşlevsiz "olarak": "yaklaşık olarak 40", "ilk olarak … ikinci olarak", "X olarak bilinen". İki yüklemi "olup" ile tek cümleye bağlamak: "toplanmış olup değerlendirilmiştir".
-- **Neden yapay görünür:** Resmi yazışma kalıplarının her türe taşınmasıdır [gözlem; kaynak doğrulanamadı].
+- **Neden yapay görünür:** Resmî yazışma kalıplarının her türe taşınmasıdır [gözlem; kaynak doğrulanamadı].
 - **Ne yapılır:** İşlevsiz "olarak"ı sil ("yaklaşık 40", "önce"). "Olup" ile bağlanmış yüklemleri "ve" ile bağla ya da iki cümleye ayır. Her yüklemin zamanını ve kipini koru.
-- **Dokunma:** "Olarak" bir görev, nitelik ya da biçim bildiriyorsa bilgidir ("gözlemci olarak katıldı", "geçici olarak kapatıldı", "yazılı olarak bildirilir"); "genel olarak" bir kapsam ya da temkin sözüdür, silinirse iddia genişler (ANL-03, ANL-15); resmi yazışma ve mevzuatta "olup" yerleşik bir bağlama aracıdır.
+- **Dokunma:** "Olarak" bir görev, nitelik ya da biçim bildiriyorsa bilgidir ("gözlemci olarak katıldı", "geçici olarak kapatıldı", "yazılı olarak bildirilir"); "genel olarak" bir kapsam ya da temkin sözüdür, silinirse iddia genişler (ANL-03, ANL-15); resmî yazışma ve mevzuatta "olup" yerleşik bir bağlama aracıdır.
 - **Anlam riski:** ANL-07 (birleştirince kip aktarımı), ANL-06 (virgülle bağlarken sebep okuması), ANL-01 ve ANL-03 ("yaklaşık" sayının yanında kalır), ANL-19 ("temsilci olarak" düşerse rol kaybolur).
 - **Önce → Sonra:** *Yeni otopark yaklaşık olarak 120 araç kapasiteli olup ilk olarak personelin kullanımına açılacaktır.* → *Yeni otopark yaklaşık 120 araç kapasitelidir ve önce personelin kullanımına açılacaktır.*
 
@@ -237,7 +237,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Belirti:** Eylemi ada çevirip yardımcı fiile yüklemek: "değerlendirilmesi yapılmalıdır", "incelenmesinin ardından", "yapılmasının sağlanması", "artırılmasına yönelik çalışmaların yürütülmesi".
 - **Neden yapay görünür:** Talimatla ayarlanmış modeller adlaştırmayı insanlardan yaklaşık 1,5–2 kat (GPT-4o yaklaşık 2,1 kat) sık kullanır [REI25]. ChatGPT denemelerinde de adlaştırma daha sıktır [HER23]. Bu bulgular İngilizce içindir; Türkçe için ölçülmemiştir.
 - **Ne yapılır:** Eylemi yüklemde fiil olarak söyle. Kipi (gereklilik, öneri), çatıyı ve sırayı koru. "Sağlanması" birinin bir işi yaptırmasını ya da güvence altına almasını bildiriyorsa bu katmanı koru.
-- **Dokunma:** Mevzuat ve resmi yazı (adlaştırma yükümlüyü bilinçli olarak açık bırakabilir); başlık ve madde başlıkları; terimleşmiş adlar ("risk değerlendirmesi").
+- **Dokunma:** Mevzuat ve resmî yazı (adlaştırma yükümlüyü bilinçli olarak açık bırakabilir); başlık ve madde başlıkları; terimleşmiş adlar ("risk değerlendirmesi").
 - **Anlam riski:** ANL-07 (gereklilik), ANL-19 ("yapılmasının sağlanması" ile "yapılması" aynı değildir), ANL-11, ANL-16.
 - **Önce → Sonra:** *Toplantı tutanağının incelenmesinin ardından bütçe kaleminin yeniden değerlendirilmesi yapılmalıdır.* → *Toplantı tutanağı incelendikten sonra bütçe kalemi yeniden değerlendirilmelidir.*
 
@@ -245,7 +245,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 
 - **Belirti:** Yalın fiil yerine "gerçekleştirmek", "sağlamak", "bulunmak", "yer almak": "toplantı gerçekleştirildi", "katılım sağlandı", "ziyarette bulunuldu", "listede yer almaktadır"; "var" yerine "bulunmaktadır": "binada iki acil çıkış bulunmaktadır".
 - **Neden yapay görünür:** Sözlük "gerçekleştirmek"in karşılıkları arasında düpedüz "yapmak"ı verir [TDK-GTS]. "Sağla-" ChatGPT metinlerinde %0,522, öğrenci metinlerinde %0,377 oranında geçer; "sun-" yalnızca ChatGPT metinlerinin en sık 50 sözcüğü arasındadır; "olanak sağlamak" 99, "… hâline gelmek" 61 kez geçer [BA26, s. 426–427].
-- **Ne yapılır:** Yalın fiili kullan: "katılım sağladı" → "katıldı", "gerçekleştirildi" → "yapıldı". Gündelik metinde varlık bildiren "bulunmaktadır" → "var". Zamanı ve görünüşü koru.
+- **Ne yapılır:** Yalın fiili kullan: "katılım sağladı" → "katıldı", "gerçekleştirildi" → "yapıldı". Gündelik metinde varlık bildiren "bulunmaktadır" → "var". Raporda ve kurum metninde "bulunuyor" yeterlidir; "var" ve "yok" orada fazla konuşma dilidir. "Teşekkür etmek isterim", "hatırlatmak isterim" gibi nezaket kalıplarında istek anlamı yoktur, işi doğrudan söyle: "teşekkür ederim", "hatırlatırım". Kipin türü değişmez: öneri öneri olarak kalır. Zamanı ve görünüşü koru.
 - **Dokunma:** Mevzuatta "sağlar" bir yükümlülük fiilidir (ANL-07); bir amacı ya da hayali "gerçekleştirmek" yerindedir; "yer almak" bir listede ya da kurulda bulunma bilgisi taşır.
 - **Anlam riski:** ANL-07 (mevzuat), ANL-19 (ettirgen ile yalın), ANL-16 ("gerçekleştirildi" ≠ "planlandı").
 - **Önce → Sonra:** *Dünkü eğitime 35 çalışan katılım sağlamış ve tatbikat başarıyla gerçekleştirilmiştir.* → *Dünkü eğitime 35 çalışan katılmış ve tatbikat başarıyla yapılmıştır.*
@@ -258,7 +258,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Dokunma:** Akademik tartışmada "…, bu da … düşündürmektedir" bir çıkarımı bulguya bağlar: temkini ve bağı koru. Haberde aktarılan değerlendirme.
 - **Anlam riski:** ANL-06 (bağın kapsamı), ANL-05, ANL-01, ANL-19 ("artırılması" ≠ "artması").
 - **Ayrıntı:** "böylece" ile "amacıyla" farkı için `baglaclar-ve-gecisler.md` → Sonuç; zinciri bölerken kapsam için `cumle-ritmi.md` → D3.
-- **Önce → Sonra:** *Yeni kayıt sistemi, başvuruları tek ekranda toplayarak personelin iş yükünü azaltmakta ve hizmet kalitesinin artırılmasına katkı sağlamaktadır.* → *Yeni kayıt sistemi başvuruları tek ekranda topluyor; böylece personelin iş yükünü azaltıyor ve hizmet kalitesinin artırılmasına katkı sağlıyor.*
+- **Önce → Sonra:** *Yeni kayıt sistemi, başvuruları tek ekranda toplayarak personelin iş yükünü azaltmakta ve hizmet kalitesinin artırılmasına katkı sağlamaktadır.* → *Yeni kayıt sistemi başvuruları tek ekranda topluyor, böylece personelin iş yükünü azaltıyor ve hizmet kalitesinin artırılmasına katkı sağlıyor.*
 
 ---
 
@@ -272,7 +272,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Dokunma:** Talimat, prosedür ve güvenlik yönergesi bilinçli olarak kısa ve tekdüzedir; hukuk metninde cümle bölmek atıf düzenini bozabilir; yazarın bilinçli ritmi (kısa vurucu cümle dizisi).
 - **Anlam riski:** ANL-06 (bağ eklemek), ANL-07 (-ıp ile kip aktarımı), ANL-08 (sıra), ANL-17.
 - **Ayrıntı:** `cumle-ritmi.md` → Teşhis, Araçlar, D1 ve D9 (birleştirirken uyum).
-- **Önce → Sonra:** *Atölye cumartesi sabahı saat onda başlayacak. Katılımcıların kendi önlüklerini getirmeleri gerekiyor. Malzemeler atölye tarafından sağlanacak. Etkinlik öğleden sonra saat ikide sona erecek.* → *Atölye cumartesi sabahı saat onda başlayıp öğleden sonra saat ikide sona erecek. Malzemeleri atölye sağlayacak; katılımcıların kendi önlüklerini getirmeleri gerekiyor.*
+- **Önce → Sonra:** *Atölye cumartesi sabahı saat onda başlayacak. Katılımcıların kendi önlüklerini getirmeleri gerekiyor. Malzemeler atölye tarafından sağlanacak. Etkinlik öğleden sonra saat ikide sona erecek.* → *Atölye cumartesi sabahı saat onda başlayıp öğleden sonra saat ikide sona erecek. Malzemeleri atölye sağlayacak, katılımcıların kendi önlüklerini getirmeleri gerekiyor.*
 
 ### YPI-02 · Üçlü sıralama
 
@@ -318,7 +318,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Belirti:** Aynı şeyi her cümlede başka bir adla anmak: "uygulama … platform … çözüm … araç"; "çalışanlar … personel … ekip üyeleri".
 - **Neden yapay görünür:** Eski modellerdeki tekrar cezası, aynı özne için eş anlamlılar arasında dolaşmaya yol açar. İşaret tek başına kesin değildir [WP-AI].
 - **Ne yapılır:** Adların aynı şeyi gösterdiği açıksa ("bu platform", "bu çözüm") kaynağın ilk kullandığı terime dön ve tutarlı kullan. Açık değilse dokunma ve kullanıcıya sor.
-- **Dokunma:** Adlar farklı şeyleri gösteriyorsa (çalışan ≠ işçi ≠ personel; uygulama ≠ platform); hukuk ve tıp terimleri; edebi metinde bilinçli çeşitleme.
+- **Dokunma:** Adlar farklı şeyleri gösteriyorsa (çalışan ≠ işçi ≠ personel; uygulama ≠ platform); hukuk ve tıp terimleri; edebî metinde bilinçli çeşitleme.
 - **Anlam riski:** ANL-14 (terim), ANL-03 (kapsam: "platform" daha geniş olabilir), ANL-15 (gönderge).
 - **Ayrıntı:** Bağlaçlar arasında dolaşma için `baglaclar-ve-gecisler.md` → Dağıtma tuzağı; uzun belgede terim listesi için `uzun-belge.md` → 3.
 - **Önce → Sonra:** *Yeni randevu uygulaması ilk ayda 2.000 kez indirildi. Bu platformun en çok kullanılan özelliği hatırlatıcı oldu. Kullanıcılar bu çözümün sade arayüzünü de beğendi.* → *Yeni randevu uygulaması ilk ayda 2.000 kez indirildi. Uygulamanın en çok kullanılan özelliği hatırlatıcı oldu. Kullanıcılar uygulamanın sade arayüzünü de beğendi.*
@@ -340,7 +340,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Ne yapılır:** Cümle paragrafın söylediğini yineliyorsa önceki cümleye bağla ya da somut hâliyle, düz söyle. Yeni bir yargı bildiriyorsa yargıyı koru, yalnızca söyleyişini sadeleştir. Birden çok paragraf böyle bitiyorsa birini bırakıp ötekilerin kuruluşunu değiştir. Konuyla ilgisi olmayan genel bir özdeyişse KLS-07 ve TON-06 geçerlidir.
 - **Dokunma:** Gerçek bir köşe yazarının, konuşmacının ya da şairin kapanışı; slogan; tek başına bir tane olması iz değildir.
 - **Anlam riski:** ANL-15 (yargı silinir), ANL-02 (gücü değişir), ANL-06 (önceki cümleyle kaynakta olmayan bir sebep bağı kurulur), ANL-21 (yazarın vurucu cümlesi).
-- **Önce → Sonra:** *İlk ay her siparişi kendim hazırladım ve hiçbirini zamanında yetiştiremedim. İşi paylaşmak da bir beceridir.* → *İlk ay her siparişi kendim hazırladım ve hiçbirini zamanında yetiştiremedim; işi paylaşmak da beceri ister.*
+- **Önce → Sonra:** *İlk ay her siparişi kendim hazırladım ve hiçbirini zamanında yetiştiremedim. İşi paylaşmak da bir beceridir.* → *İlk ay her siparişi kendim hazırladım ve hiçbirini zamanında yetiştiremedim. İşi paylaşmak da bir beceri.*
 
 ---
 
@@ -378,7 +378,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Belirti:** Kişi ekinin zaten gösterdiği zamiri yinelemek: "Biz ekip olarak sizin görüşlerinizi önemsiyoruz.", "Ben şahsen düşünüyorum ki …", "bizim ürünümüz".
 - **Neden yapay görünür:** Türkçede kişi ve iyelik ekleri özneyi ve iyeyi zaten gösterir; vurgu ya da karşıtlık yokken zamiri yinelemek çeviri sesi verir [gözlem; kaynak doğrulanamadı].
 - **Ne yapılır:** Zamir karşıtlık ya da vurgu bildirmiyorsa sil. "Ben şahsen düşünüyorum ki" → "Bence" (görüş işareti kalır).
-- **Dokunma:** Karşıtlık ve odak bildiren zamir ("Bu kararı biz değil, kurul verdi."); resmi yazışmada kurumun kendini adlandırması; görüş işaretleri (ANL-22).
+- **Dokunma:** Karşıtlık ve odak bildiren zamir ("Bu kararı biz değil, kurul verdi."); resmî yazışmada kurumun kendini adlandırması; görüş işaretleri (ANL-22).
 - **Anlam riski:** ANL-11 (özne), ANL-12 (odak), ANL-22 (görüşün sahibi).
 - **Önce → Sonra:** *Biz ekip olarak sizin geri bildirimlerinizi çok önemsiyoruz.* → *Ekip olarak geri bildirimlerinizi çok önemsiyoruz.*
 
@@ -417,7 +417,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 - **Dokunma:** Roman ve öyküde konuşma çizgisi; tasarım ve başlık düzeni; kullanıcının kendi metninde bütün belge boyunca tutarlı kullandığı ara söz çizgisi (bir yayın tercihi olabilir; emin değilsen sor); çeviri alıntı.
 - **Anlam riski:** ANL-12 (ara sözün bağlı olduğu öğe), ANL-17 (ara söz bir koşul ya da istisna taşıyorsa), ANL-06 (iki noktaya çevirince sebep ya da açıklama okuması).
 - **Ayrıntı:** `yazim-noktalama.md` → YZ-01 (bütün dönüşümler ve bir kayma örneği), YN-17, YN-37, YN-39.
-- **Önce → Sonra:** *Yeni okuma salonu — hafta sonları dahil — gece yarısına kadar açık.* → *Yeni okuma salonu, hafta sonları dahil, gece yarısına kadar açık.*
+- **Önce → Sonra:** *Yeni okuma salonu — hafta sonları dâhil — gece yarısına kadar açık.* → *Yeni okuma salonu, hafta sonları dâhil, gece yarısına kadar açık.*
 
 ### NOK-02 · Başlık büyük harfi
 
@@ -521,7 +521,7 @@ Bu dosya, Türkçe metinde yapay zekâ izi bırakan 52 kalıbı sekiz kümede to
 
 ### BIC-03 · Emoji
 
-- **Belirti:** Başlık ve madde başlarında süs emojisi (🚀, ✅, 💡, 📌); resmi ya da bilgi veren metinde emoji.
+- **Belirti:** Başlık ve madde başlarında süs emojisi (🚀, ✅, 💡, 📌); resmî ya da bilgi veren metinde emoji.
 - **Neden yapay görünür:** Yapay zekâ metninde emojiler çoğu zaman bölüm başlıklarının ve madde başlarının önüne konur [WP-AI].
 - **Ne yapılır:** Süs emojisini sil. Emoji bir anlam taşıyorsa (✅ tamamlandı, ❌ yok ya da yapılmadı) bunu sözle yaz. Metinde zaten yazıyorsa yalnızca emojiyi sil.
 - **Dokunma:** Sosyal medya; kullanıcının kendi mesajlaşma üslubu; ürün metninde markanın bilinen üslubu (bilinmiyorsa sil ve notta söyle); durumu emojiyle gösteren tablolar.

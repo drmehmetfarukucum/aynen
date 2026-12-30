@@ -424,7 +424,7 @@ Aşağıdaki çiftler eş anlamlı sanılır ama değildir. Her birinde soldaki 
 
 **Denetimde bak:** Kaynaktaki her bağlaç yeni metinde aynı iki parça arasında, aynı işlevle duruyor mu? Yeni metindeki her bağlacın kaynakta bir karşılığı var mı?
 
-Denetim betiği bazı bağlaçların sayısını izler, işlevini okumaz. Bu tablodaki kaymalarla yapılan sınamada betik bir kısmına yalnızca bir KONTROL satırı verdi (ör. ama → oysa, demek ki → bu yüzden). Bir kısmını ise hiç görmedi (ör. hatta → ayrıca, -dığı sürece → -dığı takdirde). Uyarı çıkmaması ilişkinin korunduğunu göstermez.
+Denetim betiği bazı bağlaçların sayısını izler, işlevini okumaz. Bu tablodaki kaymalarla yapılan sınamada betik bir kısmına yalnızca bir KONTROL satırı verdi (ör. ama → oysa, demek ki → bu yüzden). Bir kısmını ise yalnızca OKUNACAK DEĞİŞİKLİKLER listesine koydu (ör. hatta → ayrıca, -dığı sürece → -dığı takdirde). Uyarı çıkmaması ilişkinin korunduğunu göstermez.
 
 ## Dağıtma tuzağı
 
@@ -433,7 +433,7 @@ Aynı ilişki için sırayla farklı bağlaç kullanmak da bir yapay zekâ izidi
 - **Kanıt:** Wikipedia'nın yapay zekâ metni rehberi, aynı sözü tekrarlamamak için eş anlamlılar arasında dolaşmayı ("elegant variation") daha çok eski modellerde görülen bir iz olarak sayar. Olası nedeni olarak bazı modellerin tekrarı cezalandıran ayarlarını gösterir [WP-AI]. İngilizce denemelerde ChatGPT metinlerinin sözcük çeşitliliği insan metinlerinden yüksek çıktı [Herbold 2023]. İngilizce haber metinlerinde ise sonuç tersineydi [Muñoz-Ortiz 2024]. Yani iz, türe ve modele göre değişir.
 - **Ters iz:** Aynı bağlacı her cümlenin başına koymak da iz olabilir. ChatGPT-3'ün Türkçe bir metninde ardışık cümleler aynı "Ancak" kalıbıyla kurulmuştu [Coşar 2025, s. 382-383].
 - **Neden sorun:** Her bağlaç farklı bir ilişkiye işaret eder. "Bununla birlikte" kabul, "öte yandan" karşılık da bildirebilir. Dört farklı söz okuru dört farklı ilişki aramaya iter [değerlendirme].
-- **Kural:** Aynı ilişki için aynı bağlaç ya da hiç bağlaç. Farklı ilişki için farklı bağlaç. Eşanlamlılar arasında dolaşma; bağlaç gereksinimini azalt: Aynı türden maddeleri tek cümlede topla, karşılaştırmada "ise" kullan.
+- **Kural:** Aynı ilişki için aynı bağlaç ya da hiç bağlaç. Farklı ilişki için farklı bağlaç. Eş anlamlılar arasında dolaşma; bağlaç gereksinimini azalt: Aynı türden maddeleri tek cümlede topla, karşılaştırmada "ise" kullan.
 
 **Önce:** *Anket 300 çalışana ulaştı. Ancak yanıt oranı düşük kaldı. Bununla birlikte, soruların bir kısmı boş bırakıldı. Öte yandan, gece vardiyasına ulaşılamadı.*
 

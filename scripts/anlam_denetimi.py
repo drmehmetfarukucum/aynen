@@ -23,6 +23,8 @@ gereken öğelerdeki farkları listeler:
 - HEDEFLİ SORULAR (S): betiğin kesin yakalayamadığı kaymalar (sıra, rol, sayıdan uzaklaşan
   niteleyici, "en az bir" gibi sınır) için eşlenen ve değişen cümle çiftine sorulacak soru.
   Hüküm değildir, çıkış kodunu etkilemez.
+- OKUNACAK DEĞİŞİKLİKLER (O): değişen ama yukarıdaki hiçbir satırın değinmediği cümleler. Betik
+  sözcüklerin anlamını bilmez; çıkan ve giren sözleri listeler, kararı okuyan verir.
 --fark, raporun sonuna eşlenen ve değişen cümlelerin Markdown tablosunu ekler.
 --terimler korunacak terimleri alır: ";" ile ayrılmış liste ya da her satırında bir terim
 bulunan dosya (# ile başlayan satırlar yorumdur). Ekli biçimler de sayılır ("spirometriyle"),
@@ -58,6 +60,7 @@ SOZCUK_BIRIM = sorted([
     "sınıf", "okul", "şube", "ilçe", "il",
     "santimetre", "milimetre", "kilometre", "kilogram", "miligram", "mikrogram", "kilo",
     "mililitre", "santilitre", "ton", "hektar", "dönüm",
+    "metrekare", "metreküp", "santimetrekare", "santimetreküp", "kilometrekare",
 ], key=len, reverse=True)
 # Aynı birimin başka yazılışları ("5 dk" = "5 dakika", "₺" = "TL").
 BIRIM_ES = {"dk": "dakika", "dak": "dakika", "sa": "saat", "sn": "saniye", "₺": "tl",
@@ -65,7 +68,8 @@ BIRIM_ES = {"dk": "dakika", "dak": "dakika", "sa": "saat", "sn": "saniye", "₺"
             "avro": "eur", "euro": "eur", "yüzde": "%",
             "metre": "m", "santimetre": "cm", "milimetre": "mm", "kilometre": "km", "gram": "g", "kilogram": "kg",
             "kilo": "kg", "miligram": "mg", "mikrogram": "µg", "μg": "µg", "mcg": "µg", "litre": "l",
-            "mililitre": "ml", "santilitre": "cl"}
+            "mililitre": "ml", "santilitre": "cl", "metrekare": "m²", "metreküp": "m³",
+            "santimetrekare": "cm²", "santimetreküp": "cm³", "kilometrekare": "km²"}
 # Değişmesi değeri değiştiren birimler (sözcük birimlerinden yalnızca ölçü olanlar).
 OLCU = SEMBOL_BIRIM | {"dakika", "saniye", "saat", "gün", "hafta", "ay", "yıl", "metre",
                        "litre", "gram", "derece", "kez", "kat", "doz", "tablet", "ampul", "ton", "hektar", "dönüm"}
@@ -81,6 +85,7 @@ SOZ_DEGER = {
 BELIRSIZ = {"bir", "on", "altı", "yüz", "bin", "milyon", "milyar", "buçuk"}
 SAYI_DEGIL = ("üçgen", "dörtgen", "beşgen", "beşik", "sekizgen", "ikiz", "ikindi", "yedir")
 SOZ_KOKLERI = sorted(SOZ_DEGER, key=len, reverse=True)
+SAYI_SOZU = [s for s in SOZ_DEGER if s not in ("dörd", "buçuk")]
 
 AY_GUN = [
     "ocak", "şubat", "mart", "nisan", "mayıs", "haziran", "temmuz", "ağustos",
@@ -94,10 +99,13 @@ DIK = (r"(?!(?:artık|fındık|sandık|tanıdık|bildik|düdük|alışıldık|g�
 DIM = (r"(?!(?:yardım|tadım|kadim|yudum)(?![%s]))"
        r"\w+(?:[aeıioöuü]d|[çfhkpsşt]t|[bcdgğjlmnrvyz]d)[ıiuü]m" % HARF)
 FIIL_OLUMSUZ = (
-    r"(?!(?:inanılmaz|ayrılmaz|vazgeçilmez|unutulmaz|yılmaz|namaz)(?![%s]))(?!paslanmaz|taşınmaz)"
+    r"(?!(?:inanılmaz|ayrılmaz|vazgeçilmez|unutulmaz|yılmaz|namaz)(?![%s]))"
+    r"(?!paslanmaz (?:çelik|sac|metal|malzeme|boru|levha|kap|tank|gövde|yüzey|alaşım|tel|vida|ürün))"
+    r"(?!taşınmaz(?:[ıi]n?|[ae]|d[ae]n?|l[ae]r[ıi]n?\w*|l[ae]r[ae]|l[ae]rd[ae]n?)(?![%s]))"
+    r"(?!taşınmaz(?:l[ae]r)? (?:mal|kültür|eşya|varlık|satış|alım|değer|hukuk|reh[ni]|kira|ticaret|yatırım|sahib|malik|edin|üzerin))"
     r"\w+(?:m[ıiuü]yor|maz|mez|mazs|mezs|mazk|mezk|madı(?!r)|medi(?!r)|madığ|mediğ"
     r"|mamış|memiş|mayaca|meyece|mama[klmnsy]|meme[klmnsy]|mayal|meyel|madan|meden"
-    r"|mayan|meyen|mayab|meyeb|mayıp|meyip|maksızın|meksizin|mayın|meyin)\w*" % HARF)
+    r"|mayan|meyen|mayab|meyeb|mayıp|meyip|maksızın|meksizin|mayın|meyin)\w*" % (HARF, HARF))
 
 # Her sınıf bir desen listesidir ve karşılaştırma desen başına yapılır: Aynı desene uyan
 # biçimler birbirinin yerine geçebilir ("olabilir" / "olası"), ayrı desenler geçemez
@@ -109,8 +117,8 @@ IMLER = [
         r"\w+m[ae]s[ıi]n(?:l[ae]r)?", r"\w+m[ae](?=\s*!)",
     ])]),
     ("Temkin / olasılık", [
-        r"(?!kabil|mobil|otomobil)\w+[ae]bil\w*|muhtemel\w*|olası\w*|belki\w*|galiba"
-        r"|herhalde|sanırım|tahmin\w*|şüphel\w*|kuşkul\w*",
+        r"olabil\w*|muhtemel\w*|olası\w*|belki\w*|galiba|herhalde|sanırım|tahmin\w*|şüphel\w*|kuşkul\w*",
+        r"(?!kabil|mobil|otomobil|olabil)\w+[ae]bil\w*",  # yetki de bildirir: "feshedebilir" ≠ "feshetmesi olası"
         r"yaklaşık|civar\w*",
         r"kısmen|görece\w*|nispeten",
         r"düşündür\w*|işaret\w*|öngör\w*",
@@ -126,7 +134,12 @@ IMLER = [
         r"daima|her zaman|sürekli|hep", r"hiçbir zaman",
         r"genellikle|genelde|sıklıkla|çoğu zaman|çoğunlukla",
         r"bazen|ara(?:da)? (?:sıra|bir)|zaman zaman", r"nadiren",
-        r"(?:günde|haftada|ayda|yılda) bir",
+        # "haftada bir" ile "günde bir" ayrı sıklıktır: her taban kendi desenidir.
+        r"(?<!aynı )(?<!\d )günde|her gün", r"(?<!\d )haftada|her hafta", r"(?<!bu )(?<!\d )ayda|her ay",
+        r"(?<!bu )(?<!\d )yılda|her yıl", # "saatte dört kez" hızdır, "iki saatte dört rapor" süredir.
+        r"her saat|(?<!\d )%ssaatte(?= (?:ortalama |yaklaşık |en (?:az|çok|fazla) )?(?:\d|(?:%s)(?![%s])))" % (
+            "".join("(?<!%s )" % s for s in SAYI_SOZU), "|".join(SAYI_SOZU), HARF),
+        r"(?:saatte|günde|haftada|ayda|yılda) bir",  # "2 günde bir" (yineleme) ≠ "2 günde" (süre)
     ]),
     ("Kapsam / niceleyici", [
         r"tüm(?!üyle)\w*|bütün\w*|hepsi\w*|herkes\w*|tamamı\w*", r"her(?! zaman)",
@@ -162,7 +175,7 @@ IMLER = [
     ("Bağlaç çifti (hem … hem, ya … ya, ister … ister, ne … ne)", [
         r"hem\s[^.!?;\n]{1,80}?\shem", r"ya\s(?!da\s)[^.!?;\n]{1,80}?\sya",
         r"ister\s[^.!?;\n]{1,80}?\sister", r"ne\s[^.!?;\n]{1,80}?\sne"]),
-    ("Soru", [r"\?|m[ıiuü](?:s[ıiuü]n(?:[ıiuü]z)?|y[ıiuü][mz]|d[ıiuü]r|yd[ıiuü])?"]),
+    ("Soru", [r"(?!müdür)m[ıiuü](?:s[ıiuü]n(?:[ıiuü]z)?|y[ıiuü][mz]|d[ıiuü]r|yd[ıiuü])?"]),
     ("Neden-sonuç", [r"yol aç\w*|neden ol\w*|sebep ol\w*|etki(?:le|liyo)\w*", r"katkı\w*", "|".join([
         r"çünkü", r"zira", r"nedeniyle", r"sebebiyle", r"yüzünden", r"dolayı\w*",
         r"(?:bu|o) (?:yüzden|nedenle|sebeple)", r"sonucunda", r"sayesinde", r"bu sayede", r"böyle(?:ce|likle)",
@@ -233,6 +246,7 @@ IMLER = [
 ]
 IMLER_RE = [(ad, [re.compile(r"(?<![%s])(?:%s)(?![%s])" % (HARF, d, HARF)) for d in desenler])
             for ad, desenler in IMLER]
+next(rs for ad, rs in IMLER_RE if ad == "Soru").append(re.compile(r"\?"))  # önünde harf olur, sınır aranmaz
 MUTLAK = ["her zaman", "sürekli", "daima", "asla", "hiçbir zaman", "tamamen"]
 # Yapay zekâ metninde sık görülen, silinmesi beklenen cümle başı dolguları (ad değildir).
 DOLGU = {"Günümüzde", "Sonuç", "Özetle", "Kısacası", "Ayrıca", "Dolayısıyla", "Böylece",
@@ -321,6 +335,7 @@ def analiz_metni(metin):
     metin = re.sub(KOD_BLOGU, " ", gorunmezsiz(metin))
     metin = re.sub(r"`[^`\n]+`", " ", metin)
     metin = re.sub(r"(?m)^[ \t]*\|.*$", " ", metin)
+    metin = re.sub(r"(?<=[A-ZÇĞİÖŞÜ])[–−](?=\d)", "-", metin)  # "TS–500" ile "TS-500" aynı addır
     return alintisiz(re.sub(BAGLANTI, lambda m: " " + m.group()[len(baglanti(m.group())):], metin))
 
 
@@ -349,9 +364,10 @@ def cumleler(metin, sinir=".!?…"):
 
 def birim(tok):
     t = kucuk(tok).split("'")[0].split("’")[0].strip(".,;:!?()[]\"“”«»")
+    t = re.sub(r"(?<=m)[23](?=/|$)", lambda m: "²³"[int(m.group()) - 2], t)  # "m2" = "m²"
     if t in BIRIM_ES:
         return BIRIM_ES[t]
-    if re.split(r"[/(]", t)[0] in SEMBOL_BIRIM:
+    if olcu_mu(t, SEMBOL_BIRIM):
         return t
     for u in SOZCUK_BIRIM:
         if t.startswith(u) and (len(u) >= 3 or re.fullmatch(u + r"(?:d[ae]n?|[ıi]n|l[ıi]k\w*|[ıi]|y[ae])?", t)):
@@ -360,7 +376,7 @@ def birim(tok):
 
 
 def olcu_mu(b, kume=OLCU):
-    return b is not None and re.split(r"[/(]", b)[0] in kume
+    return b is not None and re.split(r"[/(]", b)[0].rstrip("²³") in kume
 
 
 def degerler(ham):
@@ -408,7 +424,7 @@ def oge(metin, bas, son, deger, tur):
         carpan, son = SOZ_DEGER[m.group(1)], son + m.end()
     sayi_son, birim_yazi = son, ""
     if b is None:
-        m = re.match(r"\s*(%%|‰|°\s?[CcFf]?|[₺$€]|[%sµμ][%s0-9µμ]*(?:/[%sµμ][%s0-9µμ]*)*(?:\([A-Za-z]\))?)"
+        m = re.match(r"\s*(%%|‰|°\s?[CcFf]?|[₺$€]|[%sµμ][%s0-9µμ²³]*(?:/[%sµμ][%s0-9µμ²³]*)*(?:\([A-Za-z]\))?)"
                      % ((HARF,) * 4), metin[son:])
         if m and birim(m.group(1)):
             b, son, t = birim(m.group(1)), son + m.end(), kucuk(m.group(1))
@@ -461,7 +477,11 @@ def soz_sayilari(metin):
             else:
                 grup += v
         guclu = len(dizi) > 1 or dizi[0][2] not in BELIRSIZ or dizi[0][3]
-        ogeler.append(oge(metin, dizi[0][0], dizi[-1][1], {toplam + grup}, 1 if guclu else 2))
+        o = oge(metin, dizi[0][0], dizi[-1][1], {toplam + grup}, 1 if guclu else 2)
+        # "yüz kişi", "altı ay": birimi varsa sayıdır. "75 bin kişi"deki "bin" rakamın çarpanıdır.
+        if not guclu and dizi[0][2] not in ("bir", "buçuk") and o.birim and not re.search(r"\d\s*$", metin[:dizi[0][0]]):
+            o = o._replace(tur=1)
+        ogeler.append(o)
         dizi.clear()
 
     for m in re.finditer(r"[%s]+" % HARF, metin):
@@ -479,7 +499,7 @@ def sayilar(metin):
     metin = re.sub(r"(?m)^([ \t]*(?:#+[ \t]*)?)\d+[.)](?=[ \t])", r"\1  ", metin)
     ogeler = []
     # "TS-500", "COVID-19" addır, sayısı ad denetiminde aranır.
-    for m in re.finditer(r"(?<![\w.,:/])(?<![A-ZÇĞİÖŞÜ][-–])\d+(?:[.,:/]\d+)*", metin):
+    for m in re.finditer(r"(?<![\w.,:/])(?<![A-ZÇĞİÖŞÜ]-)\d+(?:[.,:/]\d+)*", metin):
         d = degerler(m.group(0))
         if d:
             ogeler.append(oge(metin, m.start(), m.end(), d, 0))
@@ -515,6 +535,8 @@ def sayi_farklari(kaynak, yeni, kesin, kontrol):
             kesin.append("Sayıya bağlı niteleyici değişti: %s (%s → %s)" % (
                 a.yazi, a.nitel or "yok", b.nitel or "yok"))
         if (a.tur and b.tur) or 2 in (a.tur, b.tur):  # iki söz ("dördü" / "dört kişi") ya da belirsiz söz
+            if a.birim != b.birim and olcu_mu(a.birim) and olcu_mu(b.birim):  # "iki metre" → "iki santimetre"
+                kesin.append("Sayının birimi ya da yanındaki söz değişti: %s → %s" % (a.yazi, b.yazi))
             continue
         if a.islec != b.islec:
             kesin.append("Sayının işleci ya da işareti değişti: %s → %s" % (a.yazi, b.yazi))
@@ -535,6 +557,11 @@ def sayi_farklari(kaynak, yeni, kesin, kontrol):
             kesin.append(mesaj % yazi + (" (×%d)" % n if n > 1 else ""))
     ks = [o.yazi for i, o in enumerate(K) if i not in es and o.tur == 1]
     ys = [o.yazi for j, o in enumerate(Y) if j not in kullanilan and o.tur == 1]
+    # Birimsiz "yüz dosya" → "bin dosya": belirsiz söz ancak iki yanda da karşılıksız kaldıysa sayıdır.
+    kb = [o.yazi for i, o in enumerate(K) if i not in es and o.tur == 2 and 1 not in o.deger]
+    yb = [o.yazi for j, o in enumerate(Y) if j not in kullanilan and o.tur == 2 and 1 not in o.deger]
+    if kb and yb:
+        ks, ys = ks + kb, ys + yb
     if ks or ys:
         kontrol.append("Yazıyla sayı farkı (çekimli biçim ya da başka bir söz olabilir): kaynakta %s; yenide %s"
                        % (", ".join(ks) or "-", ", ".join(ys) or "-"))
@@ -607,18 +634,52 @@ def tirnak(s):
     return re.sub(r"[\"“”«»‘’']", '"', s)
 
 
+def oge_isleri(metin, desen):
+    """{sözcük: bağlı olduğu kod ya da bağlantı}: birden çok öğe geçen cümlelerde, bir kez geçen sözcükler için.
+    Açıklama öğeden önce ("açmak için `1`") ya da cümle öğeyle başlıyorsa sonra ("`1` açar") gelir."""
+    isler = {}
+    for c in cumleler(re.sub(KOD_BLOGU, " ", metin)):
+        ms = list(re.finditer(desen, c))
+        if len({m.group() for m in ms}) < 2:
+            continue
+        sinir, sozler = [0] + [m.end() for m in ms], []
+        once = re.search(r"[%s]" % HARF, c[:ms[0].start()])
+        for i, m in enumerate(ms):
+            parca = c[sinir[i]:m.start()] if once else c[m.end():ms[i + 1].start() if i + 1 < len(ms) else len(c)]
+            sozler += [(s, m.group().rstrip(".,;:")) for s in re.findall(r"[%s]{4,}" % HARF, kucuk(parca))
+                       if s not in ("için", "üzere", "olarak")]
+        sayi = Counter(s for s, _ in sozler)
+        isler.update({s: o for s, o in sozler if sayi[s] == 1})
+    return isler
+
+
 def korunanlar(kaynak, yeni, kesin, kontrol):
     yeni_sade = sade(alintisiz(yeni))
-    yeni_satir = {s.strip() for s in yeni.splitlines()}
     for blok in re.findall(KOD_BLOGU, kaynak):
         if blok.strip() not in yeni:
             kesin.append("Kod bloğu yeni metinde birebir yok: %s" % sade(blok)[:80])
     for kod in re.findall(r"`[^`\n]+`", re.sub(KOD_BLOGU, " ", kaynak)):
         if kod not in yeni:
             kesin.append("Satır içi kod yeni metinde birebir yok: %s" % kod)
-    for satir in kaynak.splitlines():
-        if satir.strip().startswith("|") and satir.strip() not in yeni_satir:
-            kesin.append("Tablo satırı değişti (tablolara dokunulmaz): %s" % satir.strip())
+    kt, yt = (Counter(s.strip() for s in t.splitlines() if s.strip().startswith("|")) for t in (kaynak, yeni))
+    for satir in (kt - yt).elements():
+        kesin.append("Tablo satırı değişti (tablolara dokunulmaz): %s" % satir)
+    for satir in (yt - kt).elements():
+        kesin.append("Kaynakta olmayan ya da yinelenen tablo satırı: %s" % satir)
+    # Aynı öğeler başka sırada: "açmak için `1`, kapatmak için `0`" tersine dönmüş olabilir.
+    for ad, desen in (("Tablo satırlarının", r"(?m)^[ \t]*\|.*$"), ("Satır içi kodların", r"`[^`\n]+`"), ("Bağlantıların", BAGLANTI)):
+        ko, yo = ([m.group().strip().rstrip(".,;:") for m in re.finditer(desen, re.sub(KOD_BLOGU, " ", t))]
+                  for t in (kaynak, yeni))
+        if ko != yo and sorted(ko) == sorted(yo):
+            kontrol.append("%s sırası değişti; her biri kaynaktaki işine bağlı mı: %s → %s" % (
+                ad, kisa(", ".join(ko), 120), kisa(", ".join(yo), 120)))
+        elif len(set(ko)) > 1:  # sıra aynı, ama işleri yer değiştirmiş: "kapatmak için `1`, açmak için `0`"
+            kb, yb = oge_isleri(kaynak, desen), oge_isleri(yeni, desen)
+            gecis = {(kb[s], yb[s]): s for s in kb if s in yb and kb[s] != yb[s]}
+            for (a, b), s in gecis.items():
+                if a < b and (b, a) in gecis:
+                    kontrol.append("%s işi yer değiştirmiş olabilir: “%s” %s → %s, “%s” %s → %s" % (
+                        ad, s, a, b, gecis[b, a], b, a))
     for b in sorted(baglantilar(kaynak) - baglantilar(yeni)):
         kesin.append("Bağlantı ya da DOI yeni metinde birebir yok: %s" % b)
     for b in sorted(baglantilar(yeni) - baglantilar(kaynak)):
@@ -648,10 +709,15 @@ def korunanlar(kaynak, yeni, kesin, kontrol):
 
 # --- Adlar ----------------------------------------------------------------------
 
-def baslik_mi(sozler):
+def baslik_mi(sozler, oran=0.7):
     """Başlık Düzeninde Yazılmış bir satır ya da etiket ("Mevcut Durum")."""
     harfli = [s for s in sozler if s[0].isalpha() and s not in ("ve", "ile", "için", "veya")]
-    return len(harfli) >= 2 and sum(s[0].isupper() for s in harfli) >= 0.7 * len(harfli)
+    return len(harfli) >= 2 and sum(s[0].isupper() for s in harfli) >= oran * len(harfli)
+
+
+# Ad çekimi: çoğul, iyelik ve hâl ekleri ("doktor|un", "muayene|leri", "ekip|lerimizden").
+CEKIM = re.compile(r"(?:l[ae]r)?(?:[ıiuü]?m[ıiuü]z|[ıiuü]?n[ıiuü]z|[ıiuü]m|s?[ıiuü])?"
+                   r"(?:[yn]?[ıiuü]|n?[ıiuü]n|[yn]?[ae]|n?[dt][ae]n?|y?l[ae]|n?c[ae])?(?:ki\w*)?(?:y?[dt][ıiuü]r?)?")
 
 
 def kisaltma_mi(s):
@@ -674,8 +740,9 @@ def adlar(metin):
     metin = re.sub(r"(?m)^\s*(?:#+|[-*]|\d+[.)])\s+", "", metin).replace("**", "\n")
     for cumle in cumleler(metin, ".!?…:"):
         sozler = buyuk_harfliler(cumle)
-        baslik = baslik_mi(re.findall(r"[%s0-9][%s0-9.\-/'’]*" % (HARF, HARF), cumle)) and \
-            not cumle.rstrip("*").endswith((".", "…") if len(sozler) > 3 else (".", "!", "?", "…"))
+        son = cumle.rstrip("*")[-1:]  # "Ali, Ece ve Can nerede?" başlık değildir
+        baslik = son not in (".", "…") and not (son in ("!", "?") and (len(sozler) <= 3 or "," in cumle)) and \
+            baslik_mi(re.findall(r"[%s0-9][%s0-9.\-/'’]*" % (HARF, HARF), cumle), 1 if son in ("!", "?") else 0.7)
         for i, s in enumerate(sozler):
             if s and (kisaltma_mi(s) or not (i == 0 or baslik)):
                 ic.add(s)
@@ -689,6 +756,21 @@ def duz_sozler(metin):
     "Hastanesi"), "K.D.V." → ("kdv", "K.D.V")."""
     sozler = re.findall(r"[%s0-9][%s0-9.\-/'’]*" % (HARF, HARF), metin)
     return {(kucuk(re.sub(r"['’.]", "", s.rstrip(".-/"))), ad) for ad, s in zip(buyuk_harfliler(metin), sozler)}
+
+
+def cekimi_var(ad, yeni):
+    """Cümle başındaki söz yeni metinde ekli geçiyor ya da iki yanda da çekimli ("Doktorun" / "doktoru").
+    "Ayşegül" / "Ayşe" ve "Selime" / "Selim" ayrı addır: Kalan parça ek değilse ya da biri yalınsa susulmaz."""
+    for w in re.findall(r"[%s]+" % HARF, yeni):
+        k = kucuk(w)
+        if k.startswith(ad):
+            return True
+        n = next((i for i, (a, b) in enumerate(zip(ad, k)) if a != b), min(len(ad), len(k)))
+        for g in range(n, 3, -1):
+            a, b = ad[g:], k[g:]
+            if a and CEKIM.fullmatch(a) and (CEKIM.fullmatch(b) if b else w[0].islower()):
+                return True
+    return False
 
 
 def ad_farklari(kaynak, yeni, kesin, kontrol):
@@ -706,7 +788,7 @@ def ad_farklari(kaynak, yeni, kesin, kontrol):
             kesin.append("Özel ad ya da kısaltma yeni metinde yok: %s" % ad)
     # Cümle başındaki büyük harfli söz ad da olabilir, sıradan söz de; kalkmışsa yalnızca kontrol.
     kayip = [ad for ad in sorted(k_bas - yeni_tum)
-             if len(ad) > 2 and ad not in DOLGU and not any(w.startswith(kucuk(ad)[:max(4, len(ad) - 4)]) for w in yeni_soz)
+             if len(ad) > 2 and ad not in DOLGU and not cekimi_var(kucuk(ad), yeni)
              and not re.search(r"(?<=[\s(])%s(?![%s])" % (re.escape(kucuk(ad)), HARF), kaynak_kucuk)
              and not any(r.fullmatch(kucuk(ad)) for _, rs in IMLER_RE for r in rs)]
     if kayip:
@@ -862,7 +944,111 @@ def ad_ekleri(metin):
             for ad, s in zip(buyuk_harfliler(metin), sozler) if ad}
 
 
-KIYAS = re.compile(r"([%s]+\s+[%s]+)\s+(?:göre|kıyasla|oranla)(?![%s])" % (HARF, HARF, HARF))
+# Yalnızca biri gidip öbürü gelince uyarılan karşıt çiftler. "Açık", "büyük" gibi sık sözler
+# tek başına değişince satır açmaz, "açık" → "kapalı" açar.
+KARSITLAR = [(ad, *(re.compile(r"(?<![%s])(?:%s)(?![%s])" % (HARF, d, HARF)) for d in cift)) for ad, *cift in (
+    ("endike / kontrendike", r"endik\w*", r"kontrendik\w*"), ("pozitif / negatif", r"pozitif\w*", r"negatif\w*"),
+    ("olumlu / olumsuz", r"olumlu\w*", r"olumsuz\w*"), ("akut / kronik", r"akut\w*", r"kronik\w*"),
+    ("hiper- / hipo-", r"hiper\w+", r"hipo(?!te[zt]|krat)\w+"), ("sistolik / diyastolik", r"sistolik\w*", r"diyastolik\w*"),
+    ("lehine / aleyhine", r"leh[ithd]\w*", r"aleyh\w*"), ("davacı / davalı", r"davacı\w*", r"davalı\w*"),
+    ("alacaklı / borçlu", r"alacaklı\w*", r"borçlu\w*"), ("alıcı / satıcı", r"alıcı\w*", r"satıcı\w*"),
+    ("alacak / borç", r"alacağ\w*|alacak(?:lar\w*)?", r"borc\w*|borç(?!lu)\w*"), ("alış / satış", r"alış(?!t|k|ı[lk])\w*", r"satış\w*"),
+    ("kiracı / kiraya veren", r"kiracı\w*", r"kiraya veren\w*|ev sahib\w*"), ("ithal / ihraç", r"ithal\w*", r"ihra[cç]\w*"),
+    ("gelir / gider", r"gelir(?:i|ler\w*|in\w*)?", r"gider(?:i|ler\w*|in\w*)?"), ("kâr / zarar", r"kâr\w*", r"zarar\w*"),
+    ("işveren / çalışan", r"işveren\w*", r"işçi\w*|çalışan\w*"), ("minimum / maksimum", r"minimum\w*", r"maksimum\w*"),
+    ("içinde / dışında", r"içinde\w*|içeri\w*", r"dışında\w*|dışarı\w*"), ("üstünde / altında", r"üzerinde\w*|üstünde\w*", r"altında\w*"),
+    ("üstüne / içine", r"üstün\w*|üzerin\w*", r"içine|içinde(?:ki)?"),
+    ("altına / üstüne", r"altın[ad]\w*", r"üstüne|üzerine"), ("altına / içine", r"altın[ad]\w*", r"içine|içinde(?:ki)?"),
+    ("üst / alt", r"üst", r"alt"), ("giriş / çıkış", r"giriş(?!im)\w*", r"çıkış\w*"),
+    ("açık / kapalı", r"açı[kğlp]\w*|açma\w*|açt\w*", r"kapal\w*|kapan\w*|kapat\w*"), ("büyük / küçük", r"büyü\w*", r"küçü\w*"),
+    ("uzun / kısa", r"uzun\w*|uza[tdy]\w*", r"kısa(?!ca)\w*"), ("hızlı / yavaş", r"hızl\w*", r"yavaş\w*"),
+    ("eski / yeni", r"eski\w*", r"yeni(?!den)\w*"), ("ilk / son", r"ilk", r"son(?:u|uncu\w*)?"),
+    ("erken / geç", r"erken\w*", r"geç|geçe"), ("sıcak / soğuk", r"sıca[kğ]\w*", r"soğu\w*"), ("kadın / erkek", r"kadın\w*", r"erke[kğ]\w*"),
+    ("kolay / zor", r"kolay\w*", r"zor(?!un)\w*|güçleş\w*"), ("iyi / kötü", r"iyi\w*|düzel\w*", r"kötü\w*"),
+    ("güçlü / zayıf", r"güçl[üe]n?\w*|kuvvetl\w*", r"zayıf\w*"), ("ağır / hafif", r"ağır\w*", r"hafif\w*"),
+    ("kabul / ret", r"kabul\w*|onayla\w*", r"ret|redd\w*"), ("başlamak / bitmek", r"başla\w*", r"bit(?:ir|ti|e|mi|ti)\w*|sona er\w*|durdur\w*"),
+    ("doğru / yanlış", r"doğru(?!lt|ltu|dan)\w*", r"yanlış\w*"), ("dolu / boş", r"dol[ud]\w*", r"boş\w*"),
+    ("ıslak / kuru", r"ıslak\w*|nemli\w*", r"kuru(?:t\w*|y\w*|dur)?"), ("kuzey / güney", r"kuzey\w*", r"güney\w*"),
+    ("doğu / batı", r"doğu(?:da\w*|su\w*|ya)?", r"batı\w*"), ("kazanmak / kaybetmek", r"kazan(?!ı)\w*", r"kaybe\w*|yitir\w*"),
+    ("eklemek / çıkarmak", r"ekle\w*|yükle(?!n|m)\w*", r"çıkar\w*|sil(?:in|d|m)\w*|kaldır\w*"),
+    ("artırmak / azaltmak", r"artır\w*|yükselt\w*|çoğalt\w*", r"azalt\w*|düşür\w*|indir\w*"),
+    ("yaklaşmak / uzaklaşmak", r"yaklaş(?!ık)\w*|yakın(?:laş\w*)?", r"uza[kğ]\w*"), ("aynı / farklı", r"aynı\w*", r"farklı\w*|başka"),
+    ("birincil / ikincil", r"birincil\w*", r"ikincil\w*"), ("yerli / yabancı", r"yerli\w*", r"yabancı\w*"),
+    ("serbest / yasak", r"serbest\w*", r"yasak\w*"), ("zorunlu / isteğe bağlı", r"zorunlu\w*", r"isteğe bağlı\w*|gönüllü\w*|ihtiyari\w*"),
+    ("üretici / tüketici", r"üretici\w*", r"tüketici\w*"), ("öğretmen / öğrenci", r"öğretmen\w*", r"öğrenci\w*"),
+)]
+YUMUSAMA = {"k": "[kğ]", "p": "[pb]", "ç": "[çc]", "t": "[td]", "d": "[td]"}
+
+
+def govde(s):
+    """Sözün deseni; son ünsüz yumuşayabilir ("çocuk" / "çocuğu", "et" / "ed")."""
+    return re.escape(s[:-1]) + YUMUSAMA.get(s[-1], re.escape(s[-1]))
+
+
+def cekim_farklari(kt, yt):
+    """Aynı eylemin çekimi: "gelse" / "geldi", "edilmiş" / "edildi" (devrik cümlede de), "yayımlar" / "yayımladı"."""
+    # "-mış olup", "-mış bulunmaktadır" tamamlanmışlık bildirir, aktarım değil.
+    ks, ys = (set(re.findall(r"[%s]+" % HARF, re.sub(r"\w+m[ıiuü]ş(?=\s+(?:ol|bulun))", "", kucuk(s)))) for s in (kt, yt))
+    farklar = []
+    for a, b, yonler in ((ks - ys, ys - ks, (0, 1, 2)), (ys - ks, ks - ys, (1,))):
+        for y in sorted(b):
+            m = re.fullmatch(r"([%s]{2,}?)(?:[dt][ıiuü]|m[ıiuü]şt[ıiuü]r)(?:l[ae]r|[kmn])?" % HARF, y)
+            if not m:
+                continue
+            for i in yonler:
+                ad, ek = (("Koşul olmuş gibi yazılmış", r"s[ae](?:l[ae]r|[kmn])?"), ("Duyulan geçmiş (-mış) değişti", r"m[ıiuü]ş(?:l[ae]r)?"),
+                          ("Geniş zaman geçmişe dönmüş", r"[aeıiuü]?r(?:l[ae]r)?"))[i]
+                if i == 1 and y.endswith(("tır", "tir", "tur", "tür")):
+                    continue
+                x = next((w for w in sorted(a) if re.fullmatch(govde(m.group(1)) + ek, w)), None)
+                if x:
+                    farklar.append("%s olabilir: %s → %s" % ((ad, x, y) if a <= ks else (ad, y, x)))
+    return farklar
+
+
+def kip_aktarimi(kt, yt):
+    """"Bildirir ve kaçınabilir" → "bildirip kaçınabilir": -ıp / -arak alan eylem ana yüklemin kipini alır."""
+    ks = re.findall(r"[%s]+" % HARF, kucuk(kt))
+    cumle = [re.findall(r"[%s]+" % HARF, c) for c in re.split(r"[.!?;]", kucuk(yt))]
+    # Kip cümlenin yükleminde aranır: "mali raporu okuyup imzaladı" gereklilik bildirmez.
+    kipli = [c for c in cumle if c and (re.fullmatch(r"\w+[ae]bil\w+|\w{2,}m[ae]l[ıi]\w*", c[-1])
+                                        or any(re.match("zorunda|gerek", w) for w in c[-2:]))]
+    for y in (w for c in kipli for w in c):
+        m = re.fullmatch(r"([%s]{2,}?)y?(?:[ıiuü]p|[ae]r[ae]k)" % HARF, y)
+        x = m and y not in ks and next((w for w in ks if re.fullmatch(
+            govde(m.group(1)) + r"(?:[aeıiuü]?r|m[ae]kt[ae]|[ıiuü]yor|[dt][ıiuü])(?:d[ıi]r|l[ae]r)?", w)), None)
+        if x:
+            return "Kip aktarımı olabilir (zarf-fiil ana yüklemin kipini alır): %s → %s" % (x, y)
+    return ""
+
+
+def rol_degisimi(kt, yt):
+    """Kesme almayan adlarda yalın ile ekli biçim yer değiştirmiş mi: "polis şoförü" → "şoför polisi"."""
+    ks, ys = (set(re.findall(r"[%s]{3,}" % HARF, kucuk(s))) for s in (kt, yt))
+    ekli = lambda yalinlar, hepsi: [(x, w) for x in sorted(yalinlar) for w in sorted(hepsi)
+                                    if re.fullmatch(govde(x) + r"(?:[yn]?[ıiuüae]|[dt][ae]n)", w)]
+    a, b = ekli(ks - ys, ys - ks), ekli(ys - ks, ks - ys)
+    return "Yalın ve ekli adlar yer değiştirdi (kim kime, rol değişmiş olabilir): %s / %s → %s / %s" % (
+        a[0][0], b[0][1], b[0][0], a[0][1]) if a and b else ""
+
+
+NEDEN_ONDE = (r"(?:bu|o) (?:yüzden|nedenle|sebeple)|böyle(?:ce|likle)|bu sayede|nedeniyle|sebebiyle|yüzünden|sonucunda"
+              r"|sayesinde|\w+[dt][ıiuü]ğ[ıiuü]\w{0,3} için|\w+[dt][ıiuü]ğ[ıiuü]\w{0,3}nd[ae]n")
+NEDEN = re.compile(r"(?<![%s])(?:(%s)|çünkü|zira|nedeni)(?![%s])" % (HARF, NEDEN_ONDE, HARF))
+
+
+def neden_sonuc(metin):
+    """(neden kökleri, sonuç kökleri); neden bildiren tek bir söz yoksa None. "Çünkü"de neden arkadadır."""
+    k = kucuk(metin)
+    m = list(NEDEN.finditer(k))
+    if len(m) != 1:
+        return None
+    m, once, sonra = m[0], set(kokler(k[:m[0].start()])), set(kokler(k[m[0].end():]))
+    return (once | set(kokler(m.group())), sonra) if m.group(1) else (sonra, once)
+
+
+KIYAS = re.compile(r"([%s]+\s+[%s]+)\s+(?:göre|kıyasla|oranla)(?![%s])"
+                   r"|((?:[%s]+\s+){0,2}[%s]+[dt][ae]n)\s+daha(?![%s])" % ((HARF,) * 6))
 
 
 def obek_farklari(kt, yt, bildirilen):
@@ -894,12 +1080,27 @@ def obek_farklari(kt, yt, bildirilen):
     for m in BITMIS.finditer(kucuk(yt)):
         if m.group(1) in suren and not re.search(r"(?<![%s])%s" % (HARF, re.escape(m.group(0))), kucuk(kt)):
             farklar.append("Süren iş bitmiş gibi yazılmış olabilir: %s → %s" % (suren[m.group(1)], m.group(0)))
-    kb, yb = KIYAS.findall(kucuk(kt)), KIYAS.findall(kucuk(yt))
+    kb, yb = ([x or y for x, y in KIYAS.findall(kucuk(s))] for s in (kt, yt))
     if len(kb) == len(yb) == 1:
         a, b = [{s[:5] for s in x[0].split()} for x in (kb, yb)]
         gecer = lambda kok, s: re.search(r"(?<![%s])%s" % (HARF, re.escape(kok)), kucuk(s))
         if a - b and all(gecer(s, yt) for s in a - b) and all(gecer(s, kt) for s in b - a):
-            farklar.append("Karşılaştırmanın iki yanı yer değiştirmiş olabilir: %s göre → %s göre" % (kb[0], yb[0]))
+            farklar.append("Karşılaştırmanın iki yanı yer değiştirmiş olabilir: %s → %s" % (kb[0], yb[0]))
+    for ad, r1, r2 in KARSITLAR:
+        (a1, b1), (a2, b2) = [[[m.group(0) for m in r.finditer(kucuk(s))] for s in (kt, yt)] for r in (r1, r2)]
+        if (len(b1) - len(a1)) * (len(b2) - len(a2)) < 0:
+            cikan, giren = (a1, b2) if len(b1) < len(a1) else (a2, b1)
+            farklar.append("Karşıt söz gelmiş (%s): %s → %s" % (ad, ", ".join(cikan), ", ".join(giren)))
+    farklar += [f for f in cekim_farklari(kt, yt) if not ("Duyulan" in f and any(x.startswith("Duyulan") for x in farklar))]
+    farklar += [f for f in (rol_degisimi(kt, yt), kip_aktarimi(kt, yt)) if f]
+    ks, ys = (re.findall(r"\w+", s) for s in (kt, yt))
+    if ks and ys and ks[1:] == ys[1:] and ks[0] != ys[0] and (ys[0].startswith(ks[0]) or ks[0].startswith(ys[0])) \
+            and not re.search(r"n\|[ıiuü]z$|\|likle$", min(ks[0], ys[0], key=len) + "|" + max(
+                ks[0], ys[0], key=len)[min(len(ks[0]), len(ys[0])):]):  # "Bekleyin" / "Bekleyiniz", "Önce" / "Öncelikle"
+        farklar.append("Cümlenin ilk sözü değişti (başka bir ad ya da rol olabilir): %s → %s" % (ks[0], ys[0]))
+    kn, yn = neden_sonuc(kt), neden_sonuc(yt)
+    if kn and yn and len(kn[0] & yn[1]) + len(kn[1] & yn[0]) > len(kn[0] & yn[0]) + len(kn[1] & yn[1]):
+        farklar.append("Neden ile sonuç yer değiştirmiş olabilir")
     ko, yo = odaklar(kt), odaklar(yt)
     if ko != yo:
         farklar.append("Odak sözü kaydı: %s → %s" % (", ".join(ko) or "-", ", ".join(yo) or "-"))
@@ -940,6 +1141,11 @@ def cumle_farklari(kaynak, yeni, kontrol, bildirilen=()):
     satirlar, notlar, eklenen, yalniz_mistir = [], {}, [], []
     for ki, yi in obekler(kc, yc):
         farklar, mistir = obek_farklari(" ".join(kc[i] for i in ki), " ".join(yc[j] for j in yi), bildirilen)
+        if not yi and re.search(r"[%s]{3}" % HARF, kc[ki[0]]):  # karşılığı hiç yok: uzunluğuna bakılmaz
+            dusen.add(ki[0])
+        if not ki:  # kaynakta karşılığı olmayan yeni cümle
+            eklenen.append("yeni %d “%s”%s" % (yi[0] + 1, kisa(yc[yi[0]]), " [%s]" % "; ".join(farklar) if farklar else ""))
+            continue
         if mistir and (farklar or set(ki) <= dusen):
             farklar.append("-mıştır (%s)" % mistir)
         elif mistir:
@@ -947,9 +1153,7 @@ def cumle_farklari(kaynak, yeni, kontrol, bildirilen=()):
         if not farklar:
             continue
         yenide = ",".join(str(j + 1) for j in yi) or "-"
-        if not ki:  # kaynakta karşılığı olmayan yeni cümle
-            eklenen.append("yeni %s “%s” [%s]" % (yenide, kisa(yc[yi[0]]), "; ".join(farklar)))
-        elif set(ki) <= dusen:  # düşmüş görünen cümlenin farkları kendi satırına yazılır
+        if set(ki) <= dusen:  # düşmüş görünen cümlenin farkları kendi satırına yazılır
             notlar[ki[0]] = " [→ yeni %s: %s]" % (yenide, "; ".join(farklar))
         else:
             satirlar.append("Cümle %s → yeni %s: %s. Kaynak: “%s”" % (
@@ -984,6 +1188,15 @@ def ek_ciftleri(kaynak, yeni, kontrol):
                     yalin = w[:s] + "t" + w[s + 4:]
                 if yalin in b - a:
                     kontrol.append("Ettirgen çatı değişti (yaptırdı / yaptı): %s ↔ %s" % (w, yalin))
+            # "içiriyor" / "içiyor", "bekletti" / "bekledi": çekim eki iki yanda da aynı türden olmalı
+            m = re.fullmatch(r"(\w{2,}?)([ıiuü]r|t)([ıiuü]yor|[dt][ıiuü]|m[ıiuü]ş|[ae]c[ae][kğ]|m[ae]kt[ae])(\w*)", w)
+            # -t yalnız ünlüyle ya da çok heceli l, r ile biten gövdeye gelir: "tartıyor" "tarıyor"un ettirgeni değildir
+            if m and m.group(1) != "şaş" and (m.group(2) != "t" or re.search(r"[aeıioöuü]$|[aeıioöuü]\w*[aeıioöuü][lr]$", m.group(1))):
+                karsit = re.compile(re.escape(m.group(1).rstrip("ae" if m.group(3).endswith("yor") else ""))
+                                    + r"[ae]?" + re.sub(r"^[dt]", "[dt]", m.group(3)) + re.escape(m.group(4)))
+                yalin = next((x for x in sorted(b - a) if len(x) < len(w) and karsit.fullmatch(x)), None)
+                if yalin:
+                    kontrol.append("Ettirgen çatı değişmiş olabilir (içirdi / içti): %s ↔ %s" % (w, yalin))
 
 
 def genel_farklar(kaynak, yeni, kesin, kontrol):
@@ -1126,11 +1339,34 @@ def aralik(xs):
         else ",".join(str(x + 1) for x in xs)
 
 
-def yalin_yuklem(s):
-    """Sözcükler, zaman eki atılmış yüklemle: "ediyor" = "etmektedir". Yalnız bu ek değişmişse
-    kimin ne yaptığı ve olayların sırası değişmemiştir, soru sorulmaz."""
-    return [re.sub(r"(?:[dt]?[ıiuüae]?yor|[dt]?m[ae]kt[ae](?:d[ıi]r)?)(?=(?:l[ae]r)?$)", "+", w)
-            for w in re.findall(r"\w+", kucuk(s))]
+def yuklem_kokleri(w):
+    """("yor" ya da "mekte", olabilecek gövdeler, çoğul eki). "susuyor" susmak ya da susamak
+    olabilir; "susamakta" ile "susmakta"nın gövdesi ise bellidir. Aday gövdelerin hepsi gerçek fiil değildir."""
+    m = re.fullmatch(r"(\w+?)m[ae]kt[ae](?:d[ıi]r)?(l[ae]r)?", w)
+    if m:
+        return "mekte", {m.group(1)}, bool(m.group(2))
+    m = re.fullmatch(r"(\w+?)([ıiuüae]?)yor(l[ae]r)?", w)
+    if not m:
+        return None
+    g = m.group(1)
+    kokler = {g, g + m.group(2), g + "a", g + "e"}
+    if g in ("ed", "gid", "tad", "güd") or g.endswith("ed"):  # et-, git-, tat-, güt-: ünlüden önce d olur
+        kokler.add(g[:-1] + "t")
+    return "yor", kokler, bool(m.group(3))
+
+
+def ayni_yuklem(a, b):
+    """"ediyor" ile "etmektedir" aynı işi aynı zamanda bildirir; "adıyor" ile "atıyor" bildirmez."""
+    if a == b:
+        return True
+    x, y = yuklem_kokleri(a), yuklem_kokleri(b)
+    return bool(x and y and x[2] == y[2] and "mekte" in (x[0], y[0]) and x[1] & y[1])
+
+
+def ayni_cumle(kt, yt):
+    """Yalnız yüklemin zaman eki değişmişse kimin ne yaptığı ve olayların sırası değişmemiştir, soru sorulmaz."""
+    ks, ys = (re.findall(r"\w+|[^\w\s.]", kucuk(s)) for s in (kt, yt))
+    return len(ks) == len(ys) and all(map(ayni_yuklem, ks, ys))
 
 
 def hedefli_sorular(kaynak, yeni):
@@ -1139,7 +1375,7 @@ def hedefli_sorular(kaynak, yeni):
     sorular = []
     for ki, yi in obekler(kc, yc):
         kt, yt = " ".join(kc[i] for i in ki), " ".join(yc[j] for j in yi)
-        if not ki or not yi or yalin_yuklem(kt) == yalin_yuklem(yt):
+        if not ki or not yi or ayni_cumle(kt, yt):
             continue
         turler = set().union(*(soru_turleri(c) for c in [kc[i] for i in ki] + [yc[j] for j in yi]))
         if turler:
@@ -1147,6 +1383,27 @@ def hedefli_sorular(kaynak, yeni):
             sorular.append("[%s] Cümle %s → yeni %s: %s Kaynakta ve yenide aynı mı? Kaynak: “%s” · Yeni: “%s”" % (
                 "+".join(sira), aralik(ki), aralik(yi), " ".join(SORU[t] for t in sira), kisa(kt, 160), kisa(yt, 160)))
     return sorular
+
+
+def okunacaklar(kaynak, yeni):
+    """Değişen ama hiçbir uyarının ya da sorunun değinmediği cümleler: betik sözün anlamını bilmez, susmak
+    yerine değişen sözcükleri listeler."""
+    kc, yc = cumleler(analiz_metni(kaynak)), cumleler(analiz_metni(yeni))
+    satirlar = []
+    for ki, yi in obekler(kc, yc):
+        kt, yt = " ".join(kc[i] for i in ki), " ".join(yc[j] for j in yi)
+        if not ki or not yi or (len(ki) == len(yi) and ayni_cumle(kt, yt)) or any(obek_farklari(kt, yt, ())) or any(
+                soru_turleri(c) for c in [kc[i] for i in ki] + [yc[j] for j in yi]):
+            continue
+        a, b = (Counter(re.findall(r"[\w%‰²³]+", kucuk(s))) for s in (kt, yt))
+        for x in list(a - b):  # yalnızca "-mektedir" → "-iyor" olan yüklem listelenmez
+            es = next((y for y in b - a if ayni_yuklem(x, y)), None)
+            if es:
+                a[x], b[es] = a[x] - 1, b[es] - 1
+        satirlar.append("Cümle %s → yeni %s: %s" % (aralik(ki), aralik(yi), "çıkan: %s; giren: %s" % (
+            ", ".join((a - b).elements()) or "-", ", ".join((b - a).elements()) or "-") if a != b
+            else "yalnızca sıra ya da noktalama değişti: “%s”" % kisa(yt, 160)))
+    return satirlar
 
 
 def gorunmez_farklari(kaynak, yeni, kesin, kontrol):
@@ -1173,9 +1430,13 @@ def terim_farklari(kaynak, yeni, terimler, kesin, kontrol):
     """Kullanıcının verdiği terimler: ekli biçimler de sayılır, büyük/küçük harf ayrılmaz."""
     kk, yk = kucuk(kaynak), kucuk(yeni)
     for t in terimler:
-        desen = r"(?<![%s0-9])%s" % (HARF, r"\s+".join(map(re.escape, kucuk(t).split())))
+        desen = r"(?<![%s0-9])%s" % (HARF, r"\s+".join(map(govde, kucuk(t).split())))
         a, b = len(re.findall(desen, kk)), len(re.findall(desen, yk))
-        if a > b:
+        kati = desen + r"%s(?![%s])" % (CEKIM.pattern, HARF)  # "kan", "kanı" sayılır, "kanser" sayılmaz
+        if a <= b and len(re.findall(kati, kk)) > len(re.findall(kati, yk)):
+            kontrol.append("Korunan terimin yerine onunla başlayan başka bir söz gelmiş olabilir: %s (yenide: %s)" % (
+                t, ", ".join(sorted({m.group(0) for m in re.finditer(desen + r"[%s]*" % HARF, yk)}))))
+        elif a > b:
             kesin.append("Korunan terim yeni metinde eksik: %s (kaynakta %d, yenide %d kez)" % (t, a, b))
         elif b > a:
             kontrol.append("Korunan terim yeni metinde daha sık: %s (kaynakta %d, yenide %d kez)" % (t, a, b))
@@ -1246,13 +1507,17 @@ def main():
         print("\nKONTROL EDİN (anlam değişmiş olabilir; her birini kaynakla karşılaştırın)")
         for n, s in enumerate(kontrol, 1):
             print("K%d. %s" % (n, s))
+    sorular, okunacak = hedefli_sorular(kaynak, yeni), okunacaklar(kaynak, yeni)
     if not kesin and not kontrol:
-        print("\nSorun bulunmadı.")
-    sorular = hedefli_sorular(kaynak, yeni)
+        print("\nUyarı yok; aşağıdakileri yine de okuyun." if sorular or okunacak else "\nSorun bulunmadı.")
     if sorular:
         print("\nHEDEFLİ SORULAR (betik hüküm vermez; her soruyu kaynakla karşılaştırarak yanıtlayın)")
         for n, s in enumerate(sorular, 1):
             print("S%d. %s" % (n, s))
+    if okunacak:
+        print("\nOKUNACAK DEĞİŞİKLİKLER (betik bu sözlerin anlamını bilmez; kaynakla karşılaştırın)")
+        for n, s in enumerate(okunacak, 1):
+            print("O%d. %s" % (n, s))
     if fark:
         print("\nFARK TABLOSU (eşlenen ve değişen cümleler; numaralar yukarıdaki cümle numaralarıdır)\n")
         print(fark_tablosu(kaynak, yeni))

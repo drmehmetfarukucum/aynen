@@ -18,7 +18,7 @@
 
 ## Sonra
 
-> Evinizdeki havayı yeniden keşfedin!
+> Evinizdeki Havayı Yeniden Keşfedin!
 >
 > İç mekân hava kalitesi, sağlıklı bir yaşamın en önemli unsurlarından biri hâline geldi. Şık tasarımı, sessiz çalışması ve güçlü performansıyla HT-300 Hava Temizleyici, yaşam alanlarınıza benzersiz bir ferahlık katıyor.
 >
@@ -29,13 +29,13 @@
 > HT-300 ile temiz havanın keyfini çıkarın, çünkü siz en iyisini hak ediyorsunuz!
 
 ---
-Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı, uyardığı 4 yere tek tek bakıldı · iki metin iki yönde karşılaştırıldı. İlk taslakta düşen bir "HT-300" geri kondu. Silinen: "İşte tam bu noktada HT-300 Hava Temizleyici devreye giriyor!" (bilgisi sonraki cümlede). Son okuma sizde.
+Denetim (metne dâhil değil): orta düzeltme · denetim aracı hata bulmadı, uyardığı 4 yere tek tek bakıldı · iki metin iki yönde karşılaştırıldı. İlk taslakta düşen bir "HT-300" geri kondu. Silinen: "İşte tam bu noktada HT-300 Hava Temizleyici devreye giriyor!" (bilgisi sonraki cümlede). Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
 | ID | Ne değişti |
 |---|---|
-| NOK-02 · BIC-03 | Başlık: "Evinizdeki Havayı Yeniden Keşfedin! 🌿" → "Evinizdeki havayı yeniden keşfedin!". Sondaki ✨ da silindi. |
+| BIC-03 | Başlıktaki 🌿 ve son cümledeki ✨ silindi. |
 | ACL-01 · KLS-05 | "Günümüzde" silindi. "en kritik" → "en önemli" |
 | KLS-01 · NOK-03 | "İşte tam bu noktada ... devreye giriyor!" silindi. Ürün adı sonraki cümleye taşındı. |
 | CEV-03 · DLB-02 | "etkili bir şekilde kullanılabilmekte olup" → "etkili biçimde kullanılabiliyor ve" |
@@ -56,6 +56,7 @@ Denetim (metne dahil değil): orta düzeltme · denetim aracı hata bulmadı, uy
 - **"izleyerek ... ayarlıyor":** "-arak" bir araç bağı kuruyor; sıra bildiren "-ıp" yapılmadı (ANL-06). "otomatik olarak" biçim bildiriyor (DLB-02 Dokunma).
 - **Bakım uyarısı:** "önerilir" öneri kipinde kaldı. "kesinlikle yıkanmamalı" yasağı ve gücüyle, "değiştirilmelidir" gereklilik olarak kaldı (ANL-07, ANL-04, ANL-02). "Verimli çalışmanın sürdürülebilmesi için" uyarının amacını söylüyor (ANL-16). "Önemli:" etiketi uyarıyı işaretliyor (BIC-02).
 - **"HT-300 Hava Temizleyici":** Ürün adı büyük harfle kaldı (ANL-14).
+- **Başlıktaki büyük harfler:** Değiştirilmesi söylenmediği için başlık düzenine dokunulmadı (NOK-02).
 
 ## Anlamı kaydıracak seçimler
 

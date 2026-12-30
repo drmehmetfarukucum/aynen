@@ -14,6 +14,7 @@ metinlerdir (plan vakasında düzey denetlenmez). "tarama" vakasında tarama.py'
 bulması gereken kalıp kimlikleri verilir (tam olarak bunlar; boş liste hiç iz beklemez).
 Ayrıca tarama.py'deki her kalıp kimliğinin references/kaliplar.md'de bulunduğu denetlenir.
 "soru", hedefli sorularda geçmesi gereken türlerdir; boş liste hiç soru çıkmamasını bekler.
+"okunacak", OKUNACAK DEĞİŞİKLİKLER satırlarında geçmesi gereken sözlerdir; boş liste hiç satır beklemez.
 """
 import json
 import os
@@ -77,14 +78,16 @@ def main():
             kesin, kontrol, _ = denetim.denetle(v["kaynak"], v["yeni"], *([koru] if koru else []), **terim)
             fark = denetim.fark_tablosu(v["kaynak"], v["yeni"]) if "fark_icerir" in v else ""
             sorular = denetim.hedefli_sorular(v["kaynak"], v["yeni"]) if "soru" in v else []
+            okunacak = "\n".join(denetim.okunacaklar(v["kaynak"], v["yeni"])) if "okunacak" in v else ""
         except (TypeError, AttributeError) as h:  # eski sürümde --koru, --terimler, --fark ya da soru yok: vaka geçmez
-            kesin, kontrol, fark, sorular = [], ["(eski sürüm: %s)" % h], None, []
+            kesin, kontrol, fark, sorular, okunacak = [], ["(eski sürüm: %s)" % h], None, [], ""
         duzey = 2 if kesin else 1 if kontrol else 0
         en_az, en_cok = DUZEY[v["beklenen"]], DUZEY[v.get("en_cok", "KESİN")]
         etiketler = " ".join(s.split("]")[0] for s in sorular)  # "[SIRA+ROL"
         tamam = fark is not None and en_az <= duzey <= en_cok and all(
             p in fark for p in v.get("fark_icerir", [])) and (
-            "soru" not in v or (all(t in etiketler for t in v["soru"]) if v["soru"] else not sorular))
+            "soru" not in v or (all(t in etiketler for t in v["soru"]) if v["soru"] else not sorular)) and (
+            "okunacak" not in v or (all(p in okunacak for p in v["okunacak"]) if v["okunacak"] else not okunacak))
         gecen += tamam
         if not tamam or ayrinti:
             beklenen = v["beklenen"] + ("" if en_cok == 2 else " … " + v["en_cok"])

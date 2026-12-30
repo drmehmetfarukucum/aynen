@@ -22,7 +22,7 @@ Kişisel paylaşımda metnin çoğu yazarın sesidir: retorik soru, öz-ironi, e
 
 ## Sonra
 
-> Küçük adımlar, büyük değişimler 🚀
+> Küçük Adımlar, Büyük Değişimler 🚀
 >
 > Hızlı tempolu iş dünyasında çalışan sağlığı her zamankinden daha önemli. Bugün sizlerle depomuzda üç ay önce başlattığımız sabah esneme programının hikâyesini paylaşmak istiyorum.
 >
@@ -42,7 +42,6 @@ Kişisel paylaşımda metnin çoğu yazarın sesidir: retorik soru, öz-ironi, e
 
 | ID | Ne değişti |
 |---|---|
-| NOK-02 | "Küçük Adımlar, Büyük Değişimler" → "Küçük adımlar, büyük değişimler" |
 | ACL-01 | "Günümüzün" silindi. "hızlı tempolu iş dünyasında" yazarın gerekçesi olarak kaldı. |
 | KLS-05 · CEV-02 | "daha kritik bir öneme sahip" → "daha önemli". "her zamankinden" karşılaştırması kaldı. |
 | NOK-01 | "— inanın ya da inanmayın —" → ", inanın ya da inanmayın," |
@@ -53,7 +52,8 @@ Kişisel paylaşımda metnin çoğu yazarın sesidir: retorik soru, öz-ironi, e
 
 - **"Sabahın yedisinde kim esneme yapmak ister ki? 😅":** Retorik soru ve öz-ironi yazarın sesidir. Bildirime çevrilmedi (ANL-21, ANL-18).
 - **"Peki sonuç ne oldu?":** Kendi sorup kendi cevaplama izine benziyor. Kişisel paylaşımda yazarın anlatım biçimi olabilir; kullanıcı istemedikçe dokunulmaz, gerekirse sorulur (YPI-04 Dokunma, ANL-21).
-- **Emojiler (🚀, 😅, 👇) ve etiketler:** Sosyal medyada yazarın üslubu. Başlıkta yalnızca büyük harfler düzeltildi (BIC-03 Dokunma).
+- **Emojiler (🚀, 😅, 👇) ve etiketler:** Sosyal medyada yazarın üslubu (BIC-03 Dokunma).
+- **Başlıktaki büyük harfler:** Yazarın kendi düzeni. Değiştirilmesi söylenmediği için dokunulmadı (NOK-02).
 - **"Açıkçası", "inanın ya da inanmayın", "Ama", "Bugün sizlerle ... paylaşmak istiyorum":** Yazarın konuşur gibi sesi ve kişisel paylaşımın olağan girişi (TON-01 Dokunma).
 - **"Elbette bu düşüşün tek nedeni program olmayabilir; aynı dönemde raf yükseklikleri de yeniden düzenlendi.":** "Elbette" bir kabul bildiriyor, sohbet açılışı değil (ACL-02 Dokunma). Temkin ve ikinci açıklama kaldı; düşüş programa bağlanmadı (ANL-01, ANL-05, ANL-06).
 - **"ilk haftadan itibaren", "vardiyadaki 48 kişiden 30'u", "düzenli olarak", "17'den 9'a", "üç ay":** Zaman, kapsam, sıklık ve sayılar aynen (ANL-08, ANL-03, DLB-02 Dokunma).

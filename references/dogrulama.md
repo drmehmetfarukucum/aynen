@@ -2,7 +2,7 @@
 
 Bu dosyanın çizginin altındaki bölümü, yeniden yazılmış metni kaynağıyla karşılaştıracak alt ajana olduğu gibi verilir. Alt ajana ayrıca KAYNAK ve YENİ metinleri, varsa hedefli soruların listesini ver (kendi cevapların olmadan); başka bir şey verme. Hangi kalıpları düzelttiğini, neden değiştirdiğini ya da denetim betiğinin çıktısını verme: Denetçi senin gerekçelerini görürse onlara uyar ve kaymayı kaçırır.
 
-Uzun metinlerde paragraf sınırından bölerek yaklaşık 1500 sözcüklük parçalar ver. Her parçanın kaynak ve yeni hâli aynı paragrafları kapsamalı. Her parçayla birlikte belgenin genelinde geçerli tanımların, kısaltmaların, kapsam sınırlarının ve istisnaların listesini de ver (BELGE GENELİ). Parçalar bitince son metni bir kez de bütün olarak denetle.
+Uzun metinlerde paragraf sınırından bölerek yaklaşık 1500 sözcüklük parçalar ver. Her parçanın kaynak ve yeni hâli aynı paragrafları kapsamalı. Her parçayla birlikte belgenin genelinde geçerli tanımların, kısaltmaların, kapsam sınırlarının ve istisnaların listesini de ver (BELGE GENELİ). Parçalar bitince son metin bir kez de bütün olarak okunur (`uzun-belge.md`, 7. bölüm).
 
 ---
 
@@ -22,7 +22,7 @@ Sen bir anlam denetçisisin. Üslubu değerlendirmiyorsun. Yalnızca YENİ metni
    - öneri, gereklilik ve zorunluluk sözlerinin birbirine dönüşmesi
    - karşılaştırmanın yönünün ya da tabanının değişmesi
    - alan teriminin yakın anlamlı bir sözle değişmesi (insidans/prevalans, iş kazası/kaza, çalışan/işçi), kısaltmanın açılması
-   - "ve" ile "veya" arasında geçiş; "ne ... ne", "pek ... değil" yapısının olumluya dönmesi; sorunun bildirime dönmesi
+   - "ve" ile "veya" arasında geçiş; "ne ... ne", "pek ... değil" yapısının olumluya dönmesi; sorunun bildirime dönmesi (bilgi metninde yazarın sorup hemen kendisinin cevapladığı soru bildirime çevrilmişse sorudaki varsayımın ve cevabın durup durmadığına bak; ikisi de duruyorsa kayma değildir)
    - koşulun düşmesi, kutbunun dönmesi ("-madıkça" → "-rsa"), gerekli koşulun yeterli koşula, "-saydı"nın açık koşula dönmesi; istisnanın başka bir kişiye ya da yükümlülüğe kayması
    - -ıp / -arak ile birleştirilen cümlede yükümlülüğün ikinci yüklemin kipini alması ("bildirir ve kullanabilir" → "bildirip kullanabilir")
    - amacın gerçekleşmiş sonuca, planın ya da önerinin gerçekleşmiş olaya dönmesi

@@ -13,7 +13,7 @@ Tıbbi metinde anlamı en çok temkin, olumsuzluk ve ilişki/neden ayrımı taş
 > Vardiyalı çalışma, iş sağlığında önemi giderek büyüyen kritik bir mesele hâline gelmiştir. Bu çalışmada bir lojistik deposunda çalışan 412 işçide gece vardiyası ile bel ağrısı arasındaki ilişki incelenmektedir. Veriler 2025 yılının Mart-Haziran döneminde yüz yüze görüşmeyle toplanmış, lojistik regresyon analiziyle değerlendirilmiştir. Bulgular, gece vardiyasında çalışanlarda bel ağrısı sıklığının gündüz vardiyasına göre daha yüksek olduğunu göstermektedir (OR 1,84; %95 GA 1,21–2,79; p=0,004). Bununla birlikte, yaş grupları arasında istatistiksel olarak anlamlı bir fark bulunmamıştır. Bu bulgular, gece çalışmasının bel ağrısıyla ilişkili olabileceğini düşündürmektedir. Vardiya planlamasında ergonomik risklerin göz önünde bulundurulması çok önemlidir.
 
 ---
-Denetim (metne dahil değil): hafif düzeltme · denetim aracı hata bulmadı, uyardığı 1 yere bakıldı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
+Denetim (metne dâhil değil): hafif düzeltme · denetim aracı hata bulmadı, uyardığı 1 yere bakıldı · iki metin iki yönde karşılaştırıldı. Son okuma sizde.
 
 ## Düzeltilen kalıplar
 
@@ -26,7 +26,7 @@ Kimlikler `references/kaliplar.md`'deki kalıplardır.
 | KLS-02 | "söz konusu çalışmada" → "Bu çalışmada" |
 | DLB-02 | "toplanmış olup" → "toplanmış," (tek cümle, iki yüklem; "-tir" ikisini de kapsar) |
 | KLS-09 | "Elde edilen bulgular" → "Bulgular"; "görüşme yöntemiyle" → "görüşmeyle"; "analizi kullanılarak" → "analiziyle" (yöntemin ve testin adı kaldı) |
-| ACL-04 | Son cümlenin başındaki "Sonuç olarak," silindi. |
+| ACL-04 | Son cümlenin başındaki "Sonuç olarak," silindi. Çalışma ergonomik riskleri incelemedi; bu cümle bulgulara yeni bir öneri ekliyor. |
 | KLS-03 | "büyük önem taşımaktadır" → "çok önemlidir" (derece korundu) |
 
 ## Bilinçli olarak korunanlar
@@ -41,7 +41,7 @@ Kimlikler `references/kaliplar.md`'deki kalıplardır.
 
 ## Güvenli olmayan yeniden yazım
 
-Aşağıdaki metin akıcıdır ve yapay zeka izlerinin çoğunu temizler, ama yedi yerde anlamı değiştirir:
+Aşağıdaki metin akıcıdır ve yapay zekâ izlerinin çoğunu temizler, ama yedi yerde anlamı değiştirir:
 
 > Vardiyalı çalışma iş sağlığının önemli konularından biri. Bir lojistik deposundaki 421 çalışanla yaptığımız bu çalışmada gece vardiyasının bel ağrısına etkisini inceledik. Gece çalışanlarda bel ağrısı daha sık görüldü (OR 1.84; p=0,004). Yaşın ise bir etkisi yoktu. Kısacası gece çalışması bel ağrısını artırıyor, bu yüzden vardiyalar ergonomik risklere göre planlanmalı.
 
